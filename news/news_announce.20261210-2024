@@ -1,0 +1,18 @@
+# QuickBox Now Has a Public Status Page
+
+📡 **QuickBox now has a public status page**
+
+When an update, a download or the demo misbehaves, the first question is always "is it me or is it them?" Now you can answer it in about five seconds at **https://status.quickbox.io**
+
+**Every service at a glance.** It tracks the Release & Update API (where your server checks for updates, packages and app releases), quickbox.io, the Documentation, the Live Demo and QBXWatcher, our Discord bot. We also watch GitHub downloads, so you can tell their problems from ours. They never count against our own status.
+
+**90 days in one row.** Each service has a day-by-day bar and an uptime figure you can switch between 7, 30 and 90 days. The Uptime history calendar has an All time view, and Incident history lists every past incident with its full timeline.
+
+**Straight talk during an incident.** Each one moves through four steps - Investigating, Identified, Monitoring, Resolved - with updates as they happen. Planned maintenance is posted ahead of time on the same page, so a scheduled window never catches you by surprise.
+
+**Follow along.** Click **Subscribe** for the Atom feed (https://status.quickbox.io/feed.atom) and add it to any feed reader. The same menu links the announcements in the QuickBox Discord.
+
+**Find it any time.** It's **System status** in the quickbox.io footer and in your account menu once you're signed in.
+
+Docs:
+- When something fails for everyone, check status first: https://quickbox.io/docs/troubleshooting

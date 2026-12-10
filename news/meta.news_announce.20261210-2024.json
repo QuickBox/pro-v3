@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "category": "feature",
+  "level": "info",
+  "slug": "quickbox-public-status-page",
+  "description": "QuickBox now has a public status page. Check the Release & Update API, quickbox.io, the docs, the Live Demo and QBXWatcher at a glance, with 90-day uptime, incident history and an Atom feed."
+}
