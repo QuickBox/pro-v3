@@ -1,0 +1,36 @@
+# A qBittorrent Build for Hard Disks, Safer Restores, and Cloud Folders That Scan Again
+
+🚀 **A qBittorrent build for hard disks, safer restores, and cloud folders that scan again**
+
+QuickBox 3.2.2.13749 and dashboard 4.0.1.4459 are out. Go to **System > Changelog** and click **Update QuickBox**, or run:
+```bash
+qb update quickbox
+```
+
+**qBittorrent for hard disks.** Seeding from spinning drives? Admins can now switch the server to a **Hard-disk** build that reads whole pieces at a time. In our test on a disk held to hard-drive speed, that engine uploaded several times faster. Click the branch icon beside the version on the qBittorrent row. Standard stays the default, and you can switch back the same way.
+
+**qBittorrent 5.3.1** is ready too, and your port, sign-in and VPN routing carry over.
+
+**Restores that stick.** Restoring an app's settings file from the dashboard now stops the app, puts the file back, starts it again and checks that it came up. Before, some apps could overwrite your restored file at the next restart.
+
+**Custom Path Monitoring, rebuilt.** Cloud folders scan again, and enabled paths rescan once a day. You can type in a drive's total size when Google Drive won't tell you, and edit a path without adding it again.
+
+**Prowlarr gets a Stable channel.** New installs take Stable. If you already run Prowlarr you stay on Nightly until you change it on its row.
+
+**App fixes.**
+- **rTorrent:** moving to 0.16.21 or newer updates ruTorrent first when yours is too old, so your plugins and connection keep working.
+- **ruTorrent:** accounts with a capital letter or a dot in the username get their settings and plugins back.
+- **qBittorrent and Deluge:** a failed download no longer takes a running app down with it.
+- **Tautulli:** older installs update again instead of being refused by nginx.
+
+Plus a clear reason when nginx refuses an app's site file, switches that are easier to see when off, and dependency updates.
+
+Many of these started as a message from one of you. Thank you!
+
+**Read the full article:** https://quickbox.io/articles/qbittorrent-hard-disk-build-and-safer-restores
+
+Docs:
+- qBittorrent builds: https://quickbox.io/docs/applications/download-clients/qbittorrent#hard-disk-build
+- Custom Path Monitoring: https://quickbox.io/docs/dashboard/app-management#custom-path-monitoring
+- Prowlarr channels: https://quickbox.io/docs/applications/indexers/prowlarr#stable-and-nightly-channels
+- ruTorrent: https://quickbox.io/docs/applications/download-clients/rutorrent

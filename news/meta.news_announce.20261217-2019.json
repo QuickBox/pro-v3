@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "category": "release",
+  "level": "notice",
+  "slug": "qbittorrent-hard-disk-build-and-safer-restores",
+  "description": "New QuickBox Pro stable release: a qBittorrent build for hard disks, settings restores that stick, daily cloud folder scans, a Stable Prowlarr channel and ruTorrent fixes."
+}
