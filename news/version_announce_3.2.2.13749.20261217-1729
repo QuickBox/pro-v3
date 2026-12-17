@@ -1,0 +1,69 @@
+---
+type: version
+version: 3.2.2.13749
+date: 2026-12-17 17:29 UTC
+previous: 3.2.2.13505
+channel: production
+---
+
+## QuickBox Pro v3.2.2.13749
+
+### 🧩 New Features (10)
+- '2ad150bb0' feat(prowlarr): install the stable 'master' branch by default, add '--nightly'
+- '2c9746010' feat(software): show nginx's own reason when it rejects an app site file
+- '4886d6a9e' feat(help): add a 'qb help prowlarr' screen with the '--nightly' option
+- 'a3c67c1fc' feat(qbittorrent): add an opt-in hard-disk build chosen with --hdd and --standard
+- 'a62ac5903' feat(apps): restore one saved settings file for every app
+- 'a9adf9c01' feat(qbittorrent): add the messages and help for the hard-disk build options
+- 'b5fa1e9fa' feat(qbittorrent): offer the hard-disk and standard builds in the menu
+- 'b9a4d3df4' feat(menu): offer Prowlarr '--nightly' in the app menu and tab completion
+- 'dd33fab75' feat(qbittorrent): keep a hard-disk server on its build in the update check
+- 'f3e8bde96' feat(qbittorrent): restore one chosen settings file and undo a failed update
+
+### 🐛 Bug Fixes (20)
+- '09359995d' fix(qbittorrent): repair routed accounts and keep export folders on 5.2
+- '11dc2c8f0' fix(rtorrent): update ruTorrent first before moving rTorrent to 0.16.21 or newer
+- '1f81fae97' fix(rutorrent): use ruTorrent's lowercase login for per-user folders
+- '3831d7aaf' fix(qbittorrent): an install lifts a mask left by an earlier account
+- '3b8096662' fix(qbittorrent): read and write the WebUI settings in the 5.3 layout
+- '4ba40f698' fix(rutorrent): refuse a new account whose ruTorrent login is already used
+- '4d3e6b609' fix(software): the Prowlarr update check reads the newest build from the branch's own feed
+- '4eefe99f8' fix(apps): catch an app that ends right after a settings restore
+- '5fc991219' fix(qbittorrent): refuse a switch for torrents the hard-disk build cannot load
+- '6fdd0b916' fix(rtorrent): regenerate docs and version bumps for the ruTorrent floor
+- '7923ab32c' fix(prowlarr): compare and store the build from the branch's own update feed
+- '7e2f1b1b1' fix(rutorrent): keep folders another account shares when deleting an account
+- '8087d0b77' fix(apps): settings restore keeps an unfit app stopped and handles databases
+- '8e90f8a47' fix(rutorrent): restore a per-user config backup into the account's login folder
+- '9dfda9da1' fix(apps): strip every colour code from the rTorrent notes of a settings restore
+- '9ee1acdd7' fix(deluge): keep 'web.conf' readable for the dashboard after an install
+- 'a22468089' fix(qbittorrent): one settings restore at a time, after the stop has finished
+- 'a806dcf99' fix(qbittorrent): stop an update that cannot place its packages
+- 'abf49caa9' fix(software): do not name nginx twice in the rejected-file reason line
+- 'ae7d96da8' fix(software): keep the run lock when the run's process group is signalled
+
+### 🔧 Code Refactoring (2)
+- '68353078b' refactor(qbittorrent): read the build marker in one shared helper
+- '5c1ea2708' refactor(deluge): one package step, and a failed update keeps Deluge running
+
+### 📚 Documentation (2)
+- '8e31260d9' docs(qbittorrent): list the two new restore exit codes in the man page
+- 'da58087af' docs(help): 'qb help prowlarr' names the stable branch as the default
+
+### 🔧 Maintenance (1)
+- 'ca623ca6f' chore(rutorrent): drop the shared-login deny map
+
+### 🧪 Tests (1)
+- '4f20d07b1' test(qbittorrent): follow the version decision into its new functions
+
+### 📝 General Changes (2)
+- 'ee7a19d47' skip ci[meta] version 3.2.2.13505
+- '139ed8dcd' skip ci[meta] version 3.2.2.13505 released upstream - eta ~10 minutes
+
+---
+
+**Release Information**:
+- **📅 Release Date**: 2026-12-17
+- **🏷️ Version**: 3.2.2.13749
+- **📋 Previous Version**: 3.2.2.13505
+- **🔄 Release Type**: production
