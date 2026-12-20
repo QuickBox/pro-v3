@@ -1,0 +1,21 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.364
+date: 2026-03-25 21:50 UTC
+previous: 4.0.1.361
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.364
+
+### 🐛 Fixes & Improvements (1)
+- 'c9870881' fix(dashboard): remove redundant no-activity banner and gate WSD on media server install
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-03-25
+- **Version**: 4.0.1.364
+- **Previous Version**: v4.0.1.361
+- **Release Type**: stable

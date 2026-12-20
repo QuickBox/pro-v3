@@ -1,0 +1,32 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.3160
+date: 2026-09-14 23:58 UTC
+previous: 4.0.1.3149
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.3160
+
+### 🧩 New Features (2)
+- '1063acd3007' feat(dashboard-update): honor full-update escalation in the UI
+- '4dd721e7782' feat(update): run the full core-first update when the CLI is behind
+
+### 🐛 Fixes & Improvements (5)
+- 'ca2b33c267b' fix(streaming): render Stop only when the client is media-controllable
+- 'ac6697c55da' fix(streaming): mirror Emby transcode to MPEG-TS segments
+- '3ecf4d9d87d' fix(streaming): trust the server control booleans over SupportedCommands
+- 'ba233941cb3' fix(changelog): keep the Installed & history section labeled on every tab
+- '862c891d389' fix(changelog): stop flagging a dev/beta install's current version as ahead
+
+### 📝 General Changes (1)
+- '822e8e8eaa9' chore(deps)(deps): bump the minor-and-patch group with 4 updates
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-09-14
+- **Version**: 4.0.1.3160
+- **Previous Version**: v4.0.1.3149
+- **Release Type**: stable

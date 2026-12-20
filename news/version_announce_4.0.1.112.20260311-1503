@@ -1,0 +1,93 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.112
+date: 2026-03-11 15:03 UTC
+previous: 4.0.1.39
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.112
+
+### 🧩 New Features (10)
+- 'e79101a3' feat(search): add tooltip and scrolling text to search result titles
+- '91cf1638' feat(acl): gate support access tab by 'admin.system.support' permission
+- 'b3b5f551' feat(search): extend command palette with media content search
+- '67360edd' feat(search): replace quick links with full command palette search system
+- 'be13df7b' feat(apps): add migration-aware UI for deprecated apps with replacements
+- '01599f55' feat(ui): add mobile navigation drawer for screens below 1024px
+- 'e63b5d49' feat(wsd): wire DensitySlider into media library detail page with dual-layer persistence
+- 'cbca32eb' feat(gpu): ghost-style frequency backdrop with emphasis reveal on hover
+- '567af5de' feat(gpu): optimize telemetry chart rendering and add MHz frequency overlay
+- '8f164c7f' feat(version): persist dashboard version to database and add channel-aware Central queries
+
+### 🐛 Fixes & Improvements (54)
+- 'ba44ef4d' fix(search): replace breadcrumb text with icon tooltip and fix result alignment
+- '4001b639' fix(nav): keep media portal nav dot active on sub-routes
+- 'c5bc1020' fix(nav): fix timeline active indicators and restyle control center sub-nav
+- '530d1048' fix(nav): fix search navigation bugs and restyle hash-link sub-nav as timeline dots
+- 'bbb5f8c5' fix(wsd): gate plugin configuration editing on Emby 'ConfigurationFileName' presence
+- 'b7617866' fix(wsd): propagate 'serverType' through plugin and task management components
+- '11c96c18' fix(auth): resolve MariaDB error 1020 race in 'updateUserTimestamp'
+- '59857193' fix(wsd): stabilize control center mutations and plugin configuration
+- '15a4ca87' fix(wsd): normalize version prefix in control center release notes
+- 'ec0c03f9' fix(schema): read DB_URL from env file when --provider is explicitly passed
+- '538162c7' fix(db): make MariaDB health card resilient to table stat query failures
+- 'd3d145ab' fix(db): sanitize BigInt values from MariaDB raw queries for JSON serialization
+- 'dd732605' fix(wsd): close WSD databases on shutdown, sync env vars, clean orphaned v3 DBs
+- '2020c157' fix(schema): fix MariaDB DDL 'now()' regex and WSD migration on MariaDB
+- '865717af' fix(installer): keep MariaDB when upgrading from v3 MariaDB and fix column mapping
+- '591a41c8' fix(db): add provider-switch detection, MariaDB DDL generation, and error surfacing
+- 'cb5f4902' fix(update): use dedicated helper for UI-triggered dashboard updates
+- '3bfdeb12' fix(api): guard against stale swUpdate.json entries in update badge logic
+- 'b950bf08' fix(ui): prevent theme selector pills from wrapping to 2 rows on auth pages
+- '2e9d0332' fix(schema): add automatic column migration for SQLite and MariaDB deployments
+- '48666216' fix(security): resolve 500 errors on security settings and 403 spam on audit events
+- 'f20ea8a3' fix(a11y): improve muted-foreground contrast on defaulted theme to meet WCAG 4.5:1
+- '72e43aa4' fix(auth): harden auth flow against readonly database failures
+- '12f62bdc' fix(ui): resolve invisible Alert text on defaulted (light) theme
+- '2708935d' fix(install): resolve readonly database error after v3 migration by fixing ownership chain
+- 'b3822d24' fix(install): resolve DRY_RUN parameter expansion bug and shc binary execution failures
+- 'c4df765f' fix(a11y): resolve button-inside-button DOM nesting in HealthCard
+- '7a139d84' fix(update): resolve dashboard update modal hang during service restart
+- '0b095a5f' fix(wsd): resolve template update 400 validation error
+- 'f179c428' fix(db): correct 'system_log' schema types for v3-v4 data parity
+- '6e2c1138' fix(wsd): graceful stop without device disconnect + dead code cleanup
+- 'c99d59e3' fix(seerr): close migration gaps across SSL, ACL, nav, and package management
+- '7b82d947' fix(apps): add 'urlPattern: none' to filebot definition
+- '46daf05a' fix(apps): resolve stale update badge after successful app update
+- '7db9de67' fix(apps): correct 'serviceType' and 'unitName' mismatches for 4 apps
+- '7feb05bf' fix(apps): add 'seerr' to ACL category and service registry
+- 'c77789ea' fix(wsd): reposition Top Genres and Devices in user modal grid
+- '7f3138ed' fix(apps): correct tautulli nginx config path and service unit name
+- '448b6892' fix(wsd): move pause timer below username in categorical view
+- '80f80d8c' fix(ui): improve mobile responsiveness across TopBar, menus, and login page
+- 'a74d0e97' fix(version): read dashboard current version from database instead of stale buildInfo.json
+- '95395cd7' fix(wsd): remove invalid Button variant="default" in NotificationSettings
+- 'b9475301' fix(wsd): add canonicalState to WSDSession interface
+- 'c4f34dfa' fix(ui): add xs size variant to Button component
+- 'afd5e51b' fix(wsd): align ConnectionStatus type with StreamStatus hook values
+- '6f84826d' fix(wsd): enable upstream sync by default and consolidate device rename logic
+- '8ab20b21' fix(update): resolve nginx filename conflict, version verification gaps, and DB persistence fallback
+- '86b93c8a' fix(gpu): remove appendData pattern incompatible with dual Y-axis step series
+- '0ebc0600' fix(gpu): use step chart for frequency line instead of smooth interpolation
+- 'b3a2d83d' fix(diagnostics): use OS system uptime instead of Node.js process uptime
+- 'e1033e0d' fix(update): add version file signal and diagnostics to update verification
+- '62f4df1b' fix(diagnostics): resolve core version showing as unknown on System Dashboard
+- 'ecd01416' fix(ci): correct stable release changelog to aggregate all commits since previous stable tag
+- '6ca6de5d' fix(update): resolve duplicate SSE output and false version-unchanged warning in dashboard updates
+
+### 🔧 Code Refactoring (2)
+- '192b68ee' refactor(nav): migrate TocNav fly-out to sidebar sub-navigation with nested group support
+- 'c3d17bd0' refactor(wsd): decompose 'mediaApiClient.ts' monolith into 9 focused sub-modules
+
+### 🔧 Maintenance (1)
+- '81035e25' chore: cleanup and launch prep
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-03-11
+- **Version**: 4.0.1.112
+- **Previous Version**: v4.0.1.39
+- **Release Type**: stable

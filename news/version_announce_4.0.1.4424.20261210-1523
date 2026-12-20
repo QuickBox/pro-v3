@@ -1,0 +1,103 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.4424
+date: 2026-12-10 15:23 UTC
+previous: 4.0.1.4345
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.4424
+
+### 🧩 New Features (4)
+- '2241b8ebc6' feat(security): show jail ports and warn when a jail misses a port
+- 'eaf3ace82b' feat(security): report which ports each fail2ban jail protects
+- 'c8fde1200a' feat(backups): upload a backup in Application Backups and label backups from another server
+- '7e320fe359' feat(backups): upload Full Backup files and mark backups from another server
+
+### 🐛 Fixes & Improvements (62)
+- 'efd0a656aa' fix(ui): keep scaled switches above the touch floor
+- 'd96b8de842' fix(apps): lock the details Open link during a job and widen small targets
+- 'ce6a0eb3dd' fix(apps): lock an alert-style row's toggle and open link during a job
+- '1ddae81797' fix(apps): lock alert-style app rows and unit restarts during a job
+- 'ed20b07f1f' fix(ui): place toasts from their real resting top so a dialog title stays clear on phones
+- '86e377c18a' fix(apps): lock an app's update, launch and restore controls while a job runs
+- 'ecf56a5a85' fix(ui): keep tooltips shut under a resting pointer and give toasts one width
+- '4f7c544999' fix(audit): keep focus on busy audit controls and use the shared switch and selects
+- 'f3ae5ee4d3' fix(apps): show revision-only updates and updates another admin started
+- 'ce294c66d6' fix(audit): report every audit log action and show the true collector state
+- '3f67a6ddef' fix(apps): show remove, reinstall and update on the app row, one toast per job
+- '4bd8f34179' fix(ui): make a popover around a button one control that closes on one Escape
+- '9a01fd4a56' fix(apps): stack the restore dialog footer on narrow screens
+- '549177ca56' fix(apps): report an update's result after its dialog closes, and re-attach on reopen
+- '11d6317a99' fix(audit): send the CSRF token on every same-origin write and report purge failures
+- '731acd4546' fix(ui): keep Escape working beside the mirror dock and announce installing rows
+- '57a3947b06' fix(apps): let the app update dialog close while the update keeps running
+- '718bb9f159' fix(ui): explain why a dialog's close button is locked while its job runs
+- 'ef74632048' fix(ui): let Escape close the innermost layer inside a side sheet first
+- '55892627ab' fix(packages): use the app's display name for every package and job title
+- 'a50560ca93' fix(packages): let the job dialog close while the job keeps running
+- 'a0fabe9c98' fix(apps): show one state word on an app row while it installs or removes
+- '20c401a510' fix(editor): give every code editor an accessible name
+- 'ff984cc17b' fix(packages): never settle a job this dashboard is still running
+- '385d06d03e' fix(release): base beta release notes on the last main build, not a devop one
+- 'ea52682b8c' fix(apps): show installs in progress and tidy the config editor and details
+- '2f64c2b228' fix(apps): describe tooltips on the focused control and give versions room
+- 'e3f79dced2' fix(packages): show only live jobs and give a running uninstall its progress view
+- 'b3ca84b8d8' fix(packages): use the shared select for versions and fix domain field wording
+- '8662acfd9e' fix(packages): finish jobs whose process died and guard every job creator
+- '108d0492c9' fix(packages): keep a running install visible and confirm before uninstalling
+- '0dee95c252' fix(apps): make the info dots reachable by keyboard with a larger target
+- '5760b0e22d' fix(packages): make the install dialog domain choice keyboard-friendly and clear
+- '6c1421b4fb' fix(packages): refuse a second job for an app that already has one running
+- 'cff57ac358' fix(apps): restore a backup/nginx snapshot into the same-named file that exists
+- '87ed867713' fix(apps): build the nginx site paths so the audit path guard can classify them
+- 'dd2535754e' fix(apps): back up and restore each nginx site kind into its own file
+- '59a5e5d71f' fix(apps): follow the nginx site file an AudioBookShelf custom-domain install keeps
+- '8f47dc03f5' fix(streaming): leave an open dialog's Escape to the dialog when the mirror dock is up
+- 'bbe06a9042' fix(ui): reopen a pressed tooltip for keyboard focus and check the Escape mark
+- '789d0ddc11' fix(ui): mark the Escape that document-level overlays act on
+- '7e5dd38579' fix(ui): close a tooltip on a mouse press of its trigger
+- '2340b99594' fix(ui): let picker and inline-edit Escape handlers skip a handled press
+- '64c708d188' fix(ui): let dialog Escape handlers skip a press a tooltip already dismissed
+- '42a99c0902' fix(ui): dismiss tooltips with Escape and keep them off neighbouring text
+- '558e79005d' fix(deps): reference the root React type specs from overrides
+- '5f17ae32eb' fix(deps): floor overrides at the fixed versions and empty the audit allowlist
+- '9d3e01a1e9' fix(deps): clear the shipped-tree audit with in-range patch releases
+- '44e1d152b7' fix(backups): place uploads when the state folder sits behind a link
+- '09b0235856' fix(backups): accept downloaded backup names without the time colon
+- '1fb9fe2f58' fix(backups): localize upload validation and audit labels
+- '8bb7e0dc0c' fix(auth): serve '/api/me' to a dashboard API key and answer its language PATCH
+- 'bc1d9b9dc6' fix(build): mark the bytecode probe directory as CommonJS
+- '89d881b893' fix(build): lower 'async' to generators in the bytecode bundles
+- 'a382d0f67b' fix(api): stop the API Playground crashing on catalog entries without 'params'
+- '5812043d45' fix(api): key-only routes accept header keys; tighten Playground key handling
+- '70f0636686' fix(api): let the API Playground run key-only endpoints
+- 'c6e12ceb2e' fix(auth): accept '?auth=' on routes with a strict query schema
+- 'ff66d3c3c2' fix(api): run the env file sed in sandbox mode
+- '92e136ea96' fix(api): pass the API key to sudo on stdin, not the command line
+- '6be63a9ef4' fix(api): keep the API key out of env file sync logs
+- 'a70702320a' fix(api): revoke a cleared local API key at once
+
+### 🧪 Tests (6)
+- '549e803375' test(ui): expect the tooltip tap rule to skip aria-disabled buttons
+- 'd1e9e55a72' test(apps): cover each nginx backup kind and the derived subdomain vhost
+- 'fb533dae53' test(apps): cover the AudioBookShelf subpath and custom-domain nginx files
+- '2bb22e6f0d' test(streaming): cover the mirror dock's Escape ownership
+- '038b3a613c' test(ui): give the password reveal Escape fixture a real key event
+- '6cd0077b23' test(ui): accept the shared Escape check in the popover Escape layering test
+
+### 📝 General Changes (5)
+- '8d60e8320b' ci(release): publish a dev pre-release from devop once its CI passes
+- '462c60c9f7' chore(deps)(deps): bump the minor-and-patch group with 8 updates
+- '4a5a3d29af' chore(deps)(deps): bump the minor-and-patch group with 8 updates
+- '73bb4edfca' chore(deps)(deps): bump the minor-and-patch group with 11 updates
+- '840d92cad2' chore(deps)(deps): bump the minor-and-patch group with 14 updates
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-12-10
+- **Version**: 4.0.1.4424
+- **Previous Version**: v4.0.1.4345
+- **Release Type**: stable

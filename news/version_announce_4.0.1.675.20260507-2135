@@ -1,0 +1,31 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.675
+date: 2026-05-07 21:35 UTC
+previous: 4.0.1.663
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.675
+
+### 🧩 New Features (7)
+- '1e4cec1e' feat(vpn): pass onStage to VpnAppRoutingCard from VpnControlPage
+- '8f733c95' feat(vpn): render stage CTA for uninstalled plex on routing card
+- 'c75e0542' feat(vpn): add stageRouting hook action and stageable fetch
+- '1bdb5a36' feat(vpn): expose mode=stageable query param on app-routing list endpoint
+- '4ec24eff' feat(installer): wire Plex VPN staging hooks into install/reinstall
+- '4f458fe6' feat(vpn): add POST /api/admin/vpn/app-routing/:appId/stage route
+- '0beacb53' feat(vpn): add stageAppRouting and finalizeAppRouting
+
+### 🔧 Code Refactoring (2)
+- 'cb858963' refactor(vpn): widen getRoutableApps with stageable mode
+- 'b728833c' refactor(vpn): add skipServiceRestart/skipNginx opts to enableAppRoutingNetns
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-05-07
+- **Version**: 4.0.1.675
+- **Previous Version**: v4.0.1.663
+- **Release Type**: stable

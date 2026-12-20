@@ -1,0 +1,26 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.663
+date: 2026-05-05 02:35 UTC
+previous: 4.0.1.656
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.663
+
+### 🧩 New Features (3)
+- '2767b782' feat(github): add internal issue templates
+- '19426e47' feat(api): add API-key auth to /api/system/updates/available for bot snapshot
+- '4b235042' feat(api): add API-key auth to /api/system/vnstat for bot snapshot
+
+### 🔧 Code Refactoring (1)
+- '6abbdf9f' refactor(auth): add hasValidApiKey probe to authGuard
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-05-04
+- **Version**: 4.0.1.663
+- **Previous Version**: v4.0.1.656
+- **Release Type**: stable

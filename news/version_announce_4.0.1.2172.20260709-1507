@@ -1,0 +1,136 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.2172
+date: 2026-07-09 15:07 UTC
+previous: 4.0.1.1806
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.2172
+
+### 🧩 New Features (48)
+- '7fef527e06' feat(system-dashboard): fill Fail2Ban card voids and add Ban Events summary
+- '04f850b6a9' feat(update): sync CLI core after a successful dashboard update
+- '77dc613052' feat(licensing): enforce signature policy across status/activate/deactivate
+- '98814df0fe' feat(licensing): dual-accept v2 signature verification + fail-closed policy
+- 'b577e8d82b' feat(telemetry): activity-gate the GPU sampler on hardware transcodes
+- 'becbdb9ce2' feat(telemetry): explain the GPU card's intermittent history
+- '59b1ceda6a' feat(telemetry): label and card the new stored metrics in the history store
+- '38d282c0fe' feat(telemetry): persist load, swap, gpu, and temperature history
+- '518c576b1a' feat(transfers): polish cross-server deep-link affordance + toggle a11y
+- '96a76c48c0' feat(transfer): auto-advertise this box's dashboard on admin load for zero-config peer deep-links
+- 'e298e0bc57' feat(transfer): auto-advertise this box's own dashboard origin for peer deep-links
+- '015f374cf1' feat(transfer): plot disk I/O %util in the throughput correlation chart
+- '8eabf53b9d' feat(transfers): premium vector node-map for the cockpit hero
+- '302f2a559e' feat(transfer): add disk I/O activity signal to the throughput correlation
+- 'ab5ef4dfca' feat(transfer): deep-link peers to their own transfers page + advertise setting
+- 'db925c2342' feat(transfer): advertise + consume an opt-in peer dashboard URL for cross-server deep-links
+- '68ec84d786' feat(transfer): link the cockpit header to the transfers page
+- '119def1cd3' feat(transfer): live inter-instance transfer cockpit on system dashboard
+- 'da624486de' feat(transfer): live active-transfers cockpit SSE feed
+- '3358248c49' feat(system): add coverage-ring mini gauge to telemetry store cards
+- '17341c6d70' feat(telemetry): per-metric cards for the history store widget
+- '8e54a04d01' feat(telemetry): expose metrics-store retention policy and push store stats over SSE
+- 'f7cdd84bad' feat(transfer): overlay throughput vs host CPU/network/disk in History detail
+- '6a21bdf098' feat(transfer): persist per-transfer throughput series and overlay host infra
+- '3759aff181' feat(metrics): durable telemetry history store admin control
+- '03f57383a7' feat(metrics): add stats + purge endpoints and durable-store tests
+- '06473b6e8a' feat(metrics): durable write sink, unified read, purge, and stats
+- '642c48f790' feat(metrics): add durable system-metrics SQLite store
+- '464cfd8a98' feat(transfer): expose 'reownable' on delivery detail
+- 'a155ad4eb1' feat(transfer): system-dest owner field + ownership remediation UI
+- '93cb97b231' feat(transfer): own delivered system-dest tree by resolved account
+- '953c67e672' feat(transfer): delete history records (record-only, distinct from Reclaim)
+- '45af8840d8' feat(transfer): delete + bulk-clear history records (record-only, terminal-only)
+- '37e2a24720' feat(transfer): sender-side throughput stats + lifecycle timeline
+- '7772c1d86f' feat(transfer): live speed gauge in progress modal + history detail rows
+- '4fc1471c48' feat(transfer): history detail read-path — per-transfer stats + timeline
+- 'ee1f2f491c' feat(transfer): persist avg/peak/reconnect stats + timeline on reconcile
+- 'dacf1452cd' feat(transfer): live rolling throughput, peak, and lifecycle timeline
+- 'd2be4258bd' feat(transfer): add per-transfer stat columns + event timeline model
+- 'd9047a3b35' feat(transfer): reclaim-source action for completed migrations
+- '5a1b99e93e' feat(transfer): deferred manual source reclaim endpoint + availability marker
+- '488b32eda5' feat(transfer): confined source-reclaim delete verbs (user + system base)
+- 'b7df31ee84' feat(transfer): add source-reclamation status to share contract + schema
+- '6061da7a07' feat(transfer): reconcile received transfers finished while unwatched
+- '04c20ef42a' feat(transfer): write received bytes directly to the destination
+- 'a01e58b654' feat(transfer): add root-owned dest-root resolution for direct-write receive
+- '46c634cdda' feat(firewall): render serviceLabel as rule identity in rules table
+- '90b2c6a51c' feat(firewall): recognise and label the transfer data-port rule
+
+### 🐛 Fixes & Improvements (28)
+- 'fc4913ab92' fix(system-dashboard): flex-fill Fail2Ban charts so cards never void
+- 'b81e71eefc' fix(system-dashboard): average Ban Events over the full window
+- '5498145f0f' fix(update): chain CLI update directly on dev/beta channels
+- 'c29618549c' fix(update): compare CLI versions across channel prefixes
+- '22684e18cb' fix(update): gate CLI core sync to the stable channel
+- 'd10878ea09' fix(licensing): treat qb.web 5xx as unreachable, never poison cache
+- '963cd9ea90' fix(transfer): start transfer daemon without fail2ban installed
+- '8eb6cbe689' fix(transfer): align daemon identity ownership to the dashboard service user
+- '16d738316a' fix(wsd): populate transcode_hw_accel for Emby and partial-pipeline Plex
+- '164d5321fa' fix(telemetry): sharpen GPU sampling hint copy
+- 'bdc1ade007' fix(telemetry): clarify GPU sampling copy on metric store card
+- '14b31ff84e' fix(transfer): legible theme-safe accessible cockpit node-map
+- 'c768ee7708' fix(db): guard schema apply to additive-only, snapshot+abort on destructive
+- '99025effe8' fix(transfer): make correlation chart series theme-safe on the light theme
+- '059caa4e92' fix(metrics): top-align telemetry-store error alert for multi-line messages
+- '729cbdd47d' fix(transfer): prevent orphan non-terminal shares + self-heal stale ones - map broker offer status to a valid 'transfer_share' status (never 'granted'); skip mirroring already-terminal offers - drop 'granted' from the history 'active' bucket so clear-all reflects real state - add 'offer_expires_at' + a reaper that expires stranded 'offered'/'approved' rows past the offer approval window
+- 'b325c8549b' fix(bytecode): stop shipping lib source alongside server.jsc
+- '42291d412f' fix(transfer): gate re-own action on the delivery's 'reownable' flag
+- '8e04d09b93' fix(transfer): associate owner-account helper text for screen readers
+- '39a3f1902d' fix(transfer): declare peakThroughputBps in status contract
+- '50d09adbfd' fix(transfer): warn when removing a record forfeits reclaim
+- '238bcdcabc' fix(transfer): stop dropping sender telemetry on NOT NULL checksum_ok
+- '886098039d' fix(transfer): empty the speed gauge fully on completion
+- 'de805b1151' fix(transfer): sharpen delete-files vs delete-record safety split and terminal bar states
+- '2850531fe9' fix(transfer): show "Verified" on a completed transfer, not "Verifying…"
+- '5931d07fa5' fix(transfer): deliver the receiver control-socket ack reliably
+- '60e85d91e4' fix(transfer): harden reclaim-system home-root floor
+- 'ae79181f7f' fix(firewall): recognise inter-instance transfer data-port rule
+
+### 🔧 Code Refactoring (3)
+- 'bb040d3bde' refactor(metrics): drop read-orphaned Redis write-mirror
+- 'c846c4cc14' refactor(metrics): route history through the durable store; add disk sampler
+- '6b56fddb29' refactor(transfer): share RollingRate byte-rate sampler across both roles
+
+### ⚡ Performance (1)
+- '0f5b113f4b' perf(transfer): pipeline the receive pull with a bounded in-flight window
+
+### 📚 Documentation (1)
+- '678423c10f' docs(metrics): plain-language telemetry timeseries playground metadata
+
+### 🧪 Tests (11)
+- 'c5dab1f31c' test(transfer): re-vendor broker fixture with the advertised dashboard URL row
+- 'ea09d1e91a' test(transfer): cover throughput-series persistence, cascade, and correlation
+- '34e9b5f28b' test(transfer): cover system-dest ownership chown + remediation
+- 'aba1a904b0' test(transfer): unblock byte-loopback suite after sender-stats change
+- '9519b62812' test(transfer): sender stats finalize + history delete/clear guards
+- 'cbf1b53cf2' test(transfer): cover source reclaim gating, confinement, marker sweep
+- '22d0488357' test(backups,auth): stabilize two newly-tracked tests for CI
+- '28a2dfc991' test(transfer): track direct-to-dest and reconcile test files
+- '2733005049' test(transfer): cover direct-to-dest write, cleanup scoping, and dest writability
+- '9b0b06f687' test(transfer): sync broker fixture copy with the additive landing-path-hint field
+- '0148c06ed0' test(transfer): lock incoming-offer dest-hint mapping and null safety
+
+### 🎨 Style Changes (5)
+- '08bb112571' style(transfer): clarify the not-advertising marker comment
+- '9fcd56aa94' style(transfer): friendlier peer names and a clear clickable-node cue in the cockpit
+- '0680142ab2' style(transfer): lay the node-map out horizontally to fill the wide panel
+- '5b1c4072d1' style(transfer): polish live speed gauge and history detail panel
+- '863b8b4b84' style(transfer): compact history reclaim action column
+
+### 🔧 Maintenance (1)
+- '72511dfba8' chore(tests): track test sources so CI stops silently dropping them
+
+### 📝 General Changes (2)
+- '3dcdd58f82' ci(bytecode): assert node version pins agree across all surfaces
+- '66bc0e2d97' ci(bytecode): pin node + bytenode and boot-smoke every .jsc entry
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-07-09
+- **Version**: 4.0.1.2172
+- **Previous Version**: v4.0.1.1806
+- **Release Type**: stable

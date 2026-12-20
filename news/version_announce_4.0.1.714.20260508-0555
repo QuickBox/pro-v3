@@ -1,0 +1,21 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.714
+date: 2026-05-08 05:55 UTC
+previous: 4.0.1.711
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.714
+
+### 🐛 Fixes & Improvements (1)
+- 'b651c1b3' fix(vpn): use sudo cat to read plex Preferences.xml in customConnections override
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-05-08
+- **Version**: 4.0.1.714
+- **Previous Version**: v4.0.1.711
+- **Release Type**: stable

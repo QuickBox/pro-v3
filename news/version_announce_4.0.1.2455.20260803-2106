@@ -1,0 +1,38 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.2455
+date: 2026-08-03 21:06 UTC
+previous: 4.0.1.2445
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.2455
+
+### 🧩 New Features (1)
+- 'ba0a73744' feat(build): fail bytecode build on a Node version mismatch
+
+### 🐛 Fixes & Improvements (3)
+- 'f2143ec2a' fix(deps): clear the fast-uri and undici security advisories
+- '95b84d9b8' fix(installer): make dependency audit informational, never fatal
+- '47edf4524' fix(toast): persistent live region and AA-legible variant palette
+
+### 🧪 Tests (4)
+- '60b05287c' test(security): use an RFC 5737 documentation IP in the firewall rules fixture
+- 'a5e431a85' test(security): use RFC 5737 documentation IPs in netns/rule-signature/openvpn fixtures
+- '0a0348602' test(security): use RFC 5737 documentation IPs in firewall/fail2ban/vpn fixtures
+- '62461c2b5' test(contracts): give full-app contract checks a generous timeout
+
+### 🔧 Maintenance (1)
+- '96d5523f8' chore(deps): bump brace-expansion from 5.0.8 to 5.0.9
+
+### 📝 General Changes (1)
+- '1554d88a1' chore(deps)(deps): bump the minor-and-patch group with 2 updates
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-08-03
+- **Version**: 4.0.1.2455
+- **Previous Version**: v4.0.1.2445
+- **Release Type**: stable

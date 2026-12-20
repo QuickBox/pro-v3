@@ -1,0 +1,28 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.512
+date: 2026-04-10 19:39 UTC
+previous: 4.0.1.503
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.512
+
+### 🧩 New Features (3)
+- '812755c7' feat(config-editor): gate save controls in not-initialized state
+- '17816a1b' feat(config-editor): add 'ConfigEditorNotInitialized' empty-state panel
+- '4e85c076' feat(config-editor): surface 'CONFIG_NOT_INITIALIZED' for missing-file case
+
+### 🐛 Fixes & Improvements (3)
+- '4349ad34' fix(config-editor): privileged write fallback for user-owned app configs
+- '41af6cf1' fix(apps): config editor extension/format drift for autodl, pyload, thelounge
+- 'fc6da66a' fix(apps): point Flood config editor at real 'users.db' and force JSON type
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-04-10
+- **Version**: 4.0.1.512
+- **Previous Version**: v4.0.1.503
+- **Release Type**: stable

@@ -1,0 +1,47 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.4345
+date: 2026-11-21 23:27 UTC
+previous: 4.0.1.4319
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.4345
+
+### 🐛 Fixes & Improvements (18)
+- '52dcb57825' fix(search): reopen the panel when the already-focused search input is clicked
+- '172a8c0edf' fix(search): keep keyboard focus when Cmd+K closes the panel from inside it
+- '63fce5b6b7' fix(search): close the suggestions panel when keyboard focus leaves it
+- '27dc052b07' fix(apps): keep the WireGuard row's enablement when the unit-file read fails
+- 'cac5aa89de' fix(apps): read WireGuard unit enablement from the instances, not the template
+- '0913cd7678' fix(apps): report the real aggregate state of the WireGuard units on its row
+- 'f3fc5f28d9' fix(vpn): decide a staged routing profile from its own applied date
+- '33de1fa507' fix(vpn): keep staged and mixed-case routing profiles in the installed-app filter
+- 'd185a337da' fix(vpn): skip routing profiles of removed apps in the monitor's check pass
+- '4a762cfa8e' fix(vpn): keep the monitor's first sweep from acting on stale profiles
+- '4be45725e8' fix(apps): publish tunnel status before slow work and drop ghost rows
+- 'e2d1530993' fix(apps): share one wait between app-list polls after a restart
+- 'dd3a7f06cd' fix(apps): describe Disk Quota truthfully and give utility rows one shape
+- '81d1f97d88' fix(apps): count only connected tunnels and wait for the first status after a restart
+- '8ca33b1c2c' fix(apps): resolve Disk Quota to its real unit and report no running state
+- 'f07da58876' fix(apps): count app-routing tunnels in the WireGuard and OpenVPN rows
+- 'de7ed28955' fix(apps): follow the installed PHP version for ruTorrent and phpMyAdmin status
+- '73812bdf0f' fix(apps): save app template overrides on MariaDB installs
+
+### ⚡ Performance (1)
+- '2ee0b8921d' perf(apps): cache the installed PHP version lookup for shared PHP apps
+
+### 📚 Documentation (1)
+- '15a257f0f3' docs(apps): add the utility runtime kind to the app status audits
+
+### 🧪 Tests (1)
+- '4123fcc9ee' test(search): cover the search focus-leave and Escape guards
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-11-21
+- **Version**: 4.0.1.4345
+- **Previous Version**: v4.0.1.4319
+- **Release Type**: stable

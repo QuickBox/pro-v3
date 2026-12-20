@@ -1,0 +1,21 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.375
+date: 2026-03-26 04:59 UTC
+previous: 4.0.1.372
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.375
+
+### 🐛 Fixes & Improvements (1)
+- '2b3ab969' fix(status): expose dashboard version error and improve Central error messages
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-03-26
+- **Version**: 4.0.1.375
+- **Previous Version**: v4.0.1.372
+- **Release Type**: stable

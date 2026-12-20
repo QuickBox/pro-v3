@@ -1,0 +1,42 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.3310
+date: 2026-09-23 02:35 UTC
+previous: 4.0.1.3290
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.3310
+
+### 🐛 Fixes & Improvements (16)
+- '77b003c7dbe' fix(i18n): rejoin split hyphenated terms and ranges in Danish descriptions
+- 'f46fb2e719b' fix(i18n): re-translate the French Unmanic and Dispatcharr descriptions
+- 'f5e8b583878' fix(i18n): correct "ships" mistranslations in French app descriptions
+- 'e1f4feb88a9' fix(i18n): re-translate garbled Danish app descriptions
+- '06973bb719d' fix(i18n): remove text wrongly added to German media server name fragments
+- '7a176c27823' fix(i18n): re-translate garbled Spanish app descriptions
+- 'c69537e82f9' fix(i18n): re-translate garbled French app descriptions
+- '572bae8af78' fix(i18n): re-translate garbled Simplified Chinese app descriptions
+- 'f2a29d04cbf' fix(i18n): re-translate garbled Brazilian Portuguese app descriptions
+- '95f2db92715' fix(i18n): use the fail2ban term "Jail" in German app descriptions
+- '03329424c0f' fix(i18n): correct Danish machine-draft dashboard translations
+- 'a2801463a9e' fix(i18n): correct German machine-draft dashboard translations
+- '11aeb08309c' fix(i18n): correct Simplified Chinese machine-draft dashboard translations
+- '5a3bc84b490' fix(i18n): correct Brazilian Portuguese machine-draft dashboard translations
+- '30ec0de8e9a' fix(i18n): correct Spanish machine-draft dashboard translations
+- '566f828db63' fix(i18n): correct French machine-draft dashboard translations
+
+### 🧪 Tests (1)
+- 'd20eef3cb83' test(i18n): guard machine-draft catalog typography
+
+### 🔧 Maintenance (1)
+- '9b5c30af2d4' chore(ci): register catalog typography test as frontend-crossing
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-09-22
+- **Version**: 4.0.1.3310
+- **Previous Version**: v4.0.1.3290
+- **Release Type**: stable

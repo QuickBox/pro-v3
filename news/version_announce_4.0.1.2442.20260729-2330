@@ -1,0 +1,136 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.2442
+date: 2026-07-29 23:30 UTC
+previous: 4.0.1.2172
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.2442
+
+### 🧩 New Features (11)
+- '190fd30bf' feat(ui): shared Console primitive for dark log surfaces
+- '59d54eb2f' feat(audit): take the locked category list from the server instead of assuming it
+- 'e0d01edde' feat(audit): name the always-recorded categories from the server, not a local copy
+- '51a425530' feat(audit): tell the dashboard which categories cannot be switched off
+- '9f5d5ff23' feat(audit): show which categories cannot be switched off
+- '542023654' feat(audit): always record security events, even when audit logging is off
+- 'f3d84597f' feat(audit): let the log be narrowed to records whose origin was never stored
+- '02c237dbb' feat(audit): record settings changes that were refused, not just the ones that saved
+- '3fefb8823' feat(audit): show whether the server or a browser reported each event
+- 'b0902a2bd' feat(audit): record whether the server or a browser reported each event
+- '33499bbde' feat(notifications): strip secrets from streamed operator consoles
+
+### 🐛 Fixes & Improvements (55)
+- 'b5c8270ee' fix(packages): update-to-latest reaches the newest compiled major
+- '23aed7f39' fix(ui): un-bake border and radius from the Console surface
+- '773cf3684' fix(logs): legible console tokens on light themes
+- '82e347e99' fix(diagnostics): disambiguate the standard-export masking notice
+- 'dbcf1d6ab' fix(security): word-boundary the NordVPN firewall comment match
+- '35a7900dd' fix(transfer): stop the notifications-bell SSE 403 reconnect loop
+- 'fac14f7fb' fix(audit): render refused settings changes in the live feed
+- 'd105db00d' fix(streaming): reject a media reply that carries no body
+- '5f4372557' fix(streaming): tell a dead Plex key apart from an unreachable server
+- 'f713a8fe7' fix(streaming): keep failed Plex lookups distinct from empty answers
+- '6ce8080ea' fix(streaming): back-fill TMDB ids for Plex and stop retrying what cannot resolve
+- 'f57ed75d8' fix(streaming): stop asking Plex for Emby-only library endpoints
+- '54a7fac23' fix(apps): read media server presence from installs, not the app catalog
+- '57a7f0111' fix(settings): drop a non-key entry from a rejection audit row at the emitter
+- 'cec7758f6' fix(security): key vendor adapter names by vendor, and cover the tunnel-named-after-an-account case
+- '0bddacb95' fix(diagnostics): classify adapter names from one family list, and stop keeping two addresses that name a host
+- '29b53da1b' fix(diagnostics): name the two address families the export mask replaces
+- '1c767a62e' fix(diagnostics): keep an address only when it names nothing, and stop over-masking adapters
+- '8b9507a16' fix(diagnostics): state what the export mask keeps, not only what it replaces
+- '5ef403330' fix(diagnostics): replace host identity in support exports instead of shortening it
+- '92f887d5c' fix(build): scan every Node tree in the router waiver's premise check
+- '73aae7571' fix(build): close three gaps in the router waiver's premise check
+- '85dcd8e35' fix(deps): declare the react floor the router actually requires
+- '2060492b1' fix(deps): move the router past the request-forgery advisory
+- '6881ae3a0' fix(deps): pin the schema validator past the flatten() crash advisory
+- '6d2e27a8b' fix(deps): raise the static file server past the path-traversal advisories
+- '6579bcf7c' fix(audit): stop a busy database stretching startup to thirty seconds
+- 'f38f4ad88' fix(diagnostics): report which audit categories cannot be switched off
+- '9525c74c0' fix(audit): give an unrecorded origin the same weight in the table as in the console
+- '10e0cbe1b' fix(audit): record who edited an email or notification template
+- '0c12af462' fix(audit): say on the toggle itself that security events are still recorded
+- 'de24b5354' fix(audit): keep audit logging working when a schema upgrade cannot run
+- 'b9e0a281d' fix(audit): make the live console readable on light themes and let rare values stand out
+- '6c3009f69' fix(audit): make the event-origin colours legible on every theme
+- '1d73064a5' fix(audit): let the log be filtered and exported by where a record came from
+- 'e2ec339d0' fix(audit): name the account behind a user-settings change
+- '93aa06d96' fix(deps): move react-router-dom to 7.18.1 to clear two advisories
+- 'a1e49f37d' fix(deps): raise find-my-way past the HTTP/2 request-flood advisory
+- '50e7db910' fix(network): classify an embedded IPv4 tail by the prefix carrying it
+- '25c1c4522' fix(network): keep private addresses in the copied speedtest console
+- '6490f0398' fix(network): state only what the speedtest copy actually guarantees
+- '3499e0920' fix(network): mask the speedtest console on copy, not on screen
+- '21c6e6a56' fix(packages): stop the install console carrying this server's identity
+- '41994cfe8' fix(network): mask a failed test's stored error message too
+- '3c12d24e8' fix(network): stop the speedtest console carrying this server's address
+- '9034092fa' fix(audit): close the nginx-path drift guard family with a real tokenizer
+- '919b15475' fix(audit): stop the path guard reading half a directory name as the whole one
+- 'c2c0265f3' fix(audit): make the nginx path guard fail closed, not silently green
+- '77ccb2826' fix(audit): mask the account a record names, not only the account that acted
+- '7fb62b1f9' fix(audit): stop the request path handing back the identity the mask removed
+- '21d719527' fix(news): serve the real announcement feed on demo installs
+- 'c59d7a3c3' fix(uploads): serve bundled app logos so they stop 404ing
+- '94b4f654f' fix(demo): show the dashboard version instead of "unavailable"
+- '002a37041' fix(update): say so when dependencies are resolved outside the lockfile
+- 'b2321024b' fix(ui): stop entrance animations inheriting an offset from a parent panel
+
+### 🔧 Code Refactoring (4)
+- '9d60172e5' refactor(settings): drop a rejection-guard rule no input could ever reach
+- 'e65f7b938' refactor(audit): compute the always-recorded categories instead of listing them twice
+- 'fc34112fe' refactor(audit): stop the browser reporting settings changes the server already logs
+- 'c2fa48a2e' refactor(ui): hold the anchored panel ref steady across renders
+
+### ⚡ Performance (1)
+- 'b67824284' perf(tests): apply the test schema once per suite instead of once per file
+
+### 📚 Documentation (6)
+- '674cb8aa6' docs(diagnostics): record why the export hint says "custom names" and not more
+- '935941db8' docs(diagnostics): say why the two address families differ, and make the mask tests prove their own premise
+- 'f21f4471b' docs(deps): state the audit gate as a requirement, not a passing result
+- '10a0b5ccc' docs(audit): record why the startup index wait is bounded rather than moved
+- 'e2d7e5966' docs(audit): record why browsers may only report four event categories
+- '1d894b7d5' docs(ci): explain why the audit gate sits at the default level
+
+### 🧪 Tests (12)
+- '3dbd60ec1' test(streaming): give the media database suites their own file
+- 'efc8b5e7a' test(audit): check every value a refusal record carries, not just the field names
+- '29604a4f1' test(audit): verify the refusal check can actually read every emitting file
+- 'd78c924a3' test(audit): check that nothing unexpected reaches the settings-refusal helper
+- '24510bbad' test(audit): find the files a check covers by their imports, not by text search
+- '1130ad738' test(audit): close two gaps a passing suite was hiding
+- '05616f9fc' test(audit): check the always-recorded categories by behaviour, not by source text
+- '5000f52b1' test(audit): harden the guard against secrets reaching a rejection record
+- 'da374e1a4' test(diagnostics): gate added optional fields against silent bundle drop
+- '061fbc3bf' test(network): cover the client half of the console export boundary
+- '12e092869' test(audit): key the nginx-path acknowledgements to their line, not a byte
+- '53df3173d' test(audit): re-point the nginx-path acknowledgement at its moved line
+
+### 🎨 Style Changes (1)
+- '0728198ac' style(audit): lift refused-marker contrast to meet AA in the live feed
+
+### 🔧 Maintenance (2)
+- '634e3ada7' chore(deps): ignore declined major bumps in dependabot
+- '6f953b3a7' chore(build): waive the router Node floor that covers an entry we never load
+
+### 📝 General Changes (8)
+- 'ae374149b' ci(release): drop stale runner-distro qualifier in D-Bus test comment
+- '2afc0e35d' ci(release): ensure static libc before shc compile
+- '2be3ee92b' ci(release): static-link shc bootstrap binaries so they run on all distros
+- 'f80310859' chore(deps)(deps): bump the minor-and-patch group with 5 updates
+- '97b1e36d3' ci: raise the production build timeout to 30 minutes
+- 'b8749735a' chore(deps)(deps): bump the minor-and-patch group with 5 updates
+- 'ba105c53f' Revert "fix(packages): stop the install console carrying this server's identity"
+- '37ec97022' ci(release): stop uploading release zip to metered Actions storage
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-07-29
+- **Version**: 4.0.1.2442
+- **Previous Version**: v4.0.1.2172
+- **Release Type**: stable

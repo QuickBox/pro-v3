@@ -1,0 +1,52 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.460
+date: 2026-04-07 15:51 UTC
+previous: 4.0.1.423
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.460
+
+### 🧩 New Features (10)
+- '5aa17e45' feat(packages): add 'versionSelectable' field to gate version selector per app
+- 'ac85e519' feat(apps): add version reinstall mode to AppUpdateModal
+- 'fb63e21e' feat(hooks): extend useAppUpdate to support version and reinstall action
+- 'b5699f16' feat(packages): show dynamic version selection for compiled-packages install/reinstall
+- 'c4240c0a' feat(apps): wire 'VersionSelectorPopover' into 'AppTableRows' for compiled-packages apps
+- '9ba64f13' feat(apps): add 'versionSource' field to 'DiscoveredApp' type
+- 'ec771074' feat(apps): integrate compiled-packages apps into channel and update pipeline
+- '2751ed40' feat(apps): add versionSource to type registry, definitions, and API response
+- '177f143b' feat(apps): add version selector UI, update badge, and hide-update for torrent clients
+- 'b3f7a5b7' feat(apps): add dynamic version catalog from packages.lst and hide-update support
+
+### 🐛 Fixes & Improvements (17)
+- 'dfdab8db' fix(packages): limit install/reinstall version picker to rtorrent and transmission
+- 'e0c330b3' fix(packages): restore version selection in install/reinstall dialog for all compiled-packages apps
+- 'c8f5dca5' fix(packages): use compiled-packages catalog for update availability check
+- '90dbd62e' fix(packages): map compiled-packages version selection to app-specific CLI flags
+- '1ffbb1e9' fix(apps): wire version selection popover to AppUpdateModal with live console output
+- '16312854' fix(packages): add compiled-packages version flag to install/reinstall/update CLI commands
+- '0b21ccbc' fix(apps): wire version selection callback in dashboard version popover
+- '39af3670' fix(packages): filter legacy Transmission versions below 3.00 from version selector
+- '755bf5dd' fix(apps): wire hide-update state and callback for compiled-packages version selector
+- '15e7e570' fix(ux): match version selector trigger to channel badge aesthetic
+- '7ca739c5' fix(apps): split packages.lst on whitespace instead of tabs
+- '87faac88' fix(apps): stop setting 'channel' to version for compiled-packages apps
+- '5398ec60' fix(apps): return actual compiled versions from channel API instead of branch names
+- '2ab9b224' fix(apps): remove redundant comments and include 'version' file
+- 'bbd9810d' fix(apps): remove hardcoded 'installVersions' from compiled-packages definitions
+- 'eb8298b9' fix(ci): pin Node.js to exact version matching installer target
+- 'a436445f' fix(install): add shellcheck directives for dynamic source and unused function
+
+### 🔧 Code Refactoring (1)
+- 'a2bbd1dd' refactor(packages): remove compiled-packages handler from channel endpoint
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-04-07
+- **Version**: 4.0.1.460
+- **Previous Version**: v4.0.1.423
+- **Release Type**: stable

@@ -1,0 +1,22 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.379
+date: 2026-03-26 05:26 UTC
+previous: 4.0.1.375
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.379
+
+### 🐛 Fixes & Improvements (2)
+- '14e9bc03' fix(nav): use system-wide media server check for WSD visibility gate
+- 'fea446a2' fix(maintenance): add sudo to qb CLI spawn for root privilege escalation
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-03-26
+- **Version**: 4.0.1.379
+- **Previous Version**: v4.0.1.375
+- **Release Type**: stable

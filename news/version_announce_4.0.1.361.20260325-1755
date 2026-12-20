@@ -1,0 +1,21 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.361
+date: 2026-03-25 17:55 UTC
+previous: 4.0.1.359
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.361
+
+### 🐛 Fixes & Improvements (1)
+- '6054d16c' fix(version-check): use DB-stored public IP instead of network interface detection
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-03-25
+- **Version**: 4.0.1.361
+- **Previous Version**: v4.0.1.359
+- **Release Type**: stable

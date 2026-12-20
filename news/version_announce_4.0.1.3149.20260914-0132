@@ -1,0 +1,92 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.3149
+date: 2026-09-14 01:32 UTC
+previous: 4.0.1.3059
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.3149
+
+### 🧩 New Features (23)
+- 'cef10316e7' feat(hardware): add a writeback cleanup card to Hardware Health
+- '24e6b39ad1' feat(hardware): add writeback-livelock check and apply endpoints
+- 'dbef9d4064' feat(vpn): choose the target user when staging an app-routing profile
+- 'e83ef91392' feat(vpn): serve routable-app presentation from the backend registry
+- 'a244485f05' feat(vpn): surface IPTVBoss in the app-scoped routing card
+- '4f6657bd71' feat(vpn): register IPTVBoss as a routable app for app-scoped VPN routing
+- 'bd18079b47' feat(iptvboss): serve synthetic log data in demo mode
+- 'cc8376c211' feat(logs): anchor History and IPTVBoss sync consoles to the latest line
+- '2304ca8445' feat(apps): richer app links + fuller IPTVBoss XC Server panel
+- 'f659ca0dfc' feat(iptvboss): add a Backup & Restore tab to the app expansion
+- 'd4a893489a' feat(iptvboss): Recent Sync tab with live counters and per-source detail
+- '3a552a12c9' feat(iptvboss): add a read-only Recent Sync view to the XC Server panel
+- '13dd1be1bd' feat(iptvboss): surface the XC Server sync log file in the app log panel
+- 'd4696f93cc' feat(apps): open IPTVBoss XC Server Console from the row launch icon
+- 'b790e26300' feat(apps): IPTVBoss desktop access shows both remotes plus a caution badge
+- '8d17e53341' feat(apps): Apply/Reload control on the IPTVBoss XC Server panel
+- 'f1bf3f768f' feat(apps): distinct Failed status for crash-looping apps
+- 'b0ff1c83e9' feat(iptvboss): add the baseline update pill to the bespoke app row
+- 'f858e70d0f' feat(logs): add a line-wrap toggle to the log console
+- '427658d8da' feat(apps): route IPTVBoss to noVNC/x2go for desktop access
+- '53e992c0c2' feat(apps): add IPTVBoss brand logo
+- 'a8847fedca' feat(iptvboss): bespoke App Dashboard row with XC Server and processing panels
+- 'bccb4ec1ff' feat(iptvboss): add IPTVBoss app definition and processing backend
+
+### 🐛 Fixes & Improvements (21)
+- '582ed05874' fix(iptvboss): read XC Server sync from the journal when the log file is empty
+- '68a89e1d56' fix(writeback): accept null ext4 inode count as unknown
+- '73755a21f4' fix(app-routing): allow the startlimit drop-in in the sudoers policy
+- 'c4e24dd14f' fix(vpn): match static service units by full name in routable-app discovery
+- '5519af71bd' fix(iptvboss): populate demo sync-status counters
+- '08d4680aa5' fix(iptvboss): span the recent NoGUI log files for sync visibility
+- 'c78c9469cf' fix(iptvboss): read the sync log and parse its inline timestamps
+- '73a4eb06aa' fix(apps): drop the IPTVBoss Server Console notice from the panel
+- '5faf6066e3' fix(apps): show IPTVBoss console notice only before SSL is attached
+- '3d67af0581' fix(iptvboss): parse systemd USec timestamps in either form
+- 'df63f1e5de' fix(apps): IPTVBoss no-remote case uses a warning callout not a badge
+- '753dbbfaea' fix(apps): IPTVBoss uses the standard app row with a bespoke expansion
+- '7f4fff8f10' fix(apps): crash-looping unit no longer reads as running
+- 'b7005b327e' fix(apps): show the IPTVBoss XC endpoint as plain text
+- 'e9aabc07e3' fix(apps): view-protect the IPTVBoss port like other apps
+- '5c31791933' fix(apps): stop opening the IPTVBoss XC endpoint as a browser launch
+- '692a0fac72' fix(apps): drop the Launch link on the IPTVBoss row
+- '417d9501ef' fix(apps): register IPTVBoss in the app catalog so its log stream resolves
+- '44e4cb3aec' fix(apps): align IPTVBoss app definition to the re-homed install
+- '540c3e2d57' fix(deps): bump nodemailer to ^9.1.1 to clear audit advisories
+- '58c8cb854e' fix(iptvboss): theme-safe error alert and tab a11y in processing panel
+
+### 🔧 Code Refactoring (4)
+- 'd9fbda7faf' refactor(vpn): read routable-app presentation from the backend payloads
+- 'c9027b6416' refactor(apps): IPTVBoss XC tab inherits the shared app-details body
+- 'ea0d3c99e7' refactor(iptvboss): retire the dashboard Processing side
+- '349be1e9a3' refactor(ssl): drive SSL Control targets from app definitions
+
+### 📚 Documentation (2)
+- '7bb7f3723c' docs(iptvboss): correct XC port column to 'software_port' in the definition comment
+- 'b29867c3ee' docs(jellyfin): stop claiming we compile jellyfin-ffmpeg from source
+
+### 🧪 Tests (1)
+- '0684ecdcbc' test(fail2ban,audit): construct mocked classes with a function impl
+
+### 🔧 Maintenance (5)
+- 'e2f4fafff8' chore(comments): drop internal document paths from source comments
+- '3dbd389478' chore(comments): describe build stages by behaviour instead of phase labels
+- 'aa3b774a8a' chore(comments): remove stale tracker references and process labels from source comments
+- 'ff82880fde' chore(deps): migrate vitest 3 to 5 and clear the audit-gate allowlist
+- 'cf3ff48e63' chore(ci): governed expiring allowlist in the npm audit gate
+
+### 📝 General Changes (4)
+- '354e2c911f' chore(deps)(deps): bump the minor-and-patch group with 4 updates
+- '1792ac1f9b' ci(deps): ignore typescript majors, a compiler major is a tracked migration
+- '04832cb94a' ci(deps): ignore vite majors while the override pins the 6.x line
+- '76f722b9d5' chore(deps)(deps): bump the minor-and-patch group with 11 updates
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-09-13
+- **Version**: 4.0.1.3149
+- **Previous Version**: v4.0.1.3059
+- **Release Type**: stable

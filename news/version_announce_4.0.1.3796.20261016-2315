@@ -1,0 +1,56 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.3796
+date: 2026-10-16 23:15 UTC
+previous: 4.0.1.3768
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.3796
+
+### 🧩 New Features (3)
+- '53c9b59a9' feat(demo): serve seeded download clients and rows from one shared dataset
+- 'ce6ff8720' feat(showcase): keep the preview on the dashboard and add tour pins
+- '8b6d66c31' feat(showcase): add a browser-only build of the App Dashboard for the website
+
+### 🐛 Fixes & Improvements (14)
+- 'dd141205e' fix(showcase): show only a tour pin's dot when no label spot is clear
+- 'a6ad58801' fix(showcase): hide tour pins whose target scrolled under the top bar
+- '4d9cb9530' fix(demo): name the SABnzbd state folder after the viewing user
+- '8ab9b36d4' fix(showcase): place tour pin labels clear of other controls
+- '265dac0e8' fix(showcase): match the host site's scrollbars inside the frame
+- '949275659' fix(showcase): plain scrims and a themed scrollbar inside the scaled frame
+- '29b21f301' fix(showcase): keep tour pins off overlays and their targets' text
+- '1a9f902d4' fix(showcase): drop deprecated apps from the preview data and tidy the alert text
+- 'a9d2809dc' fix(showcase): keep the nudge clear of the dashboard's last rows
+- 'a17cdd11f' fix(showcase): let the nudge replace a refused write's failure toast
+- '750ffd106' fix(theme): apply the theme class before charts re-render
+- 'e1d127fe0' fix(showcase): show the nudge above dialogs without taking focus
+- '3524029b4' fix(api): clarify the telemetry help text
+- '20fc57b0e' fix(api): describe what telemetry sends
+
+### 🔧 Code Refactoring (1)
+- '684eb62ca' refactor(showcase): build the download fixtures from the shared demo dataset
+
+### 📚 Documentation (3)
+- '6d3f96fcf' docs(knowledge): point to the new home of the internal docs
+- 'f4cb541ca' docs(license): keep license boilerplate out of the notices copyright column
+- 'b4f67655d' docs(license): add the QuickBox Pro license and dependency notices
+
+### 🧪 Tests (1)
+- 'fe06e17b8' test(showcase): cover the host bridge, link guard and tour pins
+
+### 🔧 Maintenance (1)
+- 'd0f47c0fe' chore(repo): remove internal tooling notes
+
+### 📝 General Changes (1)
+- '735a30d36' chore(deps)(deps): bump the minor-and-patch group across 1 directory with 21 updates
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-10-16
+- **Version**: 4.0.1.3796
+- **Previous Version**: v4.0.1.3768
+- **Release Type**: stable

@@ -1,0 +1,47 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.533
+date: 2026-04-14 01:30 UTC
+previous: 4.0.1.512
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.533
+
+### 🧩 New Features (7)
+- 'f942620a' feat(db): enforce one install row per user per app in user_software
+- '772108d0' feat(vpn/ui): add qBittorrent routing controls to VpnAppRoutingCard
+- 'ce16cb57' feat(vpn/ui): extend app-routing types + hook for qBittorrent tuning
+- '97be0812' feat(vpn): Zod enable payload + app-scoped route wiring
+- '5e74d298' feat(vpn): per-profile kill-switch threshold in health monitor
+- '3593933f' feat(vpn): finish async octet refactor + qbittorrent peer-port DNAT
+- 'f169261c' feat(vpn/schema): add vpn_app_subnet table, peer_listen_port, and qbittorrent type
+
+### 🐛 Fixes & Improvements (5)
+- '7e1e6d18' fix(db): clean up duplicate install rows and install the new unique index at boot
+- 'cdf862f0' fix(vpn): qBittorrent WebUI reachability via netns-scoped loopback DNAT
+- '59bef288' fix(vpn): harden subnet allocator against backcompat octet collision
+- '4364a777' fix(vpn): alias long app IDs to short veth interface names
+- '5f816b57' fix(data): self-heal empty-string integer ports on boot
+
+### 🔧 Code Refactoring (1)
+- '6124a967' refactor(vpn): async getVethIps + qbittorrent service registration (WIP)
+
+### 🧪 Tests (2)
+- '008094c7' test(db): guard against ever creating two install rows for the same app
+- 'f0561a1d' test(data): add boot sweep contract test for empty-string port heal
+
+### 🎨 Style Changes (1)
+- 'd58c89d3' style(vpn/ui): polish VpnAppRoutingCard qBittorrent tuning controls
+
+### 📝 General Changes (1)
+- 'aab933c1' revert(data): drop force-added boot sweep test file
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-04-14
+- **Version**: 4.0.1.533
+- **Previous Version**: v4.0.1.512
+- **Release Type**: stable

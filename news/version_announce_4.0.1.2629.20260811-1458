@@ -1,0 +1,136 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.2629
+date: 2026-08-11 14:58 UTC
+previous: 4.0.1.2455
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.2629
+
+### 🧩 New Features (32)
+- 'c073cdb7f' feat(apps): noVNC web-desktop password control on the app dashboard
+- '0d38e8b1a' feat(novnc): owner-scoped set and reveal endpoints for the noVNC web-desktop password
+- 'ba2935a22' feat(logs): read OpenVPN connect logs, resolve nested logs, drop ruTorrent stub
+- '561b303b0' feat(media-requests): give fulfilled-unverified its own end-state shelf
+- 'a8f68fc68' feat(media-requests): surface purged history as an unobtrusive list footnote
+- 'abbfff3aa' feat(media-requests): render the fulfilled-unverified history status
+- '2d4ae0a5c' feat(media-requests): aggregate purged history that carries no id
+- 'cdbd811dd' feat(media-requests): restore the settings cog, opening the flyout in place at the zone
+- '96c9de785' feat(media-requests): persist per-user requests grid density preference
+- '6101a1d51' feat(media-requests): dashboard-owned request-history ledger
+- '99413960c' feat(media-requests): box-wide install gating, key reveal, list view prefs
+- '966d02d11' feat(media-requests): add provider settings zone and library links
+- '1f370d676' feat(media-requests): DB-first key precedence, settings endpoints, portal gate
+- '5745c6ec8' feat(media-requests): add box-level provider settings and contract
+- '3a1454b93' feat(apps): lay out app Operations actions in a three-column grid
+- '098969a69' feat(rutorrent): state the server-wide consequence in the plugin toast copy
+- '316ef151e' feat(apps): confirm ruTorrent plugin install/remove with a success toast
+- '56a358e68' feat(rutorrent): ACL-gate the plugin manager to admins the sysop chooses
+- 'b4946ba2f' feat(apps): render ruTorrent Plugins in a responsive 3-column grid
+- 'b8f21cdef' feat(playground): restore media-proxy endpoints in the catalog
+- '20b490203' feat(playground): add API Playground catalog metadata for admin endpoints
+- 'f59c6d846' feat(playground): add API Playground catalog metadata for auth endpoints
+- '3f066bf1d' feat(playground): add API Playground catalog metadata for user self-service endpoints
+- 'd6b90d22b' feat(playground): add API Playground catalog metadata for package and app endpoints
+- '34e9a03ec' feat(playground): add API Playground catalog metadata for system endpoints
+- '1c6e47563' feat(playground): add API Playground catalog metadata for streaming endpoints
+- '3d0f5fc8f' feat(playground): add API Playground catalog metadata for content asset endpoints
+- '4ef5d083e' feat(playground): add API Playground catalog metadata for transfer endpoints
+- '4eb57bcbe' feat(rutorrent): expose plugin endpoints in the API Playground
+- '516b56144' feat(rutorrent): confirm before removing a plugin server-wide
+- '97b3d68c4' feat(apps): add ruTorrent plugins management popover to app details
+- '086876b88' feat(rutorrent): dashboard-driven server-wide plugin management
+
+### 🐛 Fixes & Improvements (51)
+- '3148d8e3f' fix(downloads): open browser on the clicked download client
+- '1a5aaff0d' fix(novnc): derive password badge from the actual store, not a cached flag
+- '3ad554198' fix(novnc): tidy password-control comment
+- 'b563c5ec8' fix(apps): disambiguate the two noVNC password eye toggles and announce errors
+- 'aa582ca6a' fix(scripts): typecheck-clean the schema-sql and env-sync generators
+- '71ea671e4' fix(security): word-boundary the CrowdSec firewall comment matcher
+- '9df4f0baf' fix(security): word-boundary the Mullvad and Proton firewall comment match
+- '0cac0e70c' fix(api-playground): correct catalog auth levels and body params
+- '78156b63f' fix(api-playground): bound and tear down streaming endpoint execution
+- '209598395' fix(app-logs): parse bare-epoch and date-command log timestamps
+- '5e6b041da' fix(logs): theme-aware app log console with AA-safe times
+- '0a4db7805' fix(app-logs): lift dim timestamp contrast in the live log feed
+- '3edaa3574' fix(app-logs): render log history on the always-dark console surface
+- '8a79146b7' fix(app-logs): render each line's verbatim written time in the viewer
+- '64010585b' fix(app-logs): show each line's verbatim written time, not a shifted clock
+- 'dc506a24e' fix(app-logs): resolve yearless syslog dates to the most recent past occurrence
+- 'd25c48d7f' fix(app-logs): clear file-recency indicator on switch to the journal
+- '87aa11977' fix(app-logs): render untimed log lines without a fabricated clock
+- 'fc041667b' fix(app-logs): stamp file log lines with their real write time, not connect time
+- 'ceb924e7b' fix(deps): update nanoid to 3.3.18 to clear a high-severity advisory
+- '18a2f038f' fix(logs): harden the privileged log reader and report accurate log counts
+- 'b58c75337' fix(logs): correct log-viewer state contrast and readability messaging
+- 'f6be0716f' fix(logs): surface real stream states in the Application Logs viewer
+- '459872ba7' fix(logs): show a clear error when an admin opens a log they cannot read
+- '45837d04c' fix(logs): stop the Application Logs tab waiting forever on unreadable logs
+- '48a798ace' fix(packages): only badge torrent-client updates that are strictly newer
+- '7e27d45a3' fix(packages): stop update-to-latest from downgrading on a stale catalog
+- '3331e06e4' fix(packages): resolve compiled-packages channel like the CLI and gate update badges by version direction
+- '694e38927' fix(media-requests): make the history shelf wording true of every row
+- '496095275' fix(media-requests): route all history rows to the fulfilled shelf, not just unverified
+- '4e14c87f7' fix(media-requests): clamp the persisted density on reconcile, not just on load
+- '5772b2c15' fix(media-requests): stack the in-library pill under the provider logo on cards
+- '11c1b9a98' fix(media-requests): persist poster density per user on the requests surface
+- 'a773b4c3b' fix(media-requests): open streaming settings in place on the requests pages
+- '268bfdfe0' fix(media-requests): keep the in-library pager count for a11y focus and announce
+- 'bfc553eda' fix(media-requests): gate the key reveal affordance on server admin, not the manage grant
+- '86d926cfe' fix(media-requests): pin the key reveal to server admin only
+- '41ecf3d4f' fix(media-requests): 401 on unauthenticated GETs; show install owner usernames
+- '830d53a06' fix(media-requests): box-wide presence, key reveal, view prefs, full history
+- '410c2e8b1' fix(media-requests): make streaming settings reachable from the requests surface
+- 'b4e65f415' fix(media-requests): correct the feature-guard comment to fail-open
+- 'b8660a8d2' fix(media-requests): announce the in-library card pill to screen readers
+- '36612e488' fix(media-requests): store provider settings in the WSD feature db, not install config
+- 'e8a484ed1' fix(user-admin): group app-management permissions in their own subsection
+- '0776cbc30' fix(playground): keep media-proxy endpoints out of the catalog
+- '2d15116eb' fix(playground): drop binary media-proxy endpoints from the catalog
+- '5d0417727' fix(rutorrent): restore switch focus after ops and drop filtered-out confirm
+- 'dcefb932d' fix(rutorrent): symmetric store confinement and real-dir plugin catalog
+- 'e0ed50577' fix(rutorrent): flex-fill plugins list and keep toggle focus on busy
+- '9e7bb59c2' fix(rutorrent): elevate plugins popover server-wide warning + a11y
+- 'c3e4b1a1e' fix(apps): correct stale rtorrent version range in app copy
+
+### 🔧 Code Refactoring (1)
+- '4f681aa89' refactor(rutorrent): delegate plugin install/remove to the qb CLI verb
+
+### ⚡ Performance (1)
+- 'dd0c94a6b' perf(logs): stop re-scanning every app's log files on each status poll
+
+### 📚 Documentation (3)
+- 'df9a23d8c' docs(wsd): note the one-time wsd migration script was removed after completion
+- '11d4ac0cb' docs(system): correct the power-control sudoers comment to the qbxdashboard service user
+- '0e6cb5c08' docs(media-requests): correct the autoExpand note after removing the settings gear
+
+### 🧪 Tests (8)
+- 'fbc8ca4c9' test(diagnostics): reach nested optional fields in the masking coverage guard
+- '532e2bd57' test(typecheck): resolve remaining test-tree type errors
+- '2f4b56da5' test(typecheck): fix mock-signature and fixture-shape type errors
+- '56036c120' test(typecheck): add test/script typecheck config and fix first error batch
+- 'b3f0d8460' test(transfer): wait for detached completion chains in byte-loopback
+- '76ce6da57' test(media-requests): clarify id-less backfill row disposition
+- '0b8d32e7f' test(settings): pin wsdRequestsDensity to its 100-200 integer range
+- '8ad93ef35' test(media-requests): cover presence, view prefs, seerr paging, key reveal
+
+### 🎨 Style Changes (1)
+- '5b0317110' style(app-logs): match live-feed time column width to history
+
+### 🔧 Maintenance (1)
+- '3144488f1' chore(playground): drop a stray duplicate comment on the 2fa metadata
+
+### 📝 General Changes (2)
+- '7ffb38022' chore(deps)(deps): bump the minor-and-patch group with 9 updates
+- 'cad72615f' ci(typecheck): gate test and script sources on their own strict typecheck
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-08-11
+- **Version**: 4.0.1.2629
+- **Previous Version**: v4.0.1.2455
+- **Release Type**: stable

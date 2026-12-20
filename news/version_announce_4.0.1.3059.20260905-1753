@@ -1,0 +1,101 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.3059
+date: 2026-09-05 17:53 UTC
+previous: 4.0.1.2943
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.3059
+
+### 🧩 New Features (20)
+- 'd845bcb0d0' feat(changelog): serve a demo-mode changelog fixture so the ahead grouping renders
+- '3c065dd7b3' feat(updates): group upcoming changelogs above installed and history
+- '3aba4e175a' feat(changelogs): gather and flag update-ahead dashboard changelogs
+- '466e03e6dc' feat(hardware-health): selectable notice controls and throttle recency
+- 'bb419ed516' feat(updates): show QuickBox CLI and Dashboard rows in the updates table
+- 'bc38b4a278' feat(hardware-health): admin notice management + throttle recency
+- '42cccf51f7' feat(updates): list QuickBox CLI and Dashboard updates beside APT packages
+- '695a3efd3f' feat(hardware-health): kernel dump history freshness and clear controls
+- '8a2040410d' feat(hardware-health): freshen and clear kernel dump history
+- '6b7a0535e3' feat(nav): Overview is the System Dashboard landing and the menu follows your scroll
+- '31d08d3e92' feat(search): System Dashboard sections in search and the Quick Navigation menu
+- 'e260d62c75' feat(system): report software RAID presence for the sidebar and search
+- 'a09a9bc2bb' feat(search): anchor every System Dashboard section and focus the landed section
+- '24e3b374e6' feat(system): inline product label editing on the Hardware Health platform column
+- '9368eff839' feat(system): admin-editable product label for the Hardware Health platform column
+- '827ef3c695' feat(system): Power profile row and modal in the Hardware Health CPU column
+- '9839c183ec' feat(system): CPU power profile read and change from the Hardware Health panel
+- '43f2978889' feat(demo): hardware health mock shapes from real VM and bare-metal samples
+- '932dac6437' feat(system): hardware health panel on the System Dashboard
+- '701ba420ef' feat(system): hardware health stream, endpoint and diagnostics section
+
+### 🐛 Fixes & Improvements (50)
+- '4cabed7b88' fix(demo): derive all version surfaces from the live install facts
+- '67db4846ec' fix(updates): give a gathered-ahead changelog a Release Date from the central published_at
+- 'b212b3d03a' fix(updates): finalize changelog date-fallback and render the per-source Latest pill
+- 'a839bfb615' fix(updates): match core Current across a channel prefix and badge newest-per-source Latest
+- '388ced3992' fix(updates): order the All changelog list by release date so core interleaves
+- '3eb6ce4371' fix(ci): audit gate reports a retired registry endpoint as UNKNOWN, never a false CI failure
+- '64e54e06ce' fix(updates): mark the installed dashboard release with the Current badge
+- 'a76bf80936' fix(changelogs): flag Current per source so dashboard rows badge correctly
+- '46421b006d' fix(updates): keep the router import out of the updates column module
+- '9cd59f4fac' fix(hardware-health): stop the column-count oscillation at tablet width
+- '315cc61dbd' fix(hardware-health): stack the notices strip cleanly at mobile width
+- '07b96d4b53' fix(updates): guide QuickBox rows to the page and show their command
+- '1107fbeabb' fix(nav): observe late-mounting dashboard section anchors without a time budget
+- 'b38c69f093' fix(hardware-health): tidy the ECC-counters value and dump caption wrapping
+- '99208daaca' fix(hardware-health): stop columns reshuffling when a section expands
+- 'a88639c022' fix(nav): highlight the deepest section once the page is scrolled to its end
+- 'da796579ff' fix(nav): the highlighted section follows the one you chose in side-by-side layouts
+- '32ed9b12aa' fix(system-dashboard): Overview and System Dashboard land at the very top of the page
+- 'd946800814' fix(search): group results under the dashboard they belong to
+- 'e502c6a132' fix(system-dashboard): Overview lands on the page header and Diagnostics opens expanded
+- '395778b1fe' fix(system-dashboard): drive overview metric strip by container width
+- '5d0048ce2c' fix(system-dashboard): wrap Quick Actions labels and drive grids by container width
+- 'c5304608c6' fix(search): show each System Dashboard section once in search results
+- 'aeac1af358' fix(search): same-page section links now focus and highlight their target
+- '603be573c9' fix(system): harden CPU profile helper and product-label validation
+- '35f9cad9ab' fix(system-dashboard): keep the CPU power-profile label on one line when unavailable
+- '1e159040d1' fix(system-dashboard): optimization rules modal reads on the light theme
+- '8e48762cf0' fix(system-dashboard): CPU power profile modal light-theme chrome + radio a11y
+- '47b76ffc30' fix(system): make the RAID level badge readable on the light theme
+- '2cfac99a34' fix(system): stop RAID array-header pills overlapping the level label at 375px
+- 'a0701c8788' fix(system-dashboard): shared status tokens so health panels read on the light theme
+- '529cf373ae' fix(system-dashboard): shorten the bandwidth tile label to 'This month'
+- 'caafac06a3' fix(system-dashboard): wrap the metric tile label instead of truncating it
+- 'f00727f4a6' fix(system-dashboard): keep metric tile label clear of its top-right controls at 375px
+- '601f4578ad' fix(system): stop the System Dashboard scrolling sideways on a phone
+- 'ab5a1352a6' fix(system): allow three hardware health columns on tablet widths when the sections are short
+- '72449fecd9' fix(system): balance hardware health sections by measured height
+- '7f4a1b2685' fix(system): balance the hardware health sections by content and open modules in place
+- '49e71f8796' fix(system): keep three hardware health vitals columns on tablet widths
+- '193576d6cf' fix(system): keep the installed module list inside the panel on tablet widths
+- 'e37749a4ea' fix(system): balance the hardware health columns and widen the core grid
+- 'b5b14803b3' fix(system): parse DMI fields per handle and detect bare metal correctly on the hardware health panel
+- '2c26f33db3' fix(system): count offline CPU cores against the present set
+- '6e80c91fbf' fix(system): render every dashboard icon on mount instead of on scroll
+- '189237d153' fix(system): paint the status badge icons on the RAID and hardware health panels immediately
+- '85a2dd222d' fix(system): mirror the kernel oops count in the hardware health types
+- '9ee2d1d59d' fix(system): show the dominant faulting CPU count on the hardware health panel
+- '90c2963fa0' fix(system): judge a dominant faulting CPU against its expected share
+- 'dd3b2f640a' fix(system): keep the hardware health panel inside the viewport on narrow screens
+- '0ef8685dc3' fix(system): count kernel 6.11+ dump headers in the hardware fault histogram
+
+### 🔧 Code Refactoring (1)
+- 'b390bc4be8' refactor(hardware-health): describe the tooltip and preview guarantees instead of citing internal rules
+
+### 🧪 Tests (4)
+- '8e4fb22461' test(changelogs): pin the two-paradigm ahead/current and retention math
+- 'df922a4806' test(hardware-health): pin the frontend HwFaults mirror to the backend shape
+- 'df22614f8c' test(nav): pin the System Dashboard feature-gated children as known safe nestings
+- '96c48075ec' test(system): align hardware health parser tests with the final sample fields
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-09-05
+- **Version**: 4.0.1.3059
+- **Previous Version**: v4.0.1.2943
+- **Release Type**: stable

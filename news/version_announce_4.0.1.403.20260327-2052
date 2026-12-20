@@ -1,0 +1,27 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.403
+date: 2026-03-27 20:52 UTC
+previous: 4.0.1.395
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.403
+
+### 🧩 New Features (2)
+- 'c44e4447' feat(groups): add configurable default registration group
+- '0e8e75a5' feat(filebot): add file drop support on license textarea
+
+### 🐛 Fixes & Improvements (3)
+- '28b9080b' fix(ux): strip [stderr] prefix from user-facing job output
+- '8dbe3f00' fix(wsd): check user_software for media server installs, not software_information catalog
+- '6c18efc6' fix(acl): gate system status dot and update badge to admin+ users
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-03-27
+- **Version**: 4.0.1.403
+- **Previous Version**: v4.0.1.395
+- **Release Type**: stable

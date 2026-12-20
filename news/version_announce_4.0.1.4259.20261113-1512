@@ -1,0 +1,132 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.4259
+date: 2026-11-13 15:12 UTC
+previous: 4.0.1.3978
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.4259
+
+### 🧩 New Features (46)
+- 'eebcb06b9e' feat(command-channel): answer unban, geo-block and app update replies in the sender's language
+- '1c28ee83e9' feat(command-channel): answer ban, unban and create replies in the sender's language
+- 'ff97c4bd24' feat(signal): send the Signal test message in the admin's language
+- '555424d35d' feat(command-channel): render read and admin command replies in the sender's language
+- 'c0f55c6b5c' feat(command-channel): reply to chat commands in the linked account's language
+- '9673c8c779' feat(command-channel): add a chat reply catalog in all seven languages
+- '320b38bff0' feat(apps): describe backup job, upload and banned account replies in the viewer's language
+- '4d030aafee' feat(system): describe job, maintenance, update and terminal replies in the viewer's language
+- 'fe4ec7c274' feat(auth): describe news, update summary, status and terminal replies in the viewer's language
+- '27426cac58' feat(audit): describe audit log route replies in the viewer's language
+- 'e6fa007d8c' feat(streaming): describe streaming, request and download browse replies
+- '2e7089455f' feat(transfer): describe the sender's own refusal reasons
+- '1ad2594b20' feat(transfer): describe filesystem refusals, receiver acks, stream errors and request issues
+- '65df6c6b8a' feat(notifications): translate the reason in the failed transfer notification
+- '03713cc2ba' feat(transfer): describe the failed timeline event, manifest fetch reasons and sender record
+- 'cb74ebc429' feat(transfer): describe transfer pull failures for the viewer's language
+- '74b5c46e9a' feat(transfer): keep the source identity of a transfer failure reason
+- 'a47912a022' feat(auth): describe the disabled registration feature refusal
+- '2f7525e141' feat(auth): describe session, preference, login and register replies
+- '2e9742bb69' feat(content): describe serve and upload route failures
+- 'bc2cacb76d' feat(system): describe update relay failure replies
+- 'd65d7af228' feat(notifications): describe digest test and Signal socket send messages
+- '868afe4ccb' feat(notifications): describe command channel, feed and Signal register messages
+- '88eca85d78' feat(streaming): describe Plex transcode reasons, request manager and purge errors
+- 'dfb9f82569' feat(streaming): describe Dispatcharr, stream, TMDB and TVDB route feedback for translation
+- '7d208d5982' feat(system): describe monitor rule, integrity, activation and status feedback
+- '4597eaab41' feat(system): describe changelog, GPU and system config feedback for translation
+- 'c14715b797' feat(users): send presentation descriptors for the user API and rclone account operations
+- '3689004b88' feat(users): send presentation descriptors for activation, password reveal and profile results
+- '427ba7b84b' feat(content): send presentation descriptors for page composition and home asset results
+- 'b06fb5ad77' feat(pages): send presentation descriptors for every page editor response
+- 'f8ffac50f6' feat(nav): send presentation descriptors for every nav editor response
+- 'cd6f69a2bf' feat(audit): label quota, reservation, command channel, firewall resolver and monitor actions
+- 'd99960b296' feat(audit): label the remaining template-built actions and fail on any unmapped template site
+- 'ddb9f29307' feat(audit): label actions built from templates for grants, reconcile, Signal, services and OpenVPN
+- '9481ab4871' feat(audit): label transfer daemon refusals and the user password reveal in all seven locales
+- '0d0545735c' feat(audit): show a '.rejected' audit row as its base action label plus a rejected marker
+- 'df0f71e6fd' feat(audit): label dashboard UI events and ternary-built audit actions in all seven locales
+- '5c25de3744' feat(audit): label the 'job.*', 'license.*', 'nav.*', 'notification.*' and 'ssl.*' audit actions in all seven locales
+- '6dbe4cd2a5' feat(audit): label the 'admin.*', 'api.*', 'auth.*', 'discord.*' and 'firewall.*' audit actions in all seven locales
+- 'ae85ad1dc3' feat(audit): label the 'security.*', 'asset.*', 'fail2ban.*' and 'page.*' audit actions in all seven locales
+- '95d4d82eff' feat(audit): label the 'app.*', 'backup.*', 'streaming.*' and 'enforcement.*' audit actions in all seven locales
+- '739cae79a9' feat(audit): label the 'signal.*', 'user.*' and 'settings.*' audit actions in all seven locales
+- 'e919fb1f23' feat(audit): label the 'system.*' and 'vpn.*' audit actions in all seven locales
+- 'a64385a887' feat(audit): show audit actions as labels in the viewer language
+- 'f6a3bbf110' feat(api-settings): activate and deactivate the license from the dashboard
+
+### 🐛 Fixes & Improvements (28)
+- 'a277b957ba' fix(apps): word the Sonarr and Radarr Stable switch warning as a condition
+- '0275cb7046' fix(command-channel): explain how to retry a failed server-side unban
+- '4e6bebc537' fix(command-channel): report a failed server-side block on ban and unban replies
+- '84eabde05f' fix(transfer): keep the failure description when the manifest runs through sudo
+- '103065e5ab' fix(streaming): describe GeoIP cache and Dispatcharr helper failures
+- 'efc7e5d9d4' fix(vpn): describe port forward lease errors in the viewer's language
+- '82a20f08c6' fix(apps): say a Sonarr or Radarr update is refused when switching back to Stable
+- '70fa702810' fix(transfer): key request issue descriptors by rule and path
+- '1931e99507' fix(i18n): translate NordVPN job failures that carry only a plain error
+- '4c319d22a8' fix(i18n): cover the admin VPN stream and NordVPN field messages in German
+- 'cb34fef64f' fix(i18n): translate the admin VPN validation and stream responses
+- '537e361ed7' fix(i18n): keep the user VPN message test inside the backend test config
+- '47fa3bb903' fix(i18n): translate the user VPN and WireGuard responses
+- '89f750fa47' fix(deps): raise fast-xml-parser past its CPU exhaustion advisory
+- 'a9848ca413' fix(users): send the welcome email for accounts created by an admin
+- '9f78cc4103' fix(vpn): keep uploaded configs and in-use tunnels safe from auto-cleanup
+- 'fa907b5b8f' fix(vpn): stop aging alerts for in-use and NordVPN configs
+- 'b1c3709e71' fix(api-settings): call the activation credential an API key, not a license key
+- '8124135ce6' fix(api-settings): label the Central banner toggle for the license panel it opens
+- 'de1ad945c1' fix(config): a restore pin is bound to the file it was recorded for
+- 'b58e31a597' fix(db): widen MariaDB text columns to LONGTEXT so the migration never narrows
+- '500f9a0eb3' fix(db): widen MariaDB text columns that held long values to TEXT
+- '2b4df303fe' fix(update): keep the MariaDB password off the command line and fail on schema errors
+- '551e79f8c4' fix(update): wait out a short database lock and stop hiding migration errors
+- '659602f147' fix(apps): show app password notes in an info tooltip
+- 'b636f5b862' fix(apps): align the app row panel into two stacks on one label column
+- '5647f70ad1' fix(apps): offer the web login switch for noVNC
+- 'f7dea68863' fix(apps): restore the dashboard app list behind nginx
+
+### 🔧 Code Refactoring (5)
+- 'b56a7f14c8' refactor(i18n): share one recipient language resolver between email and chat
+- '983625f926' refactor(ssl): build validator sentences from the SSL catalog
+- '971f47ecba' refactor(system): describe backup job state failures and mark internal library texts
+- 'ae4006865d' refactor(backups): remove the simulated system backup routes and command verb
+- '7ee197dabb' refactor(api-settings): make the Central banner panel the license flow only
+
+### 📚 Documentation (2)
+- '7e0ec2d08f' docs(backups): remove the system backup route from the v4 knowledge docs
+- '9bca665415' docs(api): remove the system backup routes from the capability and endpoint docs
+
+### 🧪 Tests (16)
+- 'bbc41f41ea' test(apps): pin the asset upload and banned account descriptors
+- 'ce16eec467' test(transfer): exercise the real failure reason flows
+- 'db2456ccd2' test(localization): scan wrapped throws and conditional message constants
+- '9023436e73' test(transfer): update the transfer catalog key count
+- '4c343a299b' test(localization): scan English passed to job failure sinks
+- '6b51c58b17' test(localization): mark startup and settings throws as developer diagnostics
+- '4943a105d2' test(localization): scan every source tree and message constants
+- 'bbb465b289' test(i18n): bind English ratchet issue mappings to the schema they credit
+- '6a17050c48' test(i18n): match zod issue mappings strictly in the English ratchet
+- '699d0a26bd' test(i18n): credit zod options-object messages in the English ratchet
+- '17ac995a38' test(i18n): correct the preference conflict reason in the English ratchet
+- '28f0f8124b' test(i18n): correct two reviewed diagnostic reasons in the English ratchet
+- 'a752a4a422' test(api): lower the authored metadata counts for the removed backup routes
+- 'e2d6da241e' test(audit): find audit action tokens with the TypeScript parser instead of line matching
+- '422c33a294' test(audit): gate audit action labels and cover the shared render path
+- 'bd30248c16' test(update): give the key intake test tree the shared SQLite helper
+
+### 🔧 Maintenance (1)
+- '4f83b01f60' chore(i18n): drop the translation keys of the removed system backup routes and verb
+
+### 📝 General Changes (2)
+- 'c4ae46e7f9' ci(release): fail the build when a bash tool exceeds the shc size gate
+- 'aa24df67c6' chore(deps)(deps): bump the minor-and-patch group with 14 updates
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-11-13
+- **Version**: 4.0.1.4259
+- **Previous Version**: v4.0.1.3978
+- **Release Type**: stable

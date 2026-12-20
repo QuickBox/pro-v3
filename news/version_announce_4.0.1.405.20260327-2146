@@ -1,0 +1,21 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.405
+date: 2026-03-27 21:46 UTC
+previous: 4.0.1.403
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.405
+
+### 🧩 New Features (1)
+- '4e24330c' feat(search): add default group to navigation menu and site search
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-03-27
+- **Version**: 4.0.1.405
+- **Previous Version**: v4.0.1.403
+- **Release Type**: stable

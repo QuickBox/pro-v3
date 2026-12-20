@@ -1,0 +1,44 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.490
+date: 2026-04-08 00:17 UTC
+previous: 4.0.1.463
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.490
+
+### 🧩 New Features (18)
+- '2cae22be' feat(raid): add smartmontools install banner to RAID panel
+- 'b1d79127' feat(raid): add 'smartAvailable' flag to frontend 'RaidSample' type
+- '1ab152fe' feat(app): register 'systemSmartmontoolsRoute' in Fastify app
+- '9337759a' feat(raid): add 'smartAvailable' flag and smartmontools provision route
+- '11183cc2' feat(system): add 'smartmontoolsProvisioner.ts' service library
+- '7353fff8' feat(sudoers): add 'qb-smartmontools-provision' to 'V4_HELPERS' whitelist
+- '1856ff11' feat(ops): add 'qb-smartmontools-provision' helper script
+- '9f77fda7' feat(raid): add drive health and SMART data to RAID panel cards
+- '6f39e0c2' feat(raid): add drive health (SMART) and array health to RAID telemetry
+- '4641cda1' feat(raid): add mount point metadata to RAID array samples
+- 'd611725c' feat(system-dashboard): wire 'RaidStatusPanel' into page and barrel
+- 'ea67c5f0' feat(system-dashboard): add 'RaidStatusPanel' component
+- 'a363f17c' feat(dashboard): wire RAID telemetry state into 'useSystemDashboard'
+- 'b3cc404c' feat(telemetry): add RAID event handling to 'useSystemTelemetryStream'
+- 'c71df221' feat(telemetry): add frontend RAID types and type guard for SSE stream
+- 'c65d562e' feat(telemetry): wire RAID stream into SSE telemetry route
+- 'a45c95d5' feat(demo): add mock RAID telemetry for demo mode
+- '8aa7f409' feat(telemetry): add RAID stream service for '/proc/mdstat' monitoring
+
+### 🐛 Fixes & Improvements (4)
+- '8adebdcc' fix(raid): add smartctl query helper to fix SMART data collection
+- '8af29373' fix(raid): correct mount point resolution and health derivation logic
+- 'd31be58e' fix(raid): responsive grid layout and mount point display on array cards
+- '2412ebbf' fix(system): improve 'RaidStatusPanel' a11y — decorative icons and region landmark
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-04-08
+- **Version**: 4.0.1.490
+- **Previous Version**: v4.0.1.463
+- **Release Type**: stable

@@ -1,0 +1,130 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.3768
+date: 2026-10-15 20:55 UTC
+previous: 4.0.1.3648
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.3768
+
+### 🧩 New Features (15)
+- 'a89f0ec49' feat(apps): add a pyLoad password section to the app panel
+- 'f7354896e' feat(apps): set and reveal the pyLoad password from the dashboard
+- 'b97516920' feat(licensing): report the installed dashboard version on activation
+- '5d7acd26f' feat(security): localize the restricted shell allowed-folder messages
+- '4eb88673a' feat(security): show and edit the restricted shell's allowed folders
+- 'd00e43ad2' feat(security): let admins add allowed folders to the restricted shell
+- '3a33577db' feat(vpn): route the Transmission RPC through the namespace loopback DNAT
+- '7b629502b' feat(users): view a user's stored password from the User Admin page
+- 'f799d3eec' feat(users): reveal a user's stored password to level 9+ administrators
+- '8a9ecb1a8' feat(downloads): read each client's folders from its live config and the shared database
+- '4677f6c36' feat(downloads): show the client data and download folder for every client
+- 'd57ba773f' feat(downloads): add search, state filters, rows per page and pagination to the flyout
+- '9feafd2fc' feat(downloads): filter, search and page each client's list on the server
+- 'af32e9a9a' feat(downloads): redesign the Download Activity flyout as a dense client table
+- '8133fb3e5' feat(downloads): report live state, totals and usenet progress for each client
+
+### 🐛 Fixes & Improvements (71)
+- 'ec5d8ab5b' fix(auth): reject line breaks in passwords at registration
+- 'e821f00a0' fix(apps): order pyLoad updates by PEP 440 so pip versions compare correctly
+- '036715abb' fix(users): send the new account password on stdin, not the command line
+- 'eb0e25fe8' fix(ui): place toasts from their settled position, not mid-animation
+- 'b2ccf9302' fix(ui): keep toasts clear of an open dialog's buttons and close control
+- 'c50e63708' fix(ui): start toasts below an open modal's header and tidy scan rows
+- 'fda78bf47' fix(storage): keep monitored path rows stable and toasts narrow
+- 'd09f54fdd' fix(storage): stop the mount list poller crashing the page in browsers
+- 'd24e604bc' fix(storage): show each folder's scan state from the server in its row
+- 'b0920f38f' fix(ui): show toasts above modals and dialogs
+- '010680afb' fix(storage): say "stop watching" when leaving a running folder scan
+- 'e50781bba' fix(storage): run folder scans in the background and allow scanning /
+- '8c0aa4b8d' fix(storage): count every byte when scanning a monitored folder
+- '286e7946e' fix(dashboard): give the update relay socket its own group
+- 'f532c6c9e' fix(vpn): skip the stale upstream sweep for an account whose routing is changing
+- '91ded2aa8' fix(vpn): report a routing address left on an app port after an nginx revert
+- '5420237c3' fix(vpn): point nginx upstreams of an unrouted app back at loopback
+- '51fa7b223' fix(config): write config backup copies owner-only
+- 'da2f442f5' fix(vpn): enable a second account without rebuilding the shared tunnel
+- 'ebff93d65' fix(vpn): keep the shared app namespace while another account still routes the app
+- '5caac700f' fix(vpn): reach the routed Dispatcharr WebSocket port through the veth
+- '8aa803802' fix(vpn): route only the routed account's units and clear routing of removed apps
+- 'e9b6b01b2' fix(deps): update the 'mariadb' driver to 3.5.4
+- '8b708805e' fix(apps): show the xTeVe retirement notice in every language
+- '822025c15' fix(apps): describe xTeVe as retired and removed on update
+- '11501f856' fix(security): change config access only on files the account owns
+- '605e3988f' fix(apps): give The Lounge a per-account launch URL
+- 'cb92b3989' fix(security): set per-user config access as the account and keep private files closed
+- 'c22cf8809' fix(security): keep the add-folder hint next to its input on phones
+- '734b76156' fix(security): name the missing folder in the allowed-folder warning
+- '865af856b' fix(security): tidy the restricted shell allowed folders on phones and light theme
+- '21261bc17' fix(apps): read the Duplicati log from its own folder
+- '5bd293a62' fix(security): warn when the parent of a per-account allowed folder is missing
+- 'b6eb033bc' fix(security): localize the empty allowed commands error
+- 'e47f45c97' fix(security): add translated text for the empty allowed commands error
+- '85d5458e2' fix(security): run the retired command migration once and reject an empty allowed list
+- 'd2267deb3' fix(security): drop retired commands from a saved restricted shell policy
+- 'd596adde5' fix(transfer): write received files into account storage without following links
+- 'e6ccbe370' fix(apps): read and write channel markers, assets and config views as the account
+- '507027b7a' fix(config): write account config files, restores and backups as the account
+- '16a969898' fix(deps): update shell-quote to clear a critical advisory
+- '2a6338e22' fix(config): restore config backups into root-owned files only when QuickBox made them
+- '0c000b629' fix(ui): stop the compact masked field growing its row on hover
+- '4ba3e8269' fix(users): show the revealed password in full with keyboard focus handling
+- '6231ea687' fix(users): report a missing key file as unreadable and fail the noVNC reveal closed
+- '78d4b0377' fix(users): fail the password reveal closed when its audit row cannot be written
+- '7b417ad20' fix(downloads): check the listener owner for every account password send
+- '326de51aa' fix(deps): move source-map-js to 1.2.2 for GHSA-68fv-2mgg-jv7q
+- '99c7c6485' fix(downloads): send the stored password only to the user's own listener
+- '4d611d72f' fix(downloads): keep the Deluge web session between login and the torrent list
+- 'cc87ab950' fix(downloads): read live Deluge stats when its auth file is closed to the dashboard
+- 'fdd0ee496' fix(downloads): reach Transmission on the port its daemon listens on
+- 'bcfd7ae88' fix(downloads): read live Transmission stats after the daemon hashes its password
+- 'f4d943a9b' fix(downloads): let a folder path with no link use the full row width
+- 'a4919c630' fix(downloads): align the folder rows and shorten long paths at folder boundaries
+- '65f045a34' fix(i18n): keep every dashboard text in the chosen language
+- 'c5444d422' fix(downloads): show the real age of download data and keep stalled clients visible
+- '15116db00' fix(downloads): ride out download client stalls instead of reporting them as missing
+- '241632935' fix(downloads): keep the flyout layout steady when filtering hides the scrollbar
+- 'b424fedfa' fix(downloads): steady rows control, attention-first filters and a yielding search box
+- '79238978f' fix(downloads): keep the rows-per-page control in one place and always reachable
+- '812d68f84' fix(downloads): step byte units up before a value reaches four digits
+- 'b9c6126c3' fix(downloads): keep every flyout value readable at each panel width and locale
+- 'c4013f7d5' fix(downloads): show an unread usenet history as unknown instead of zero
+- '38d7055e3' fix(streaming): show a true keyless hint for each Dispatcharr connection
+- '5fd3ae658' fix(streaming): say what the Dispatcharr Primary API key adds for Plex
+- '5e3ea17a3' fix(system): mark a unit name refused only on systemd's own refusal text
+- 'a5443ed06' fix(streaming): retitle the Dispatcharr guide card for every media server
+- '48252df3a' fix(system): keep one refused unit name from blinding a 'systemctl show' batch
+- '03751c124' fix(notifications): treat a failed unit-state query as no observation
+- '4356008b9' fix(notifications): hold crash-loop actives from the first cycle on both paths
+
+### ⚡ Performance (1)
+- 'f4099f9c1' perf(downloads): read only the requested page from SABnzbd and cache parsed state files
+
+### 🧪 Tests (11)
+- '8464f49f9' test(vpn): cover enabling a second account on a shared app namespace
+- '2a544eefb' test(vpn): cover the shared app namespace and the second web port hand-off
+- '6461cb4d5' test(vpn): cover the second web port of a routed app
+- 'cf5bbb9d2' test(vpn): cover per-instance routing drop-ins and the removed-app sweep
+- '2c1a08b95' test(audit): acknowledge the backup restore-target nginx classifier in the route-identity guard
+- 'c31707928' test(users): pin the password reveal hierarchy for the sysop and support accounts
+- 'afe2dcda7' test(users): cover the admin password reveal route
+- 'ff0ccb602' test(downloads): cover the Deluge stored credential and web session
+- '74a842214' test(downloads): cover Transmission RPC auth and cached torrent sizes
+- '857e3475e' test(downloads): pin folder fields on every browse result and the config change check
+- '5e8e13bbb' test(notifications): pin the D-Bus flap window to its first fire
+
+### 🔧 Maintenance (1)
+- 'e0e1a9e4b' chore(downloads): bundle the toolbar search icons in the offline icon set
+
+### 📝 General Changes (1)
+- '1bf93969d' chore(deps)(deps): bump the minor-and-patch group with 9 updates
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-10-15
+- **Version**: 4.0.1.3768
+- **Previous Version**: v4.0.1.3648
+- **Release Type**: stable

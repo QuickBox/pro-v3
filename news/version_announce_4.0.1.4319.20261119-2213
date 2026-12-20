@@ -1,0 +1,85 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.4319
+date: 2026-11-19 22:13 UTC
+previous: 4.0.1.4259
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.4319
+
+### 🧩 New Features (6)
+- 'cffc801550' feat(data-table): row selection in card mode
+- 'd3db3025e5' feat(notifications): dismiss every read notification and act on selected rows
+- '6a7b2b51e2' feat(profile): glass chips keep banner text readable on any theme
+- '3841ee951b' feat(profile): show language choices as a card grid with radio groups
+- 'd8694b4140' feat(sessions): sign out other sessions from Account > Sessions
+- '39b0c97583' feat(streaming): suggest the working Jellyfin Server URL per owner
+
+### 🐛 Fixes & Improvements (40)
+- '380061d9af' fix(apps): describe NZBHydra2 as the native Linux build, not a Java install
+- 'e26641c64f' fix(apps): correct runtime versions shown for SABnzbd, FlexGet, pyLoad and phpMyAdmin
+- 'f54b8c00c2' fix(apps): align NZBHydra2, Lidarr, Prowlarr and FlareSolverr with the installer
+- 'b7cb7deefb' fix(apps): show only Close on a read-only file in the config editor
+- '5588c7a21d' fix(app-templates): say the nginx switch controls editing, not viewing
+- 'a004cdb782' fix(apps): show a regular account its own nginx conf read-only in the config editor
+- '02111a7c93' fix(ui): show keyboard focus rings at once instead of fading them in
+- '1cda50a815' fix(streaming): keep the media requests section offset inside its flyout
+- 'cb72e770d9' fix(layout): make the contents rail jump read the global scroll offset
+- '34a09ebdce' fix(layout): keep focused controls and anchor targets below the sticky top bar
+- 'ef9becab7a' fix(apps): offer a non-admin only their own config files in the app details editor
+- 'c657f69541' fix(apps): keep a non-admin off shared config files in the config editor
+- '1cbb15ebbb' fix(apps): bind a non-admin config editor path to the account's own files
+- '0471543d03' fix(packages): sort the Package Management category filter by its translated label
+- '7a3efe51a5' fix(packages): make the Package Management filters named dropdowns that narrow in every language
+- 'f1c2b7c614' fix(navigation): keep sidebar rail buttons mounted when they take focus
+- 'a747f2bdf2' fix(update): translate the state folder rewrite failure warning
+- 'd2fd213e68' fix(update): restore a state folder pinned to an old release on every update
+- '2410e38158' fix(install): keep the dashboard state folder on the stable path across updates
+- '830fa0c810' fix(apps): keep wrapped helper errors in channel changes out of user replies
+- '495da58ba0' fix(errors): show the real reason when a package, VPN or SSL job cannot start
+- '8d51f6cc8f' fix(jobs): create job folders at install and keep failed job writes from crashing
+- '4ab5b98cd9' fix(profile): stop the upload hint leaving one word on its own line
+- '1d0b4c85ba' fix(profile): banner chips use the theme's own background colour
+- '6c32838e2b' fix(sessions): keep the Sign out buttons on one line
+- 'b2fee72cc2' fix(profile): keep the two language scope tiles the same height
+- '72fbcab420' fix(apps): guard service status and Dispatcharr tools, smooth the install gates
+- '7330f77697' fix(apps): only poll and run app endpoints for apps the user has installed
+- '8d43d9ff7b' fix(ui): focus the select trigger when a non-searchable panel opens
+- 'eb5923cf39' fix(users): give the editable detail rows the room to show their value
+- '6d85eceee4' fix(ui): one Escape closes only the popover inside a side flyout
+- 'ad2b24275c' fix(streaming): confirm before the settings flyout drops unsaved edits
+- '021aec9c64' fix(streaming): fit the settings flyout layout and name the URL picker
+- 'd308abf9db' fix(streaming): one http/https Server URL rule for testing and saving
+- '7dfcdaf096' fix(users): keep the user detail panel readable on a phone
+- '74a69d8eae' fix(apps): show real config file paths in the app details
+- '15434b05a2' fix(streaming): one searchable dropdown for the suggested Server URLs
+- '0cabe212a8' fix(streaming): suggest ordered Server URLs on the Emby, Jellyfin and Plex cards
+- '9ec60608b1' fix(streaming): suggest ordered Server URLs for Emby, Jellyfin and Plex
+- '64aba3df2d' fix(streaming): name the Jellyfin Server URL to use when the server redirects
+
+### 🔧 Code Refactoring (1)
+- '3ed8cc5360' refactor(apps): remove the unused rclone control card
+
+### 📚 Documentation (1)
+- '8371b308f2' docs(profile): describe the banner chip tokens as they now are
+
+### 🧪 Tests (3)
+- 'e3a13669ff' test(packages): cover the category filter keys and the retained category list
+- 'b95ce31c36' test(profile): cover the banner chips, tokens and disabled-upload dimming
+- 'cf9cf81948' test(profile): cover the language radio groups and saved-state markers
+
+### 🔧 Maintenance (1)
+- '8987d5b4fa' chore(ci): allowlist the picomatch ReDoS advisory until a patched release ships
+
+### 📝 General Changes (1)
+- '31954ab4f9' chore(deps)(deps): bump the minor-and-patch group with 10 updates
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-11-19
+- **Version**: 4.0.1.4319
+- **Previous Version**: v4.0.1.4259
+- **Release Type**: stable

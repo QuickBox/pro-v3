@@ -1,0 +1,24 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.372
+date: 2026-03-26 04:14 UTC
+previous: 4.0.1.368
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.372
+
+### 🧩 New Features (1)
+- '95ae7c05' feat(update): wire "Update QuickBox" button to status popover and changelog page
+
+### 🐛 Fixes & Improvements (1)
+- '9adfe426' fix(api): include per-user apps in 'installedApps' response from '/api/system/apps/status'
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-03-26
+- **Version**: 4.0.1.372
+- **Previous Version**: v4.0.1.368
+- **Release Type**: stable

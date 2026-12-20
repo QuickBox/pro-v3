@@ -1,0 +1,57 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.706
+date: 2026-05-08 03:55 UTC
+previous: 4.0.1.675
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.706
+
+### 🧩 New Features (12)
+- 'b53b581f' feat(vpn): accept inboundBypassEnabled in enable-routing schema
+- '00a46dd2' feat(vpn): add direct remote access toggle to app routing rows
+- 'e613a84a' feat(vpn): add G3 plex inbound bypass and inbound_bypass_enabled toggle
+- '3afd95d7' feat(vpn): provision netns resolv.conf from WG DNS directive
+- '342ee875' feat(vpn): refuse server-style WG configs for app-routing
+- 'e802c199' feat(vpn): generate NordVPN configs with full-tunnel AllowedIPs
+- 'ee5d7cb7' feat(security): add Berkeley r-services, diagnostics, finger profiles
+- 'd322c2cc' feat(security): add NetBIOS, SMB, MS-RPC hardening profiles
+- 'c4c22750' feat(security): return persisted=false warning when persist step fails
+- 'd12d6e77' feat(api): firewall labels + hardening routes with hook extension
+- '90f1ddc6' feat(security): label + hardening service layer and type contracts
+- '6b7a5858' feat(security): hardening profile registry + classifier patterns
+
+### 🐛 Fixes & Improvements (9)
+- '154f9218' fix(vpn): remove Address mask check from server-style WG validator
+- '5fd42e40' fix(vpn): regex rewrite for full 4-octet IP match in NordVPN AllowedIPs remediator
+- '901c22bf' fix(vpn): a11y + stale closure fixes on direct remote access toggle
+- '40a13e1b' fix(vpn): use persisted not ok on PersistResult from persistRules()
+- 'a82194d6' fix(security): show warning toast not error swal when firewall rules are live but unpersisted
+- '87841564' fix(security): surface real error messages in firewall route logs
+- '22e771e7' fix(security): ensure /etc/iptables exists before persisting rules
+- '02bdb256' fix(security): a11y polish on firewall label inputs and menu items
+- '1099e988' fix(security): wire aria-expanded + aria-controls on Manage Labels trigger
+
+### 🔧 Code Refactoring (2)
+- '2fc9b2ea' refactor(security): trim FirewallRulesViewer to slim orchestrator
+- '36e4900f' refactor(security): extract firewall sub-components from FirewallRulesViewer
+
+### 🧪 Tests (5)
+- '46f3feb2' test(vpn): add gap tests for G1-G4 VPN app-routing fixes
+- '0a2ae572' test(security): cover firewall service layer enrichment and lock
+- '002fa976' test(security): cover hardening profile registry and label ops
+- '692f8924' test(security): cover ruleSignature determinism and field independence
+- '7d5b7e43' test(security): cover qbx:hardening and qbx:user classifier patterns
+
+### 🔧 Maintenance (1)
+- '19027c32' chore(prisma): add firewall_rule_label side-table for foreign-rule labels
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-05-07
+- **Version**: 4.0.1.706
+- **Previous Version**: v4.0.1.675
+- **Release Type**: stable

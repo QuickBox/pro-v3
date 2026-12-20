@@ -1,0 +1,68 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.1270
+date: 2026-05-27 20:57 UTC
+previous: 4.0.1.1224
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.1270
+
+### 🧩 New Features (24)
+- 'a62b6a10' feat(security): sign release manifest at release-cut, verify before install
+- '9982c2e5' feat(update): translate atomic-update install strings into 6 locales
+- '9320ab95' feat(update): make v4 update atomic with releases, rollback, and fatal failures
+- 'bf047364' feat(security): CSV export for top offenders + attack-spike notification toggle
+- '82c7d43f' feat(security): fail2ban bantime parity and attack-spike detection
+- '49bbdb7a' feat(security): surface fail2ban auto-protect flag and per-jail verification status
+- '1e672027' feat(security): opt-in fail2ban auto-protect flag and per-jail verification status
+- 'e4220948' feat(security): offender intelligence UI on Security settings page
+- '186255e1' feat(security): expose offender intelligence over the forever-retention store
+- '793629cb' feat(downloads): clarify activity count vs finished-files browse in tooltips
+- 'f9e07e64' feat(downloads): polish download activity widget and browse panel
+- '1c840c78' feat(downloads): add Deluge and Transmission API clients for custom-path support
+- 'b731a331' feat(downloads): source flyout file list from client APIs instead of state dirs
+- 'c1c09159' feat(downloads): add activity flyout to downloads widget
+- '8c7ef6ea' feat(downloads): replace state-dir file counting with client API queries
+- '9d59a715' feat(downloads): add NZBGet and SABnzbd API clients
+- '4b9919ff' feat(downloads): add localhost HTTP client helper and qBittorrent API client
+- '655e7220' feat(security): add permanent-record strip to dashboard and fail2ban panel
+- '5cf2a698' feat(security): per-IP event history expand-row on banned IPs table
+- 'aec6fb2a' feat(security): add overview-stats and per-IP history read hooks
+- 'c68898c9' feat(security): add overview-stats and per-IP history endpoints
+- 'c33e41af' feat(security): append-only event log, ingestion rewrite, manual ban wiring
+- 'f7839b3d' feat(security): add event append and rollup recompute service
+- '1b60ad81' feat(security): add append-only security history database
+
+### 🐛 Fixes & Improvements (15)
+- '13af9221' fix(security): migrate Fail2Ban charts off the 1d-purged source
+- '4cc45df0' fix(security): migrate unifiedBannedIps test off retired fail2ban_capture model
+- 'e922e542' fix(security): read Fail2Ban dashboard tiles from the durable ban ledger
+- 'bbd329f9' fix(security): source Fail2Ban dashboard stats from the durable ledger
+- '53447936' fix(update): make SQLite table rebuilds atomic and stop fetching tsx during updates
+- 'fb57ee1a' fix(i18n): mirror release-signature verify strings to all locales
+- '95196034' fix(ops): bound dashboard shutdown so updates stop SIGKILLing it
+- '2a8c35bd' fix(security): refine offenders CSV export toolbar affordance
+- '4ceedb39' fix(ui): clear WCAG AA on semantic badge text across all themes
+- '350ea968' fix(security): collapse Top Offenders table columns on mobile
+- '9ab5aba9' fix(security): wire banned-IP lists to the forever-retention store
+- 'fb5ef37f' fix(downloads): lift degraded-data dot off busy surfaces
+- '95d9f114' fix(downloads): guard NaN percent, drop dead items[], fix sabnzbd port
+- '8f938884' fix(downloads): revert flyout to unmounted panel, keep shared activity types
+- '8aec00bf' fix(security): relabel per-jail total count to "since restart"
+
+### 🧪 Tests (2)
+- '6007f2d4' test(security): refresh fail2ban banned-count tests to distinct-IP semantics
+- '66989ba5' test(security): rewrite fail2ban ingestion tests for append-only event model
+
+### 🎨 Style Changes (1)
+- 'eaa8b3e2' style(security): make permanent-record tiles distinct on every theme
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-05-27
+- **Version**: 4.0.1.1270
+- **Previous Version**: v4.0.1.1224
+- **Release Type**: stable

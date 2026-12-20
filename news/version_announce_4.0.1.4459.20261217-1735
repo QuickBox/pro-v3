@@ -1,0 +1,61 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.4459
+date: 2026-12-17 17:35 UTC
+previous: 4.0.1.4424
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.4459
+
+### 🧩 New Features (9)
+- '9afe83c17f2' feat(storage): rebuild Custom Path Monitoring as one shared dialog
+- '5273593a124' feat(storage): total size and path editing on the Profile page too
+- 'b1c1554218a' feat(storage): save a total size and edits for monitored paths
+- '927e63f82bf' feat(storage): set a total size on a monitored path and edit a path
+- 'bf5c8f2bce4' feat(storage): skip a stalled drive and finish the folder scan
+- 'd84e7ace7a8' feat(storage): name the drives a folder scan could not count
+- '5dd60baaaa8' feat(qbittorrent): show the build choice in the channel dialog
+- '64313e130d7' feat(qbittorrent): choose the hard-disk build from the dashboard
+- 'e9f3eacc611' feat(apps): offer a Stable or Nightly channel for Prowlarr
+
+### 🐛 Fixes & Improvements (24)
+- '3d701306287' fix(ui): give an off switch a visible track and drop a duplicate hint icon
+- '13220142ad7' fix(storage): read a drive as the owner of the mount it sits under
+- '6a7054ba9a2' fix(storage): name merged views on the row and share one edit form
+- '5e0fd8ebaa0' fix(storage): name merged views and every drive a scan leaves out
+- '76e7112cf8f' fix(security): never read a file name as a message in a folder scan
+- '903f1aa0f2e' fix(storage): scan folders on disks that ignore upper and lower case
+- '38df8dbe4b8' fix(storage): keep folder scans inside the account's own folders
+- '5ccebd68f06' fix(storage): keep one slow folder from holding up the daily scans
+- '028073ddab7' fix(deps): move 'semver' past a denial of service advisory
+- 'a4a337d87e3' fix(storage): scan monitored cloud folders again, and once a day
+- '9bd16d4bcd0' fix(qbittorrent): say hybrid torrents also block the hard-disk build
+- '5858627e1df' fix(qbittorrent): call the choice a build and warn in the install dialog
+- '4f5da069a8a' fix(qbittorrent): send a build flag only when switching the build
+- 'c9d0565d06d' fix(rutorrent): unreadable-accounts message, one account scan, no exact-name fallback
+- 'bfc01702822' fix(users): refuse a new username that shares another account's ruTorrent login
+- '5ca0560e642' fix(rutorrent): file per-user config under ruTorrent's lowercase login
+- '394543d210a' fix(apps): send settings restores to the CLI only where it accepts them
+- '24d8ff79c01' fix(apps): show rTorrent conversion notes from the CLI settings restore
+- '7e7e4b81c7e' fix(apps): restore every app's settings file through the CLI job
+- '98a6cc8640e' fix(apps): run the qBittorrent settings restore as a background job
+- '047a2ffc778' fix(apps): restore qBittorrent settings through the CLI
+- '7dd7e027ebf' fix(apps): read the qBittorrent WebUI port from the 5.3 settings layout
+- '73455ecc8f0' fix(apps): warn that a Prowlarr update refuses any older version
+- 'c47c33f4955' fix(apps): show the release channel on config-only app rows and fail a lost switch
+
+### 🧪 Tests (1)
+- '3fb92ce6bbd' test(rutorrent): cover the login folder in the restore pin and write paths
+
+### 📝 General Changes (1)
+- '692242040ba' chore(deps)(deps): bump the minor-and-patch group with 9 updates
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-12-17
+- **Version**: 4.0.1.4459
+- **Previous Version**: v4.0.1.4424
+- **Release Type**: stable

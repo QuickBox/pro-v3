@@ -1,0 +1,133 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.2913
+date: 2026-09-01 21:57 UTC
+previous: 4.0.1.2738
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.2913
+
+### 🧩 New Features (44)
+- '70d9197aeb' feat(search): cross-page hash-scroll for deep-link section results
+- '4b84b345fd' feat(search): deep-link section results to their page anchors
+- '48a453e9bc' feat(search): section anchor ids for deep-link scroll on dense system pages
+- '445061cddd' feat(search): dashboard-wide section coverage in the command palette
+- 'ebed58f177' feat(search): broaden command-palette coverage and fix result labels
+- 'e02b986e02' feat(search): surface Delete Protection in the command palette
+- 'd7c1a9e41a' feat(apps): redesign mobile Application Control rows as touch cards
+- 'dd87ee482d' feat(node): bind the Node glibc floor to a measurement and route legacy Debian 11 to official builds
+- 'de703fa953' feat(security): populate demo-mode fail2ban dashboard charts from the fixture
+- '529dd3dcdd' feat(security): populate demo-mode banned-IP threat detail and offender badges
+- '269095c2c7' feat(security): use searchable country selector on all geo fields
+- 'db27407ae9' feat(security): add searchable CountryCombobox primitive
+- '5b311b004e' feat(streaming): render the control center in demo mode
+- 'bd0ef153d7' feat(streaming): render the media portal in demo mode
+- 'c3669d2010' feat(a11y): add shared modal close button with keyboard-visible focus ring
+- '681dc5557e' feat(delete-protection): row expansion + richer filters on the deletes log
+- 'ebd10e1687' feat(delete-protection): recent-deletes table, log pruning, custom apps
+- 'faae2d7dd6' feat(delete-protection): expose custom-app registry + log verbs
+- '23f715c56b' feat(notifications): load full notification set for client side paging
+- '4ea6cd0615' feat(transfer): re-open live preparing progress from the Send tab
+- '909c7ee522' feat(delete-protection): per-app threshold control plus page beautification
+- 'eec448b413' feat(delete-protection): per-app threshold overrides in the status hook
+- 'e0d101d9c3' feat(delete-protection): per-app size thresholds and richer demo status
+- 'bb4a489631' feat(delete-protection): reconcile protection when the master flag is toggled
+- '66119d9326' feat(delete-protection): admin page + feature-flag toggle for large-delete safeguard
+- '1f1e827af2' feat(delete-protection): backend feature flag, ACL node, and status/control API
+- '6680fa623b' feat(streaming): extend read-key-or-session dual-auth to more streaming reads
+- '23f382210f' feat(streaming): read-key-or-session dual-auth on streaming analytics reads
+- 'ca6d0d6fc2' feat(api): dual-auth on read-only telemetry and redis-health GETs
+- '0466e6c81b' feat(vpn): add per-config Test now probe and config lifecycle policy card
+- '34fed778f6' feat(vpn): on-demand config probe, stale-classification notice, settings whitelist
+- '378c7bf2ba' feat(vpn): render per-config health badge in the peer panel
+- '289b038ad7' feat(vpn): expose per-config health in the peer list DTO
+- 'a5d43f8196' feat(vpn): dead-config auto-cleanup with quarantine and staleness notifications
+- '6a70b79274' feat(vpn): proactive health-gated rotation and pool-low config regeneration
+- 'af8dcc0ba3' feat(vpn): periodic config lifecycle monitor with age-based staleness
+- 'b214b2de70' feat(vpn): show app-route usage and stale state in the peer config panel
+- '3a2b4f3bdf' feat(vpn): fleet cross-check liveness probe for stashed tunnel configs
+- 'eebc9a8983' feat(vpn): add config-health table and lifecycle staleness settings
+- '0ebb1e48d3' feat(app-routing): flap circuit-breaker and coalesced kill-switch/recovery notices
+- 'd51e5f2df9' feat(app-routing): same-region recovery rotation, flap-breaker, and notice coalescing
+- 'd53a97f51c' feat(transfer): async create-share preparing phase in the send dialog
+- '810d158645' feat(transfer): async create-share so large sends never time out
+- '2c3858f625' feat(streaming): name the failing field in stream-source, plex-tuner and monitor-rule save toasts
+
+### 🐛 Fixes & Improvements (41)
+- '3e52388cac' fix(apps): add accessible names to app control buttons
+- '9aef61f27c' fix(apps): keep app table version cell from breaking column alignment
+- '5d7f9dda04' fix(security): reconcile demo fail2ban dashboard with the shared fixture
+- 'e6147ac748' fix(security): contain top-offender badges within their column
+- '00048b533d' fix(ui): wrap long unbreakable tooltip content inside the box
+- 'c8d626dd10' fix(security): align banned-ip filters and redesign threat timeline
+- '6311b50285' fix(security): keep banned-ip source and repeat badges on one line
+- '99fa9e8a89' fix(media-portal): resolve library title on direct navigation
+- '72e67c492a' fix(media-portal): make the portal billboard hero readable on the light theme
+- 'a723bd902a' fix(media-portal): make the media item detail page readable on the light theme
+- '9669df7b34' fix(data-table): collapse filter row behind the Filters button by default
+- '48a7272ebb' fix(a11y): keyboard focus ring on table-of-contents close button
+- 'ce7699c06e' fix(a11y): keyboard focus ring on modal and dialog close buttons
+- 'bc0fc77e3f' fix(a11y): raise placeholder text to the AA contrast floor
+- '36aef4f8b7' fix(streaming): keyboard-accessible settings headers and master toggles
+- '0edae2934e' fix(a11y): default confirm dialogs to focus the cancel action on open
+- 'e98acab238' fix(fail2ban): label every ban count with its unit, source and window
+- '7c7b901ae7' fix(topbar): collapse search to an icon on mobile
+- '720d56a3a5' fix(delete-protection): copy button inside code block + card path truncation
+- 'fd8f4909e3' fix(delete-protection): card-collapse protected apps + table polish
+- '5801cd18f6' fix(delete-protection): responsive polish + add-custom-app modal a11y
+- 'f1a8cfce55' fix(delete-protection): correct the manual-app row and recipe modal a11y
+- '9a97ce635f' fix(deps): pin mariadb to 3.5.3 to clear the connector advisory
+- '5a33fee072' fix(data-table): wrap card labels and collapse notifications to cards
+- 'eca82981dc' fix(transfer): confine correctly when the source root is the filesystem root
+- '2dcfd0dfe4' fix(transfer): add focus-visible ring to preparing modal close button
+- '2ad80551c3' fix(transfer): wrap outgoing row actions to avoid narrow-width overflow
+- '225e1ba200' fix(a11y): theme-aware audit + reconcile console surfaces
+- 'c7fdde7d14' fix(system): drop df header row from system status disk mounts
+- 'e7b7d67f8e' fix(apps): resolve installed-app name by software_name
+- 'ee00505e30' fix(notifications): repoint two admin notice links at real routes
+- 'bc5aed0f0b' fix(vpn): name the probe interface to match the privileged grant
+- 'fb2ddedc32' fix(vpn): point VPN admin notices at the real control route
+- '36ce26c914' fix(vpn): key same-region tunnel rotation on parsed country not config-name prefix
+- '98009953cc' fix(vpn): resolve NordVPN servers by country id with bounded retry
+- '121533c824' fix(app-routing): reliable kill-switch service stop
+- '5833f77353' fix(ci): run bytecode boot smoke on relevant devop pushes
+- '9c43019a1f' fix(transfer): make the manifest worker survive the bytecode artifact
+- '327fdb4562' fix(transfer): raise create-share bodyLimit to 10 MiB and bound the payload
+- '4776db04b8' fix(transfer): allow deleting a failed-prepare share from history
+- '93db758c57' fix(streaming): return field-level validation errors from stream-source and plex-tuner routes
+
+### 🔧 Code Refactoring (5)
+- 'c8faae569d' refactor(netdata): remove superseded dashboard-integration stubs
+- 'ceb1b3cec0' refactor(security): share one info-icon affordance across fail2ban surfaces
+- '34bf92300a' refactor(data-table): stack card fields label-over-value on mobile
+- '971ba2dbb8' refactor(vpn): use the global searchable dropdown for VPN selects
+- '6441a9b630' refactor(ops): wire smartmontools provisioner operator logs through the lang system
+
+### ⚡ Performance (1)
+- '5e146d1cd9' perf(security): stop the metrics tick re-rendering every fail2ban jail card
+
+### 🧪 Tests (4)
+- '584ee33b09' test(delete-protection): pin threshold_overridden field and route body shapes
+- 'b071c52abb' test(notifications): assert notice links resolve to real routes
+- '2d2d5b6c2f' test(app-routing): add recovery-rotation fields to profile fixtures
+- 'ed0b906734' test(transfer): single-flight reservation guard for async create-share
+
+### 🎨 Style Changes (1)
+- '43f7f2f3d6' style(delete-protection): polish presentation, a11y and rendering safety
+
+### 🔧 Maintenance (1)
+- '01def181f3' chore(gitignore): ignore the .vpn-verify-wt verification worktree
+
+### 📝 General Changes (2)
+- '41ef6bae2f' chore(deps)(deps): bump the minor-and-patch group with 8 updates
+- 'a27980205e' chore(deps)(deps): bump the minor-and-patch group across 1 directory with 11 updates
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-09-01
+- **Version**: 4.0.1.2913
+- **Previous Version**: v4.0.1.2738
+- **Release Type**: stable

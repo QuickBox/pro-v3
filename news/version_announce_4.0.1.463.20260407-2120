@@ -1,0 +1,21 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.463
+date: 2026-04-07 21:20 UTC
+previous: 4.0.1.460
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.463
+
+### 🧩 New Features (1)
+- '599fcbb6' feat(ssl): add ombi as SSL certificate target
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-04-07
+- **Version**: 4.0.1.463
+- **Previous Version**: v4.0.1.460
+- **Release Type**: stable

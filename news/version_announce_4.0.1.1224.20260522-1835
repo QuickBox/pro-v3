@@ -1,0 +1,132 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.1224
+date: 2026-05-22 18:35 UTC
+previous: 4.0.1.718
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.1224
+
+### 🧩 New Features (49)
+- 'f17271d9' feat(fail2ban): per-jail banned IPs as a searchable datatable with geo and ban-time
+- '0b0efb18' feat(fail2ban): windowed stat tiles and datatable on Active Bans panel
+- '94a2ecfa' feat(fail2ban): default window selector to 7-day on first load
+- 'ae48f4a0' feat(security): add search and pagination to network enforcement panel
+- '9bb062df' feat(security): replace plain banned IPs list with unified datatable
+- '8d4a5244' feat(security): unified banned IPs hook and datatable component
+- 'b7019b93' feat(security): unified banned-IPs read API merging manual and fail2ban sources
+- '429a31d3' feat(security): fail2ban capture ledger ingestion service
+- 'ce63cd79' feat(security): add fail2ban_capture ledger table to both DB schemas
+- '79e113ed' feat(fail2ban): dismissible recommendations with hidden section + restore
+- 'b6b4419e' feat(fail2ban): dismissible recommendations and suppress already-applied actions
+- '437e7e4d' feat(fail2ban): show live active bans on dashboard overview
+- '8c3a3e8b' feat(fail2ban): add cumulative total-banned to dashboard summary
+- '31d6049c' feat(fail2ban): add cumulative total-banned tile to dashboard overview
+- 'db157c8d' feat(plex): autodetect routing in admin maintenance plex update
+- 'ff27977a' feat(plex): wire autodetect channel routing in QbMaintenanceModal
+- '82f2d6d1' feat(plex): autodetect routing in user packages update route
+- '340b9809' feat(plex): wire autodetect channel routing in PackageManagementPanel
+- '527637a7' feat(plex): autodetect routing in installer and admin packages route
+- '872dc2f7' feat(plex): wire channel selector and autodetect into AppUpdateModal
+- 'ff29a6dd' feat(plex): extend useAppUpdate with autodetect discriminated union
+- '630a39f0' feat(plex): add PlexChannelSelectorModal for unknown autodetect channel
+- '71e352f6' feat(plex): add PlexPass autodetect service
+- '0cfc3e9c' feat(plex): add credential gate to admin maintenance plex update endpoint
+- '9f87525f' feat(plex): gate update_plex in QbMaintenanceModal behind credential modal
+- '2a3ba07c' feat(plex): credential gate on user-facing Plex update flow
+- 'e133e8fc' feat(plex): credential gate on user-route plex update
+- '98bb2930' feat(plex): credential modal for plex.tv sign-in before update
+- '71e5753d' feat(plex): credential-gated update flow for plex.tv auth
+- '8ec2d4b0' feat(fail2ban): collapsible Jails section, section dividers, category badges
+- 'a61e4c47' feat(fail2ban): collapsible Application Jails and Config Files sections
+- '1321d47c' feat(fail2ban): extend config-editor allowlist to cover app configFiles paths
+- '54275d0f' feat(fail2ban): config files section on the security tab
+- 'ac73342c' feat(apps): settings-tab link in port column and config-files expand panel
+- 'e89081ec' feat(apps): add navigation and configFiles fields to DiscoveredApp type
+- '1ed4572f' feat(apps): surface navigation and configFiles in apps list API
+- '77c1c044' feat(fail2ban): multi-file config model and read-only config-files endpoint
+- '8021e503' feat(security): bidirectional bridge between fail2ban manual bans and Banned IPs store
+- '537e0510' feat(fail2ban): add Fail2Ban to Settings Security quicknav
+- 'fecdafdc' feat(fail2ban): add Application Jails control panel to Fail2Ban tab
+- '43a70ea9' feat(fail2ban): per-app jail control panel discovery endpoint
+- 'c4693084' feat(fail2ban): wire live SSE stream to dashboard summary strip
+- '83cfb208' feat(fail2ban): SSE stream for live metrics on system dashboard
+- 'fd618187' feat(fail2ban): pass install-options to the package installer as flags
+- '9e0496d6' feat(fail2ban): install-options form on the Package Management modal
+- 'df15d51a' feat(fail2ban): confirmation modal before install and reinstall
+- '87d8a37a' feat(fail2ban): emit warn on 2fa and password-reset failures
+- '5858c039' feat(auth): emit unconditional warn on failed login for fail2ban
+- 'e17c6e90' feat(fail2ban): add mask banned IPs toggle to Feature Flags settings
+
+### 🐛 Fixes & Improvements (29)
+- '13005fdd' fix(fail2ban): populate per-jail Country/Banned cells
+- '286e75b6' fix(fail2ban): banned-IP enrichment and stranded empty-search
+- '090c7831' fix(security): search banned IPs by jail in addition to IP and country
+- '5f7e75f7' fix(security): degrade unified banned IPs to manual-only if ledger table is absent
+- '03675a36' fix(security): hoist derived-data hooks above early returns in enforcement panel
+- '8e812090' fix(security): correct bips active-set key order and remove dead update stub
+- 'dcd53d6a' fix(uploads): seed shipped flag assets into served uploads dir on startup
+- '3dd3207b' fix(security): serve country flags from /uploads so they render in production
+- '3b70935c' fix(security): render country flags as images instead of emoji
+- 'c845f93d' fix(fail2ban): make live ban stream coherent with summary endpoint
+- '37cbf5e9' fix(fail2ban): source overview active bans from live status not sqlite
+- 'f73febe9' fix(vpn): repair drifted app-routing nginx upstream from health monitor
+- '4ba2637d' fix(plex): preserve Plex update env vars across sudo
+- '83e35ef3' fix(plex): a11y polish on channel selector and credential modals
+- 'c7e132d9' fix(plex): a11y improvements to credential modal
+- '5a9040ef' fix(fail2ban): relabel total bans stat as all-time with explanatory tooltip
+- '85ae6b72' fix(apps): skip per-user install gate for system-wide app config
+- '983beeb8' fix(fail2ban): add V4_F2BWRITE sudoers alias for fail2ban config writes
+- '052d06f7' fix(fail2ban): wire config files into Edit Config modal, remove bespoke section
+- '6fa02267' fix(update): narrow maintenance picker to core operations only
+- 'c7561678' fix(maintenance): prevent qb-update job tracker from stranding permanently
+- '8a782a08' fix(fail2ban): restore unban symmetry when removing a Banned IPs entry
+- 'e62c2649' fix(security): rework fail2ban bridge — Banned IPs is system-of-record, manual bans are permanent
+- 'e1ea43af' fix(fail2ban): switch app row from alert template to service controls
+- '321d7615' fix(apps): suppress bogus per-user URL for system-wide apps with no web UI
+- '37d880f4' fix(fail2ban): label per-app jail chains clearly in Firewall Rules
+- '168a40f7' fix(fail2ban): repoint suggestions map from removed quickbox jail to qbx-v4dashboard
+- 'c9da6eb3' fix(fail2ban): return 401 on unauthenticated admin requests
+- '4a811d49' fix(fail2ban): rename ipMasked to ip in top-IPs table
+
+### 🔧 Code Refactoring (4)
+- 'c201bb82' refactor(streaming): unify 3-column layout across user drawer and modal
+- 'db284320' refactor(fail2ban): extract shared collapse hook for accordion sections
+- '570ff86f' refactor(fail2ban): use lazy useState initializer for localStorage reads
+- '320524a4' refactor(apps): remove orphaned navigation prop and fix fail2ban comment
+
+### 📚 Documentation (2)
+- 'af914ce3' docs(streaming): correct layout comments after column reorganization
+- '4ba5c441' docs(fail2ban): correct config-files endpoint path in doc comments
+
+### 🧪 Tests (1)
+- 'ca3e03c2' test(security): unit cover unified banned-ips service and capture ingestion
+
+### 🎨 Style Changes (14)
+- '584e3ae6' style(security): a11y focus rings, decorative flags, and mobile IP truncation on banned-IP tables
+- '72f716f2' style(fail2ban): tile differentiation, IPv6 truncation, mini-paginator a11y
+- '0a660958' style(streaming): a11y + parity fixes for user metrics panels
+- 'd8c1a812' style(fail2ban): advisory-only cards for same-page actions and focus polish
+- '578eb607' style(security): refine country flag alignment and sizing
+- '09c36f04' style(fail2ban): refine active bans panel a11y and live labeling
+- '63217f59' style(fail2ban): refine total-banned tile — icon, copy, breakpoint
+- '76ed0d77' style(a11y): standardise focus ring opacity to /70 across all interactive elements
+- '750d9c3a' style(fail2ban): sharpen all-time tooltip copy and add keyboard focus to stat
+- 'ba8332ea' style(fail2ban): section divider weight, category badge color, count parity
+- 'bfcb0561' style(fail2ban): add file count badge and aria-hidden to config files section
+- '566d08f3' style(fail2ban): a11y and token fixes for config-files and row link
+- 'dbaf4fcc' style(security): move FAIL2BAN_ETC_DIR constant after imports
+- 'e4bed175' style(fail2ban): a11y polish on Application Jails panel
+
+### 🔧 Maintenance (1)
+- '4901dc02' chore(security): vendor country flag svg assets from flag-icons 7.5.0
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-05-22
+- **Version**: 4.0.1.1224
+- **Previous Version**: v4.0.1.718
+- **Release Type**: stable

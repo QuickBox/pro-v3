@@ -1,0 +1,35 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.423
+date: 2026-04-01 22:52 UTC
+previous: 4.0.1.405
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.423
+
+### 🧩 New Features (7)
+- '7c2e7203' feat(channels): extend channel service with dual detection strategy and add 11 app definitions
+- 'b947f2e5' feat(channels): add persistent release channel management for software packages
+- '204b07f6' feat(apps): add stable/beta version selector to SABnzbd definition
+- 'ebcd7378' feat(monitoring): add PHP-FPM health monitoring for rutorrent, phpmyadmin, nextcloud
+- '2f0fe3e5' feat(ssl): add CF_Account_ID credential support and staging flag passthrough
+- 'b502c132' feat(api): expose native system and user handlers as v4 REST routes
+- '904c86ef' feat(api): implement native system and user API handlers
+
+### 🐛 Fixes & Improvements (6)
+- 'd5ef1072' fix(apps): prevent system response modal auto-close on job completion
+- 'b250253a' fix(channels): resolve sudo permission error for channel marker file operations
+- 'b7730695' fix(ssl): add missing 'cn' import to 'SslJobProgress'
+- 'f263878f' fix(ssl): resolve certificate target from nginx config on DELETE instead of hardcoding dash
+- 'e24c9b8b' fix(apps): align jellyfin config path and transmission default port with v3
+- '9c1aef32' fix(deps): resolve npm audit vulnerabilities
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-04-01
+- **Version**: 4.0.1.423
+- **Previous Version**: v4.0.1.405
+- **Release Type**: stable

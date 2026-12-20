@@ -1,0 +1,126 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.346
+date: 2026-03-23 22:07 UTC
+previous: 4.0.1.124
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.346
+
+### 🧩 New Features (33)
+- 'f4746d23' feat(news): add QB News announcements page at '/system/news'
+- '6b4d5790' feat(notifications): wire all notification events with in-app, email, and audit coverage
+- 'b215f3fc' feat(logs): replace hardcoded log allowlist with app definition resolution and add file log time-range filtering
+- 'f12c1d1e' feat(vpn): add Plex to app-scoped VPN routing with system-wide service support
+- 'f0b27cef' feat(vpn): add Jellyfin to app-scoped VPN routing with per-app subnet allocation
+- '3694f239' feat(apps): add install version selection to Servarr and Jellyfin definitions
+- 'b73fe227' feat(i18n): add complete bash translation system for all etc/ scripts
+- '80ec1226' feat(search): add security tabs, updates digest, and notification event group metadata
+- 'f9e7503c' feat(search): add content-level search anchors for surgical settings discovery
+- 'a0699fd2' feat(demo): add runtime demo mode with 'QB_DEMO_MODE' guard system
+- '809aba47' feat(streaming): add bulk sync device names to upstream media servers
+- 'f3ee93ce' feat(streaming): add chapter thumbnail images with click-to-enlarge popover
+- '46c238cc' feat(streaming): link abandoned tab titles to Media Portal item pages
+- '4046de73' feat(streaming): add TheTVDB as second cover art provider with per-category routing
+- 'a92eac74' feat(streaming): add TMDB cover art toggle and BYOK API key support
+- 'bac14e3e' feat(streaming): add media metadata management controls to Content & Libraries
+- '357d6c43' feat(streaming): expose data retention setting in analytics settings UI
+- '19dce698' feat(streaming): add TMDB ID backfill service for existing watch sessions
+- '5bdd5d3f' feat(streaming): enrich bootstrap imports with activity log device names, timestamps, and IPs
+- '12dcb557' feat(streaming): capture TMDB IDs and series IDs in bootstrap historical import
+- '9296cead' feat(streaming): add TMDB ID pipeline for canonical poster artwork in analytics
+- '4a595021' feat(streaming): show poster artwork by default on trending cards with detail overlay
+- 'be7bde36' feat(streaming): add canonical links for usernames and media titles in analytics
+- 'e179b3ce' feat(streaming): add global analytics time range UI and remove per-view window selectors
+- '40300104' feat(streaming): add global analytics time range setting with cached getter
+- '63aa1543' feat(streaming): deduplicate multi-library items in analytics and show library pill badges
+- '2518587e' feat(analytics): add reset analytics feature to wipe all watch session history
+- '09233d81' feat(streaming): add historical analytics bootstrap from Emby/Jellyfin
+- '2f3b75e3' feat(streaming): replace fixed card grid with responsive auto-fill layout
+- '0aa0380e' feat(streaming): add excluded users to WSD analytics settings
+- '04d2b5af' feat(streaming): consolidate device management into Devices Tab
+- 'b44d9cea' feat(streaming): add Analytics Settings panel to streaming dashboard settings flyout
+- '96c2933e' feat(streaming): episode metadata, enforcement escalation cap, and configurable pre-stop messaging
+
+### 🐛 Fixes & Improvements (62)
+- '1fa23182' fix(update): add explicit 'exit 0' to 'update-v4-dashboard.sh' for clean process termination
+- 'ac5c0e1d' fix(autodl): correct config path from '.irssi/scripts/AutodlIrssi/' to '.autodl/'
+- '3a412f09' fix(security): add Zod validation to unvalidated search and bulk endpoints
+- 'afcb30bc' fix(novnc): remove nonexistent config path from app definition
+- 'fbb06662' fix(logs): invert source priority to prefer file logs and fix stream error handling
+- '8f5589c7' fix(autodl): remove misleading migration button for deprecated app
+- '886a8c88' fix(vpn): update app routing card to list all supported apps and add docs link
+- '36ee28f3' fix(vpn): widen sudoers veth IP pattern for per-app subnet allocation
+- '82f46a15' fix(plex): correct installConfig CLI flags and field settings
+- 'c081df60' fix(profile): align banner hint text next to upload icon button
+- 'b9b4c6ce' fix(streaming): add tooltip truncation for long text in Technical Details
+- '5cace8c2' fix(profile): simplify avatar upload to single-step auto-upload
+- 'c08530db' fix(profile): remove default banner fallback and improve banner UX
+- '5d84522d' fix(i18n): add 'command_not_found_handle' to all bash scripts for graceful first-pass degradation
+- 'f5a66d93' fix(i18n): add translation loader fallbacks and fix path resolution bugs
+- '603addd9' fix(security): resolve npm audit vulnerabilities and upgrade deprecated packages
+- 'd37657e8' fix(spa): prevent duplicate cache-control headers on HTML responses
+- 'e3561560' fix(nginx): add missing proxy timeouts to root and subpath configs
+- '80fc2938' fix(streaming): isolate analytics time range to Watch Analytics flyout only
+- '5007012a' fix(ui): resolve tooltip stickiness on rapid hover
+- '141b949b' fix(demo): add service state tracking, system metrics, and disk usage guards
+- 'bdc48012' fix(demo): guard app discovery, system meta, telemetry, and API endpoints
+- '5cca657f' fix(demo): fix SSE streaming, DB persistence, and stub missing endpoints
+- '2a1c7f85' fix(streaming): add verification read-back for Emby device rename persistence
+- '656183ae' fix(streaming): sync ALL device names, not just custom-named devices
+- 'bf12f76f' fix(api): read swUpdate.json from v4 data directory with v3 fallback
+- '984470e2' fix(streaming): include device 'Id' in rename API body for Emby persistence
+- '22969000' fix(streaming): remove 'is_active' filter from device name sync query
+- '3448eb96' fix(deps): resolve npm audit vulnerabilities in 'undici' and 'fastify'
+- 'ef38d117' fix(streaming): use parent series TVDB ID for Season/Episode poster lookups
+- '0c03487a' fix(streaming): resolve episode/season TVDB IDs to series for artwork lookups
+- '983639a1' fix(streaming): TVDB cover art scale fixes and analytics pipeline parity
+- '05dfacc3' fix(streaming): handle Episode type in batch hooks and add TVDB fallback for Season/Episode pages
+- '3cb31975' fix(streaming): correct TVDB artwork type IDs and image path handling
+- '68c5b546' fix(streaming): rewrite library scan status to use correct data sources
+- '4be03010' fix(streaming): prevent analytics time range changes from deleting historical data
+- 'f81f91c2' fix(streaming): fix per-library scan sending empty POST body to media server
+- '701ce730' fix(streaming): improve link visibility in intelligence panel expansion and trending overlay
+- 'c4c1c1fd' fix(streaming): improve top users link visibility in watch analytics panel
+- 'e7e03c3e' fix(streaming): add 'Recursive=true' to per-library scan request
+- 'e2dff3e6' fix(streaming): add API playground metadata for new library scan and status endpoints
+- 'a8f2c59d' fix(streaming): resolve TMDB cover art for season/episode pages and eliminate intelligence 404s
+- '3f18c449' fix(streaming): resolve TMDB IDs for episodes via parent series and fix trending card UI
+- '87cb7935' fix(streaming): add WHERE clause to UPSERT conflict target for partial index match
+- '967db4bf' fix(streaming): fix bootstrap sessions invisible due to zero watch duration and missing dedup
+- '47e4fb3f' fix(streaming): default Sankey chart to "Device First" view on media item pages
+- '6f279291' fix(streaming): populate SeriesId, ProviderIds, and item metadata in bootstrap DB readers
+- '13aa2f44' fix(streaming): set 'clientName' to "Historical Import" on bootstrap sessions
+- 'b170d1e6' fix(streaming): show historical import sessions in devices panel with proper label
+- '261a6398' fix(streaming): exclude bootstrap sessions from item devices panel
+- 'a2bb525c' fix(streaming): resolve correct library name in bootstrap Emby enrichment
+- '749d2651' fix(streaming): apply Jellyfin parity for bootstrap error handling and discovery logging
+- '969a1560' fix(streaming): correct 'users.db' discovery path and propagate DB read errors
+- '9508753f' fix(streaming): rewrite bootstrap to extract play data directly from local DB
+- '6a316aec' fix(streaming): hide enrichment toggle and start button until server is selected
+- 'b2124d72' fix(streaming): remove 'IsPlayed=true' filter from bootstrap API extraction
+- 'aa36ddc5' fix(packages): remove stale 'userId' references from 'AppUpdateModal' call sites
+- '659fe28d' fix(packages): open Package Management to non-admin users with group-based ACL
+- 'e4596e9a' fix(streaming): harden WSD session analytics accuracy and add configurable thresholds
+- 'bfaa2c06' fix(streaming): resolve 3 WSD intelligence/analytics bugs from beta testing
+- '31d7068a' fix(streaming): end orphaned sessions when user switches media on same device
+- 'da90b770' fix(vnstat): add interface auto-registration, fallback logic, and error logging
+
+### 🔧 Code Refactoring (3)
+- '5d995d1b' refactor(security): convert disallowed usernames to pill badges and fix tab navigation
+- 'b98b5905' refactor(profile): redesign Account Information section for density and a11y
+- '3ff51fb2' refactor(streaming): remove persistence throttle from session lifecycle
+
+### 🎨 Style Changes (2)
+- 'c440cf9f' style(streaming): widen card minimum to 400px and add pull-tab clearance padding
+- 'db0ffa7e' style(streaming): increase session card minimum height from 180px to 240px
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-03-23
+- **Version**: 4.0.1.346
+- **Previous Version**: v4.0.1.124
+- **Release Type**: stable

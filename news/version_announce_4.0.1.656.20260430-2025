@@ -1,0 +1,22 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.656
+date: 2026-04-30 20:25 UTC
+previous: 4.0.1.652
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.656
+
+### 🧩 New Features (2)
+- '9820ec0c' feat(admin-news): merge channel + stable feeds on beta/dev installs
+- '34c784a0' feat(news): per-item channel pill on news list rows
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-04-30
+- **Version**: 4.0.1.656
+- **Previous Version**: v4.0.1.652
+- **Release Type**: stable

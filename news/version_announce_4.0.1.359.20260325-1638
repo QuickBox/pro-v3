@@ -1,0 +1,21 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.359
+date: 2026-03-25 16:38 UTC
+previous: 4.0.1.356
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.359
+
+### 🐛 Fixes & Improvements (1)
+- '368d932f' fix(installer): prevent 'set -e' crash on arithmetic post-increment
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-03-25
+- **Version**: 4.0.1.359
+- **Previous Version**: v4.0.1.356
+- **Release Type**: stable

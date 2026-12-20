@@ -1,0 +1,27 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.1806
+date: 2026-06-20 19:27 UTC
+previous: 4.0.1.1801
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.1806
+
+### 🧩 New Features (1)
+- 'e4fec7428' feat(security): surface offending jail on fail2ban reload failure and guard enables
+
+### 🐛 Fixes & Improvements (1)
+- '69b83f100' fix(security): accurate fail2ban config-file copy and specific reload errors
+
+### 🔧 Maintenance (1)
+- '5e5464458' chore(deploy): remove internal tracker refs from shipped config comments
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-06-20
+- **Version**: 4.0.1.1806
+- **Previous Version**: v4.0.1.1801
+- **Release Type**: stable

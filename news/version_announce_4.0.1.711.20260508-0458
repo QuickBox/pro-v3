@@ -1,0 +1,23 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.711
+date: 2026-05-08 04:58 UTC
+previous: 4.0.1.706
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.711
+
+### 🐛 Fixes & Improvements (3)
+- 'b4f53ae4' fix(vpn): poll-and-retry plex customConnections override until claim completes
+- '0d3c381f' fix(vpn): add sudoers entries for netns resolv.conf operations
+- 'ce141ac7' fix(vpn): wire G3 inbound bypass functions into app routing flow
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-05-07
+- **Version**: 4.0.1.711
+- **Previous Version**: v4.0.1.706
+- **Release Type**: stable

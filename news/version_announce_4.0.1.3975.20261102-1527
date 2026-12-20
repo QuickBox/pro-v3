@@ -1,0 +1,44 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.3975
+date: 2026-11-02 15:27 UTC
+previous: 4.0.1.3957
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.3975
+
+### 🧩 New Features (3)
+- '5b8e238ea' feat(rclone): take the cloud drive size from the CLI status
+- '57f192ff1' feat(rclone): switch cloud provider from the dashboard
+- 'a6d80c390' feat(apps): deprecate Autoscan
+
+### 🐛 Fixes & Improvements (13)
+- '0386a74f7' fix(deps): raise 'follow-redirects', 'glob' and 'minimatch' past new advisories
+- 'a3e16fe17' fix(rclone): never join a status run begun before an account op
+- 'f9da6160e' fix(rclone): share one status run per account and guard config writes
+- '87ebdbb9f' fix(mounts): guard in-process reads and hashes on paused cloud mounts
+- 'c0a192ed6' fix(mounts): confine paused cloud mounts to a timed child process
+- 'bacdd3d36' fix(mounts): never stat or df a FUSE mount
+- 'add75d066' fix(rclone): report a failed 'qb' command instead of success
+- '45c1d48cb' fix(rclone): limit the provider switch to admins
+- '52a318ee4' fix(i18n): correct the Autoscan description in five locales
+- '7fc332295' fix(ssl): correct the CLI reference commands on the SSL Control page
+- '9323e03c9' fix(apps): describe the Seerr per-user runtime in plain terms
+- 'e8400bd67' fix(i18n): retranslate AudioBookShelf and Seerr app copy in five locales
+- '78e923d14' fix(apps): correct the Node.js runtime named in Seerr and AudioBookShelf copy
+
+### 🧪 Tests (1)
+- '7f2551d7f' test(mounts): attach timeout expectations before the guard fires
+
+### 🔧 Maintenance (1)
+- 'e45d67131' chore(version): bump the build number for the status run fix
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-11-02
+- **Version**: 4.0.1.3975
+- **Previous Version**: v4.0.1.3957
+- **Release Type**: stable

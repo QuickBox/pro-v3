@@ -1,0 +1,28 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.124
+date: 2026-03-11 21:40 UTC
+previous: 4.0.1.112
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.124
+
+### 🐛 Fixes & Improvements (8)
+- 'fe850a42' fix(search): replace inline description text with icon+tooltip in command palette
+- 'aa18261f' fix(packages): surface registry apps missing from 'software_information' DB
+- '8292c7a6' fix(status): fix dashboard version pipeline for beta/dev channels
+- 'c6231714' fix(install): add curl timeouts to health checks in installer and updater
+- 'aa6a0451' fix(prisma): add multi-platform 'binaryTargets' for Debian 11–13 and Ubuntu 22–24
+- 'a35c486c' fix(install,status): add updater env recovery and fix version pool detection
+- 'bc758736' fix(install): execute 'qb-node-compat' instead of sourcing it
+- '8a0e2b54' fix(install): use unofficial Node.js builds on older glibc systems
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-03-11
+- **Version**: 4.0.1.124
+- **Previous Version**: v4.0.1.112
+- **Release Type**: stable

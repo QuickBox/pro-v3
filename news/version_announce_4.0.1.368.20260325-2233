@@ -1,0 +1,22 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.368
+date: 2026-03-25 22:33 UTC
+previous: 4.0.1.364
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.368
+
+### 🐛 Fixes & Improvements (2)
+- '1bfdb3e9' fix(ci): add gcc to SHC container for compilation
+- 'b3186eee' fix(ci): compile SHC inside Debian 11 container for glibc compat
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-03-25
+- **Version**: 4.0.1.368
+- **Previous Version**: v4.0.1.364
+- **Release Type**: stable

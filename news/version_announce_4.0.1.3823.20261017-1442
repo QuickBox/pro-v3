@@ -1,0 +1,49 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.3823
+date: 2026-10-17 14:42 UTC
+previous: 4.0.1.3796
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.3823
+
+### 🧩 New Features (7)
+- 'ba0ae4e31' feat(streaming): show which server each Top Users row belongs to
+- 'b7bbcd857' feat(demo): give the demo a believable Live TV lineup and VPN connections
+- '9459ff68a' feat(licensing): switch on the seeded signature flag once
+- '9d51acae8' feat(licensing): require signed license responses by default
+- 'ee5e7b33c' feat(demo): fill the media portal shelves from the seeded library
+- 'b7663a2bd' feat(demo): serve posters, backdrops and avatars for the demo media library
+- 'd3994b3ee' feat(demo): show a busy, well-defended install on the security pages
+
+### 🐛 Fixes & Improvements (16)
+- 'd212ce49f' fix(demo): a natural visitor address, provider name and score format
+- 'f73a43aef' fix(notifications): a clear, footer-sized Mark read action
+- '85feab5d2' fix(streaming): show the Top Titles score and fill the demo system cards
+- '41818a78c' fix(streaming): readable sign-in devices and clipped titles that show in full
+- '0f932ba38' fix(streaming): serve the per-channel demo Live TV logos
+- 'dc9f2ecae' fix(security): derive every demo Fail2Ban figure from one ban history
+- '32061a0e3' fix(streaming): align stream counts, install status and audit export range
+- 'a27426691' fix(licensing): read a revocation code from 'reason' before the deprecated 'error'
+- '8fa6c1cf4' fix(licensing): cache license reason codes under their real status
+- '8afacc10a' fix(licensing): let unsigned revocations apply and tolerate a lagging box clock
+- 'e8e1f1f36' fix(licensing): bound the offline coast by the signed expiry and refuse unsigned freshness
+- '1b6fa4ff4' fix(demo): report Fail2Ban as running and show art on sessions and requests
+- '79cbf01e9' fix(ui): solid search and alert panels and readable poster chips
+- '242c5ee4c' fix(streaming): label bitrates plainly and give the demo one coherent machine
+- 'ec883de45' fix(demo): phrase the sample nginx auth failure without a literal config path
+- 'e13b5a608' fix(demo): order the portal shelves by date added and lead with the filled libraries
+
+### 🧪 Tests (2)
+- '2086d73f7' test(demo): pin the portal Recently Added request to the five newest titles
+- '6ea0a36df' test(demo): pin the demo media shelves and the untouched real path
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-10-17
+- **Version**: 4.0.1.3823
+- **Previous Version**: v4.0.1.3796
+- **Release Type**: stable

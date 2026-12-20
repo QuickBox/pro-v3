@@ -1,0 +1,77 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.2738
+date: 2026-08-19 16:01 UTC
+previous: 4.0.1.2629
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.2738
+
+### 🧩 New Features (9)
+- '9bf331de2' feat(network): native write-key trigger for on-demand speed tests
+- '4b1755327' feat(network): read-key latest network test result endpoint
+- '3fd129d85' feat(api): native activation-status endpoint for remote verification
+- '75122f22a' feat(audit): thread acting-user identity through admin action audit rows
+- '29c9e6011' feat(icons): self-host iconify data for offline-correct rendering
+- '7386fd32d' feat(telemetry): render demo-mode system charts from synthetic series
+- '37ae2bce8' feat(streaming): show object-level validation failures in settings save toasts
+- '0952f08bd' feat(streaming): surface per-field validation errors in settings save toasts
+- 'ac08df92c' feat(ui): add AA-contrast tokens for primary text and solid danger fills
+
+### 🐛 Fixes & Improvements (33)
+- 'a7e7f8530' fix(network): keep test-history range and export controls inline
+- 'bbf0ddf26' fix(network): keep speed-test action button label on one line
+- 'd11f38789' fix(network): label the throughput test engine librespeed-cli not speedtest-cli
+- '63e7501c6' fix(deps): pin deepmerge-ts to the patched line
+- 'cff4684c6' fix(a11y): label icon-only controls so they never render as blank pills
+- '9ae1eeb96' fix(audit): offer all nine categories in the audit log filter
+- '9ea7dda24' fix(a11y): theme-tuned accent-text token so readable links clear AA on all themes
+- 'ea95ce3e1' fix(charts): read chart CSS vars from the themed body element
+- 'ea61a371b' fix(streaming): surface top-level validation failures in settings save
+- '4ebecd313' fix(metrics): make the gauge unavailable-reason caption legible on all themes
+- '19e4f2544' fix(metrics): make gauge track, empty-state arc, title and meta theme-aware
+- '8528389c7' fix(metrics): make gauge center text theme-aware so it reads on the light card
+- '9cf9f1b84' fix(dashboard): keep mode toggle segments legible at narrow widths
+- '6e08be291' fix(apps): stack app rows at narrow widths so names and controls stop overlapping
+- '4005b9fe5' fix(a11y): raise the Hide/Show file toggle to the full readable-text token
+- '1c77bb537' fix(a11y): make auth error boxes legible on the light theme
+- 'e4af0dad1' fix(a11y): raise four text-label buttons to the full-token readable-text AA floor
+- '7ed258d50' fix(a11y): route two missed danger text-labels to the AA destructive-text token
+- '63124fe2d' fix(a11y): raise icon-only control resting opacity to the 3:1 contrast floor
+- '0de49d31a' fix(a11y): route readable danger text through the AA-tuned destructive-text token
+- '9c93838e6' fix(a11y): complete full-opacity text sweep to the AA floor
+- '091ee2b6c' fix(a11y): extend full-opacity muted text sweep for AA contrast
+- 'df7aef5f8' fix(a11y): use full-opacity muted labels for AA contrast
+- '3e5fc8178' fix(audit): colour-code log chips and de-duplicate the pager
+- '7a703233d' fix(sudoers): validate staged drop-in before atomic install
+- 'dd55f1f14' fix(streaming): collapse the server users table to cards on a narrow container
+- 'fa5d28920' fix(streaming): drive control center layout by container width
+- '7a4ad6f22' fix(streaming): tighten control center padding at mobile widths
+- '09fde65d1' fix(streaming): keep the control center cockpit header two-row until it fits
+- '4bce81daa' fix(streaming): contain horizontal overflow in the control center root
+- '5351940bb' fix(streaming): wrap the devices toolbar row on mobile
+- 'c53c657d0' fix(streaming): declutter user drawer header on mobile
+- '7c90c725d' fix(streaming): mobile layout for control center cockpit header and capability table
+
+### 🔧 Code Refactoring (5)
+- '80c4859b4' refactor(cache): retire remaining hand-rolled TTL caches onto the shared helper
+- '50ef76ce6' refactor(api): retire the legacy /api.php PHP-compat shim
+- 'b3094900f' refactor(audit): rework log chips into a collision-free colour system
+- '181adfca5' refactor(audit): reduce log-table chips to exceptions only
+- '958bf5f98' refactor(media-requests): unify metadata cache machinery behind one helper
+
+### 🧪 Tests (1)
+- '778873816' test(contracts): guard afterAll teardown so failed setup surfaces the real error
+
+### 📝 General Changes (1)
+- 'eb82c248e' sec(sudoers): drop blanket systemctl grant for scoped verbs
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-08-19
+- **Version**: 4.0.1.2738
+- **Previous Version**: v4.0.1.2629
+- **Release Type**: stable

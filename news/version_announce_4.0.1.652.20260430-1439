@@ -1,0 +1,80 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.652
+date: 2026-04-30 14:39 UTC
+previous: 4.0.1.593
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.652
+
+### 🧩 New Features (18)
+- 'baa86c3d' feat(security): collapse firewall filter chips behind Show Filters toggle
+- '2ab68ac8' feat(notifications): chip-list UI for disk usage custom thresholds
+- '9d17799d' feat(security): add actionable resolution to standalone killswitch conflicts
+- '8b3b9342' feat(security): dismiss advisory firewall conflicts
+- '619d681a' feat(security): show full conflicts list above firewall rules
+- '0052231e' feat(security): hint active wg tunnels on firewall tab
+- '317950a7' feat(security): wire conflict banner + restore panel into firewall tab
+- '1e5189c4' feat(api): add firewall conflict resolver admin routes
+- 'd645114b' feat(security): provider + severity filters in firewall rules viewer
+- 'e234b87b' feat(security): firewall conflict banner, resolution modal, restore panel
+- '02aac43f' feat(security): add firewall conflict resolver with dry-run + apply
+- 'e3be2926' feat(security): add conflict graph with six v1 detectors
+- '04658a5d' feat(hooks): firewall conflict resolver hooks + type mirror
+- 'cb7b08e1' feat(security): add allowlisted service executor for resolver CLI ops
+- '27bfc2e7' feat(security): add firewall snapshot store with retention
+- '3cd6c6e9' feat(security): add host state collector for firewall conflict graph
+- 'b6e14066' feat(security): add container, firewall-manager, IDS, QB-mirror providers
+- 'a138bbdb' feat(security): add provider plugin registry and seven VPN providers
+
+### 🐛 Fixes & Improvements (24)
+- '1a0e8fa6' fix(security): announce active filter count on firewall toggle
+- '541fedbc' fix(installer): heal stale bullseye-backports source on Debian 11
+- '6950e56c' fix(notifications): default 'signal.updateAvailable' email channel off
+- 'd50a6b1d' fix(notifications): register 'signalUpdateAvailable' in 'DEFAULT_TEMPLATES'
+- '989369c5' fix(notifications): gate signal-cli updates to admins with email path
+- '04de5f6b' fix(security): send empty body on snapshot preview
+- '70d1b8b9' fix(security): firewall snapshots default to v4 state tree
+- 'ccb50011' fix(security): allow '!' and ',' in iptables rule token allowlist
+- 'f1f76bae' fix(security): make firewall conflict graph IDs deterministic
+- '9ab702dc' fix(security): classify firewall rules in legacy enforcement endpoint
+- 'a9dc7fa3' fix(security): firewall viewer restores QB built-in chips and tones
+- 'f6af73be' fix(security): firewall viewer reads providerId for chip + filter row
+- '96d5585e' fix(security): firewall sub-item pulse + scrollbar consistency
+- '7b06efbb' fix(security): firewall admin routes return 401 on no-session, not 500
+- 'adeab303' fix(security): host state collector now sees foreign-named WG tunnels
+- '864321e4' fix(security): broaden 'wg show' sudoers to any interface name
+- '5606a642' fix(ci): release pipeline survives version-bump-only ranges
+- 'da6760e6' fix(security): conflict-detection error banner theme parity
+- '952864b0' fix(security): restore panel button variant + previewed-row highlight
+- '2519abc5' fix(security): chain card a11y, theme parity, recommended prominence
+- '8ddbd171' fix(security): scope aria-live to dry-run regions only
+- '76c92403' fix(security): conflict banner severity chip styling + theme parity
+- 'fdbcfbd5' fix(security): conflict graph follows JUMP from OUTPUT to provider chains
+- 'd0f8074a' fix(auth): land logged-in users on the configured default page
+
+### 🔧 Code Refactoring (2)
+- 'f018598a' refactor(notifications): keep 'NumberInput' arrow-key stepper on disk usage
+- 'f16ce0b0' refactor(notifications): swap disk usage 'customThreshold' for 'customThresholds[]'
+
+### 🧪 Tests (7)
+- '2fb13a80' test(security): firewall conflict route wiring, RBAC, and Zod schemas
+- '731ec6d4' test(security): firewall_conflict_audit_log Prisma write + schema parity
+- 'f3a1b427' test(security): firewall snapshot store retention + path resolution coverage
+- 'bb9c7dfb' test(security): conflict resolver token + cooldown + demo-mode coverage
+- '833cf6c1' test(security): conflict graph detector coverage for six v1 conflict types
+- '12cea701' test(security): provider classifier coverage for 13 v1 + 3 QB-mirror providers
+- '62ad371c' test(security): add firewall iptables-save fixtures for 13 providers
+
+### 🔧 Maintenance (1)
+- '85885bb1' chore(prisma): add firewall_conflict_audit_log table to both schemas
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-04-30
+- **Version**: 4.0.1.652
+- **Previous Version**: v4.0.1.593
+- **Release Type**: stable

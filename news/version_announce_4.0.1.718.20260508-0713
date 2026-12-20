@@ -1,0 +1,22 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.718
+date: 2026-05-08 07:13 UTC
+previous: 4.0.1.714
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.718
+
+### 🐛 Fixes & Improvements (2)
+- '2dc829ee' fix(vpn): reset-failed before restart so plex can recover from install-time start-limit
+- 'f9b93051' fix(vpn): restart plex after customConnections write so plex.tv updates immediately
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-05-08
+- **Version**: 4.0.1.718
+- **Previous Version**: v4.0.1.714
+- **Release Type**: stable

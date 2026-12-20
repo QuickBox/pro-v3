@@ -1,0 +1,30 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.356
+date: 2026-03-25 04:50 UTC
+previous: 4.0.1.346
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.356
+
+### 🧩 New Features (1)
+- '10b1da0d' feat(apps): add package availability detection with pending badge UI
+
+### 🐛 Fixes & Improvements (4)
+- '1cd389e0' fix(404): replace dead '/apps' quick link with '/profile'
+- '84cea974' fix(404): remove overlapping icon from 404 page, keep text-only display
+- '20a4d5a3' fix(notifications): correct update notification link from dead '/admin/system' to '/system/changelog'
+- '91583bd8' fix(notifications): aggregate multi-app update notifications and fix dead '/apps' links
+
+### 🔧 Maintenance (1)
+- '1802e7fc' chore(readarr): mark as deprecated — upstream project abandoned
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-03-25
+- **Version**: 4.0.1.356
+- **Previous Version**: v4.0.1.346
+- **Release Type**: stable

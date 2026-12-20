@@ -1,0 +1,32 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.395
+date: 2026-03-26 21:23 UTC
+previous: 4.0.1.383
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.395
+
+### 🧩 New Features (2)
+- 'd431024d' feat(storage): add admin Quota/System toggle on dashboard storage widget
+- '649ca8dd' feat(quota): add fstab preview + mount selection to install dialog
+
+### 🐛 Fixes & Improvements (8)
+- '3f106d73' fix(quota): show correct fstab status when quota options already configured
+- 'c9ad2c20' fix(storage): preserve Quota/System toggle visibility when viewing system mode
+- 'dd60809d' fix(quota): use sudo for repquota — dashboard runs as qbxdashboard (non-root)
+- '84b9db5a' fix(quota): preserve original fstab whitespace in preview
+- '656344c9' fix(packages): enable dual-axis scroll on fstab preview code blocks
+- 'c0f66dbd' fix(filebot): correct CLI flag mapping for v3 post-processing options
+- 'fe937447' fix(paths): migrate /srv/quickbox/db/, /srv/quickbox/backups/, /srv/quickbox/changelogs/ to /opt/quickbox/
+- '65e424b2' fix(logs): migrate /srv/quickbox/logs/ to /opt/quickbox/logs/
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-03-26
+- **Version**: 4.0.1.395
+- **Previous Version**: v4.0.1.383
+- **Release Type**: stable

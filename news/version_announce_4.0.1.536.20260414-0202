@@ -1,0 +1,21 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.536
+date: 2026-04-14 02:02 UTC
+previous: 4.0.1.533
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.536
+
+### 🐛 Fixes & Improvements (1)
+- 'a64d099a' fix(db): stop emitting user_software unique index in generated schema sql
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-04-14
+- **Version**: 4.0.1.536
+- **Previous Version**: v4.0.1.533
+- **Release Type**: stable

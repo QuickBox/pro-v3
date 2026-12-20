@@ -1,0 +1,128 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.1522
+date: 2026-06-09 14:05 UTC
+previous: 4.0.1.1270
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.1522
+
+### 🧩 New Features (34)
+- 'e3e3934d7' feat(streaming): inline device rename on Plex tuner rows
+- 'ebe134fd0' feat(streaming): add device-line alias for Plex tuners
+- '69d3a1ada' feat(streaming): allow mapping Plex tuners to Live TV sources
+- '9e17e3e29' feat(streaming): attach Live TV source attribution to Plex sessions
+- '5a29f460d' feat(plex): tuner display alias, live usage gauge, capacity clarity
+- '1b0e21b65' feat(plex): per-tuner alias, live concurrent-stream usage, capacity clarity
+- 'cc07745e3' feat(streaming): Plex Tuners card in Streaming Dashboard settings
+- '151791142' feat(streaming): surface and manage Plex tuner/DVR devices in WSDashboard
+- '163ae654d' feat(ci): gate Dependabot auto-merge to minor and patch only
+- '3216908f3' feat(vpn): show local reverse-proxy target on routed-app card
+- 'c43363109' feat(vpn): add the local reverse-proxy target to routed apps
+- '444a4e2d0' feat(vpn): per-route toggle and egress detail in VPN app-row panel
+- '31c3d8ede' feat(vpn): surface the gateway endpoint on a user's own config
+- '0cf0ef5be' feat(vpn): let users toggle their own app routing and show exit location
+- 'f03d2b317' feat(vpn): make OpenVPN and WireGuard rows informational quick-view
+- 'e3b0cb379' feat(plex): show plex.tv sign-in fields inline on Plex Pass channel
+- '8e5e429cc' feat(streaming): add duplicate guide ID detection control for Dispatcharr
+- 'fb033139a' feat(streaming): read-only Dispatcharr duplicate tvg_id scan endpoint
+- 'f8512d1f1' feat(streaming): add Plex Live TV channel map re-sync to Dispatcharr settings
+- '9ef147c43' feat(dispatcharr): grant sudoers access for the Plex channel-map corrector
+- '0e0a18692' feat(dispatcharr): backend endpoint for Plex DVR channel-map corrector
+- '8a05190cc' feat(streaming): surface real Live TV channel number for Plex tunes
+- 'bb5e1dc15' feat(streaming): show channel number on Plex Live TV sessions
+- 'ac6fb5b1d' feat(streaming): admin settings for Dispatcharr Plex Live TV EPG override
+- 'fadfa8fec' feat(streaming): override Plex Live TV channel and program with Dispatcharr EPG
+- 'ad8f32c46' feat(streaming): render plex live tv program, channel and season-episode
+- '583c6b0da' feat(plex): role-route the update flow for ACL-granted non-admin users
+- 'ee4c599e9' feat(plex): role-route PlexPass install and reinstall by admin vs ACL user
+- '58f1c5357' feat(plex): PlexPass channel and credentials on user package install/reinstall
+- 'd60e4d8b5' feat(plex): channel selector and credential gate on install and reinstall
+- 'f116e3e54' feat(plex): accept PlexPass channel and credentials on install and reinstall
+- '3cff684a0' feat(wireguard): server-gateway self-service row and admin provisioning
+- '0292c2346' feat(wireguard): server-gateway provisioning, self-download and metrics
+- '00af1e483' feat(plex): show Plex Pass channel hint in app update modal
+
+### 🐛 Fixes & Improvements (60)
+- '6b51dac08' fix(streaming): make tuner title/device renames mutually exclusive per row
+- '72bcddd12' fix(streaming): show Plex Tuners count badge before section is expanded
+- '25c92df48' fix(wsd): make Live TV source badges contrast-safe across themes
+- 'e29ceee94' fix(streaming): use custom Tooltip for Plex tuner URI instead of native title
+- '52a5a73c3' fix(streaming): theme-aware contrast for Plex tuner status colors
+- 'd2ef40272' fix(ci): allow Dependabot auto-merge on grouped PRs
+- '8ed6def7a' fix(livetv): always re-encode live mirror relay so segments are keyframe-aligned
+- '2d0fde6f6' fix(streaming): harden mirror player against play() rejection and cold Live TV manifest race
+- 'b3badd3f4' fix(vpn): scope app-routing nginx rewrite to the service port
+- '6755d66c3' fix(vpn): restore app-routed inbound access after reboot
+- '20b6c3038' fix(vpn): non-blocking routed-app stop and activating-tolerant status read
+- '0b410e979' fix(vpn): start routed-app services non-blocking so a slow start can't stall the boot reconcile
+- '1ec12ef9b' fix(vpn): keep routed-app inbound connections alive and self-healing on boot
+- '3c2241864' fix(streaming): align Live TV mirror keyframes to HLS segment duration
+- '1c34f83a7' fix(vpn): preserve the real client IP for routed apps with inbound access
+- '24e7054f4' fix(streaming): show an explicit chip when a session's client IP is unavailable
+- '56292c5cb' fix(streaming): stop showing the VPN exit as the viewer IP for routed Plex
+- '545222ae8' fix(streaming): align Dispatcharr guide prose to the Base URL field label
+- '69a6bffe7' fix(streaming): clarify Plex Live TV Guide settings block is Plex-only
+- '1d82971f6' fix(vpn): group the External/Local columns for screen readers
+- '86bf7cacd' fix(vpn): label off-state route "Direct" instead of "Disabled"
+- 'dd9cc8a19' fix(vpn): refine compact VPN row a11y and density
+- 'cd97eae2d' fix(vpn): show a pending spinner while a routed-app toggle is in flight
+- 'f47669aa5' fix(streaming): stop GPU telemetry chart coordinateSystem crash on resize
+- 'bddc36122' fix(plex): group inline Plex Pass sign-in fields for screen readers
+- '6c16f0e73' fix(streaming): wait for the live mirror to warm instead of a retry response
+- '50c2c1ec5' fix(streaming): scrub provider stream credentials from relay logs
+- 'da9d8370f' fix(streaming): mirror Emby Live TV via its own channel source
+- 'e2322f5be' fix(streaming): a11y polish on mirror error overlay
+- '18e1275ce' fix(streaming): surface clean errors when a mirror cannot play
+- '5b3d5750c' fix(streaming): mirror Live TV via a dashboard-owned relay off the channel stream
+- 'c28708e0d' fix(streaming): gate Live TV playback mirror with a clean unavailable response
+- '80b69d9c3' fix(streaming): target dupes scan wrapper not the raw python file
+- '9144ad16b' fix(streaming): grant dashboard sudoers for duplicate tvg_id scan
+- '4b9b45529' fix(streaming): a11y fixes for duplicate guide ID channel list
+- 'a1f5afa3a' fix(streaming): enable Plex Live TV mirror by targeting the live session path
+- '500ef3157' fix(streaming): carry pause clock across same-device media switches
+- 'f78832065' fix(streaming): render Live TV mirror video by synthesizing the missing HLS init segment
+- 'f9fff29e6' fix(auth): gate in-memory session expiry slide for persistent sessions
+- '26889f926' fix(streaming): clarify and a11y-polish channel map repair preview
+- '56cbf988f' fix(streaming): render Plex Live TV logo (Plex-primary, Dispatcharr fallback)
+- '786fadace' fix(streaming): show Plex Live TV channel name, number and logo
+- '3f387cbbb' fix(streaming): render Plex Live TV channel name, number and logo
+- '91ea21e2c' fix(streaming): surface Live TV channel name alongside channel number in session view
+- 'd39bb85a7' fix(streaming): keep wide Live TV channel logos uncropped on item page
+- 'b327e6a19' fix(streaming): show channel logo as thumbnail for Plex live TV
+- '7540162d0' fix(streaming): clear AA contrast on Live TV badge in session table and grouped views
+- 'd3e099ddb' fix(streaming): disconnect paused sessions when stop and GoHome both fail
+- '6c4e74b40' fix(streaming): surface program, season/episode, and channel for Plex Live TV
+- '55a8a117c' fix(streaming): start Plex mirror playlist at the produced window so first segment is real video
+- 'c34fb84e4' fix(streaming): align Plex mirror playlist to live offset so the player starts in the encoded window
+- '555030662' fix(auth): slide remember-me session expiry only near expiry
+- '56dd30ebd' fix(auth): demote routine per-request session logs to debug
+- 'f950d5195' fix(streaming): prime Plex transcode decision so mirror serves real video segments
+- 'ba549c1f0' fix(streaming): force H.264 transcode for Plex playback mirror so video renders
+- 'fccc1678e' fix(streaming): poll live Plex sessions in WSDashboard
+- '7a442ea9c' fix(plex): keep Escape from tearing down the install dialog under the credential modal
+- '6a65b8ce1' fix(vpn): use real amber emphasis for the gateway mode-flip warning
+- '064db9bbf' fix(approuting): read nginx confs directly to detect routing drift
+- 'b4e5bd905' fix(plex): key the update-channel marker on the install-owner username
+
+### 🔧 Code Refactoring (2)
+- 'bd1b0eca3' refactor(vpn): bespoke compact VPN rows with routed-app accordions
+- 'd7a65bd5e' refactor(plex): drop inert user-route Plex install helpers
+
+### 🧪 Tests (2)
+- '6c94b599d' test(vpn): cover start-limit drop-in re-emit in migration test
+- '0597104a8' test(streaming): cover live relay credential redaction and channel resolution
+
+### 🎨 Style Changes (2)
+- 'e86243baf' style(streaming): lift Live TV channel-number chip text to AA contrast
+- 'fcd3e522e' style(plex): hide decorative info icon from screen readers in plexpass hint
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-06-09
+- **Version**: 4.0.1.1522
+- **Previous Version**: v4.0.1.1270
+- **Release Type**: stable

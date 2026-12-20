@@ -1,0 +1,38 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.2943
+date: 2026-09-02 19:44 UTC
+previous: 4.0.1.2913
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.2943
+
+### 🧩 New Features (1)
+- '6e727d3bc24' feat(streaming): theme-matched vector basemaps from the QuickBox tile host
+
+### 🐛 Fixes & Improvements (7)
+- '831fba535e9' fix(gpu-telemetry): read i915 engine debugfs once instead of looping the fd
+- '4ad924f1666' fix(deps): raise the fast-uri floor past the host-confusion advisories so the audit passes
+- 'd69ab2a6b82' fix(streaming): correct the geo map base color token and lift the empty-state plate above the map panes
+- 'e84d28a0bf6' fix(streaming): load the MapLibre tile worker from its own bundle so vector basemaps render
+- 'bdb3b63e4ff' fix(deps): refresh browserslist past the unbounded-cache advisory
+- '08fe143e776' fix(deps): raise the mysql2 floor so the shipped-tree audit passes again
+- 'c863c128ec6' fix(streaming): swap Carto basemaps for keyless Esri tiles so geo maps render without the API-key watermark
+
+### 🎨 Style Changes (6)
+- 'c153910a349' style(streaming): theme the basemap switcher and map plates from the design tokens
+- '87aab39f38d' style(streaming): plate the empty-state note on geo maps instead of dimming the map
+- 'f0c2eb5b6a3' style(streaming): dim the accent highways so map markers stay visible in dense cities
+- 'ffc5a2942c5' style(streaming): theme the low-zoom landcover tints on all four basemaps
+- '82e0b4a49ea' style(streaming): compact themed map credits chip replaces the stock attribution box
+- '12593806efa' style(streaming): tune the theme basemap palettes for legibility on all four themes
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-09-02
+- **Version**: 4.0.1.2943
+- **Previous Version**: v4.0.1.2913
+- **Release Type**: stable

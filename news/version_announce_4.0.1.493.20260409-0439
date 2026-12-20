@@ -1,0 +1,21 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.493
+date: 2026-04-09 04:39 UTC
+previous: 4.0.1.490
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.493
+
+### 🧩 New Features (1)
+- '8f91dc13' feat(api): add read-level 'GET /api/system/apps/:appId/config'
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-04-09
+- **Version**: 4.0.1.493
+- **Previous Version**: v4.0.1.490
+- **Release Type**: stable

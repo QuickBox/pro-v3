@@ -1,0 +1,132 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.3648
+date: 2026-10-03 17:40 UTC
+previous: 4.0.1.3310
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.3648
+
+### 🧩 New Features (35)
+- '0e5a6fba' feat(apps): let users set where X2Go Client is installed in the connect dialog
+- 'c9325d5a' feat(apps): help users connect with X2Go Client on any platform
+- '1a69b467' feat(apps): serve X2Go connection details as JSON
+- '57cd77ca' feat(apps): open remote desktops with one click from the app list
+- '6e1846d5' feat(apps): download a ready-to-open X2Go session file
+- '98841d68' feat(streaming): report list totals on the device detail route
+- '8d0da46b' feat(streaming): add a standalone device page that links everything it shows
+- '4010f119' feat(streaming): link sessions, recent plays and watch history to users, devices and titles
+- 'efda03c4' feat(streaming): link users, devices and IPs to their pages across Control Center
+- '582c36dc' feat(streaming): add a device-level detail route and link ids across streaming APIs
+- '6bf39251' feat(streaming): cap Recent Plays Live TV programme list at three rows
+- 'b7b7799c' feat(streaming): show Dispatcharr sources in the demo TV guide grid
+- 'f28f4a1b' feat(streaming): enrich live tunes from the attributed Dispatcharr connection
+- '8a4fa320' feat(streaming): multi-connection Dispatcharr guide and Live TV source
+- 'b4d75d2d' feat(streaming): Dispatcharr multiple TV Guide connections
+- '02c5e337' feat(apps): make the deprecated-app migrate action honest
+- 'abc9198b' feat(apps): deprecate xTeVe and point new installs to Dispatcharr
+- '219dd165' feat(streaming): browse every server backdrop, cap hero, add artwork tests
+- '5035d1f1' feat(streaming): season artwork, series gallery, provider-aware hero
+- 'e5250b3f' feat(streaming): add per-provider series artwork gallery endpoints
+- '710d20f9' feat(search): show the series poster on episode results
+- '8b69f782' feat(search): honor provider cover art in the media command palette
+- '9ca5a717' feat(streaming): honor provider cover art on history surfaces
+- 'd0e95be8' feat(streaming): carry provider ids on watch history and top items
+- 'c9089937' feat(streaming): default cover art to server artwork
+- 'e5db4db6' feat(vpn): keep app-routed host-reach fresh and fix netns DNS on stub-resolver hosts
+- '2349e25d' feat(vpn): route app-routed netns to the box's own nginx over the veth
+- 'eee9c06a' feat(streaming): make the locked Top Titles toggle properly disabled
+- 'acb3979b' feat(streaming): add a Movies/Series toggle to the Overview Top Titles card
+- '3bb281e9' feat(streaming): render Top Titles on ranking score with series rollup
+- '70ea8fcd' feat(streaming): store Live TV watching per programme with real completion
+- '906ed15c' feat(streaming): Live TV programme cards and analytics setting in the dashboard
+- '79279a04' feat(streaming): media type pills on top titles and trending cards
+- '9180451a' feat(streaming): opt-in excludeLiveTv for top titles and trending
+- '459eb160' feat(streaming): mini-card zones for Watch Analytics Overview
+
+### 🐛 Fixes & Improvements (45)
+- 'b8a08e7b' fix(i18n): translate X2Go Client path field strings in six locales
+- 'b72ae8b9' fix(apps): find X2Go Client wherever it is installed on Windows
+- 'd299545f' fix(i18n): translate X2Go alternate session-type label in six locales
+- 'fb8855f7' fix(apps): redesign the X2Go connect dialog with styled command snippets
+- '17b9b78b' fix(apps): keep the X2Go connect dialog usable on small screens and light theme
+- '97ad6fd4' fix(i18n): translate the X2Go connect dialog strings
+- 'b888c3f3' fix(apps): stop inner controls from toggling the app row on Enter/Space
+- '466f15fd' fix(apps): show X2Go session errors in your dashboard language
+- 'c176ddbf' fix(i18n): translate the X2Go launch and session messages
+- 'fa19ba27' fix(streaming): read provider ids case-insensitively so Emby seasons and episodes get Trakt links
+- '2dde316d' fix(deps): patch @fastify/busboy multipart denial of service advisories
+- 'e50fa957' fix(streaming): link Trakt only by IMDb id so every Trakt link opens the right title
+- '2259e0a8' fix(streaming): keep device metrics and server badge whole on narrow screens
+- 'bad7ca63' fix(streaming): keep device account names visible on narrow screens
+- 'fd851c36' fix(streaming): keep the Plex token out of mirrored playlist URLs
+- '4f7fd5e2' fix(streaming): open media server pages for the right server version and flag long lists
+- 'a5013a9e' fix(streaming): make entity links accessible and consistent across the dashboard
+- 'c78cf1e2' fix(streaming): authenticate to Jellyfin with its current token methods
+- '7ea13b7f' fix(streaming): correct outbound media server and provider links
+- '68167c90' fix(streaming): keep the third Recent Plays programme row clear of the fade
+- 'ff6f3a3b' fix(streaming): stack detected-row Base URL and credit both guide sources
+- 'c83e8071' fix(streaming): align demo guide provider label with the seed
+- '27a41ca9' fix(streaming): reach discovered Dispatcharr over gunicorn, not nginx
+- '45fc46ea' fix(streaming): show full trending title in the Live TV KPI tooltip
+- '431c5176' fix(streaming): polish Dispatcharr connection row a11y and overflow
+- 'b19ac3fe' fix(streaming): TV Guide box-wide source and catalog comma
+- 'e1a35262' fix(streaming): trend a live channel on its concurrent crowd, not 15-min starts
+- 'd65c48a9' fix(apps): align migration test fixture and compact the deprecated hint
+- 'be95b3c9' fix(streaming): drop trailing comma in streamingPages locale catalogs
+- 'a738e115' fix(streaming): fall back to the session id for episode cover art
+- 'a365b94a' fix(streaming): write the series cover-art row only from resolved ids
+- '553ca6da' fix(streaming): use the series TMDB id on episode and season pages
+- '371bcbea' fix(streaming): series-keyed cover art ids for top titles
+- 'c5de7297' fix(streaming): resolve episode cover art from the series metadata row
+- 'a598dd47' fix(streaming): use the series provider ids for episode cover art
+- '0180e1c3' fix(vpn): provision host-reach before the upgrade restart so it is not skipped
+- 'a5f07de4' fix(streaming): rank Top Titles by completion-weighted plays per viewer
+- 'fd59d795' fix(streaming): keep a live tv programme in one segment across a restart
+- '2727b55b' fix(streaming): close live tv segments a crash restart would strand
+- 'd26fef3b' fix(streaming): real live tv completion in watch analytics
+- '0c841e26' fix(streaming): honour TMDB and TVDB cover art and leave server covers untouched
+- '55b194c6' fix(streaming): hide the cover placeholder once artwork has loaded
+- '441f1ebf' fix(streaming): portrait Live TV art fills its slot and details clear the rank badge
+- '1f306c29' fix(streaming): fuller Trending covers and case-style art that fills its slot
+- '5e79826f' fix(streaming): rank a Live TV programme once across media servers
+
+### 🔧 Code Refactoring (1)
+- 'e2b49f77' refactor(vpn): reuse the shared nginx config-dir constants for vhost scanning
+
+### ⚡ Performance (2)
+- '0c346c2f' perf(vpn): make the periodic host-reach refresh a no-op when nothing changed
+- 'd768f612' perf(streaming): resolve Top Titles tvdb ids only for the returned top N
+
+### 🧪 Tests (13)
+- '706bb636' test(streaming): pin that mirror segment URLs never carry the server key
+- '7e618513' test(streaming): run every dashboard test file in CI and drop unused link labels
+- 'e1220ff6' test(streaming): update request and provider link expectations for linking ids
+- '92463254' test(streaming): pin the Recent Plays scroll-region data attribute
+- '5e39f64e' test(streaming): cover gunicorn transport, install merge, IPTVBoss tuner pin
+- '960dbf8f' test(streaming): pin combined-guide never-guess and bounded EPG window
+- 'b3d97917' test(streaming): cover Dispatcharr tuner attribution and live now enrichment
+- 'a98b9f19' test(streaming): align TV Guide nav gate test with requiresAnyApp
+- '51509a91' test(streaming): update the route census for the connection endpoints
+- '065a1f39' test(streaming): cover the Dispatcharr connection registry and combined guide
+- '60dd539b' test(apps): cover migratesOnUpdate gating for deprecated apps
+- 'e5b92127' test(streaming): run the co-located cover-art hook and gallery tests
+- 'e247a79c' test(streaming): cover the cover art provider truth table
+
+### 🎨 Style Changes (1)
+- 'ba295215' style(streaming): show a focus ring on media-item season poster cards
+
+### 🔧 Maintenance (3)
+- '99cd6165' chore(streaming): include the Trakt icon in the bundled icon subset
+- '707e5846' chore(deps): raise 'axios' override to clear prototype-pollution advisories
+- 'f17faad8' chore(deps): bump 'brace-expansion' and 'fast-uri' to clear audit advisories
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-10-03
+- **Version**: 4.0.1.3648
+- **Previous Version**: v4.0.1.3310
+- **Release Type**: stable

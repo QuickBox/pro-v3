@@ -1,0 +1,31 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.3978
+date: 2026-11-03 18:09 UTC
+previous: 4.0.1.3975
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.3978
+
+### 🐛 Fixes & Improvements (3)
+- '41c4f3ecc' fix(apps): keep Flood installs per account with an admin-only update
+- 'ed07a57ee' fix(apps): make the noVNC update admin-only while its install stays per account
+- '9fe8497b5' fix(apps): hide and refuse admin-only app updates for non-admins
+
+### 🧪 Tests (3)
+- '3fe3716dd' test(apps): count VPN among the apps the CLI gates for update
+- 'a92b9d8e6' test(notifications): give update snapshot report owners an admin level
+- '8f3683232' test(apps): pin the admin-only update set to the 14 apps the CLI gates
+
+### 🔧 Maintenance (1)
+- '8f9327101' chore(version): bump the build number for the admin-only update fix
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-11-03
+- **Version**: 4.0.1.3978
+- **Previous Version**: v4.0.1.3975
+- **Release Type**: stable

@@ -1,0 +1,93 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.3892
+date: 2026-10-22 18:45 UTC
+previous: 4.0.1.3823
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.3892
+
+### 🧩 New Features (8)
+- '97a7cfe413' feat(news): show a translated category and level badge on announcements
+- '60ff0f18f4' feat(news): read the optional announcement metadata sidecar for category and level
+- 'fbab88cbf0' feat(updates): add a Secure PHP maintenance action and a PHP security status
+- '743cefbb79' feat(updates): add a fix rTorrent libcurl row to the QuickBox maintenance modal
+- '1cb18a6769' feat(streaming): WSDashboard toggle and nav no longer require an installed media server
+- '822f81a67a' feat(streaming): WSDashboard available with an installed or connected media server
+- '49d5ae562b' feat(apps): offer the club-QuickBox theme update on the ruTorrent row
+- 'f9bf6d88db' feat(rutorrent): report and update the club-QuickBox theme from the dashboard
+
+### 🐛 Fixes & Improvements (40)
+- 'd53b1a7125' fix(packages): let group-granted users install the first shared-binary client
+- 'ee0b5dc630' fix(packages): refuse non-admins global-app job aborts and OpenVPN provisioning
+- '3dbb1b0444' fix(packages): keep the update override from reopening shared-binary installs
+- 'fe0a60fec1' fix(packages): stop non-admins installing or purging shared-binary clients
+- '08481e36e7' fix(packages): hide global apps from non-admin package management
+- 'a9615a0817' fix(packages): make lifecycle actions on shared apps admin-only
+- '062e1491bb' fix(news): keep the viewer header readable and show news on phones
+- '378dfcf7b7' fix(news): write the announcement cache once from the winning feed copy and cap streamed bodies
+- 'c1796e33c8' fix(streaming): disable Kill for untracked Plex sessions and explain why
+- '6f7acc9e19' fix(streaming): report a refused session action as a failure
+- '1ad403482a' fix(updates): fit the maintenance modal on phones and explain failed PHP runs
+- '0e37257bfe' fix(streaming): keep showing a Plex stream that Plex relists without a session id
+- '9af4a46ff1' fix(streaming): show Stop disabled when a session cannot be stopped
+- 'b2f01d84dc' fix(streaming): translate the Plex unsupported-action messages
+- '371c153085' fix(streaming): stop reporting a stopped Plex session that Plex cannot terminate
+- 'dbb0878d99' fix(streaming): route pause rule actions to the session's own server
+- 'ee51aabd52' fix(disk-usage): stop running a bare 'repquota' through sudo when the quota package is absent
+- '62663079e8' fix(streaming): apply pause rule changes live and send the stop message to Plex
+- 'a5d0a12437' fix(i18n): correct the beta channel API description in six locales
+- 'fa58fe842b' fix(i18n): correct the maintenance operation API descriptions in six locales
+- '547720f2e4' fix(packages): report a failed libcurl repair as an error with its own line
+- '91ab1d47b5' fix(packages): offer a rebuilt compiled pair and add the libcurl repair action
+- '5bd88109e8' fix(streaming): a stopped Plex session no longer reappears as a second frozen session
+- '87f8e331ed' fix(streaming): saving WSD connection settings refreshes the media server presence
+- '42bec51f19' fix(streaming): TV Guide nav entry requires a present media server again
+- '3b1125cfdd' fix(deps): bump 'follow-redirects' to 1.16.1 for two credential-exposure advisories
+- '3ba8a67743' fix(streaming): historical import no longer drops plays when a Plex history row is unusable
+- 'c4b8b90060' fix(streaming): Media Requests nav entry keeps requiring a present media server
+- '2de26bc68d' fix(a11y): restore focus after 'useDialog' closes and name the Signal close button
+- '245c5ca1d1' fix(a11y): trap Tab on real tab stops, keep opener focus, stop card key bubbling
+- 'b17538109b' fix(a11y): give the page-level overlay dialogs focus, Escape, a Tab trap and focus return
+- '723fe8d216' fix(a11y): recover focus lost to the page body and describe the power confirm
+- '4b8e6d06b0' fix(a11y): give the remaining overlay dialogs focus, Escape, a Tab trap and focus return
+- '5165012b0b' fix(a11y): add a shared dialog focus hook and use it in the user dialogs
+- 'bad5102b96' fix(apps): limit the version wrap to the row that shows the theme badge
+- '7cf93680a3' fix(apps): keep the installed version visible beside the theme badge
+- 'b731413a17' fix(rutorrent): keep the apps list from waiting on the theme release lookup
+- '6f6843bf5b' fix(downloads): log in to Deluge with the stored password up to its first colon
+- '6e90e4353c' fix(users): return a stored password containing a colon whole
+- 'e4b706a1e4' fix(cloud-sync): stop calling a hook from the upload, logs and remove-lock URL helper
+
+### 🔧 Code Refactoring (2)
+- 'd83863e536' refactor(streaming): drop the unreachable pause hook from general settings
+- '66493da40a' refactor(settings): drop the unused 'mediaServersInstalled' general-settings field
+
+### 📚 Documentation (2)
+- 'c21100ef76' docs(nav): Media Requests entry comment states its own media server requirement
+- 'd0a6860f16' docs(downloads): describe the Deluge password as the stored password before its first colon
+
+### 🧪 Tests (10)
+- '50fe0216dd' test(packages): cover shared-binary client setup and removal by non-admins
+- 'b9a42d4802' test(packages): cover global apps hidden from non-admin package management
+- 'a049314f0a' test(packages): cover the shared-app lifecycle gate through the real ACL resolver
+- '6ebd835d4c' test(news): cover every badge shape, omission and unknown keys
+- '162a0a19a6' test(streaming): cover Plex sessions without a terminable id
+- '6cc492490c' test(streaming): cover live pause rule reload and the Plex stop reason
+- '0fa1ff9c14' test(packages): use an epoch fixture that does not read as an address
+- '3b2e0fc06b' test(packages): cover compiled rebuild offers and the libcurl repair action
+- 'b233ab4aab' test(rutorrent): build non-theme job fixtures without an undefined scope
+- 'abe5a99627' test(rutorrent): cover the club-QuickBox theme status, update and job routes
+
+### 📝 General Changes (1)
+- 'ceae2121b7' chore(deps)(deps): bump the minor-and-patch group with 10 updates
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-10-22
+- **Version**: 4.0.1.3892
+- **Previous Version**: v4.0.1.3823
+- **Release Type**: stable

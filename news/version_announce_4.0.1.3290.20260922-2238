@@ -1,0 +1,128 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.3290
+date: 2026-09-22 22:38 UTC
+previous: 4.0.1.3160
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.3290
+
+### 🧩 New Features (50)
+- '57db6549a5' feat(lint): catch a hook called inside a lazy() factory
+- '2342d67602' feat(packages): require admin to update shared-binary torrent clients
+- '85e56b099b' feat(packages): drive exact picked version for every compiled-packages client
+- '6ebbc84b58' feat(apps): surface rtorrent rc conversion notices after a config restore
+- '6a39aea52f' feat(rtorrent): convert restored .rtorrent.rc to the installed version epoch
+- '0a7b141be8' feat(i18n): retain audit and application discovery feedback
+- 'ef5c73270b' feat(i18n): retain system and network operation feedback
+- 'd7ac6d1e5f' feat(i18n): retain profile operation feedback across locales
+- '58fd633cb8' feat(i18n): localize application operation feedback
+- 'e114f487f1' feat(i18n): localize streaming operations and retained feedback
+- 'e29645bda4' feat(i18n): localize security policies and enforcement feedback
+- 'bcbe42f09b' feat(i18n): localize VPN operation and health feedback
+- '746da992e0' feat(i18n): localize shared request failure feedback
+- '776032f7db' feat(i18n): retain source identity in transfer feedback
+- 'e7d62fb3d4' feat(i18n): localize user and media operation feedback
+- '1888c4f010' feat(i18n): localize shared status and picker controls
+- 'd4b63c699b' feat(i18n): retain SSL operation feedback provenance
+- 'b5d5757b8b' feat(i18n): retain notification and upload feedback provenance
+- '0762314b48' feat(i18n): localize Transfers and retained transfer state
+- 'c825a45778' feat(i18n): preserve App Templates server feedback identities
+- 'a9652a3f49' feat(i18n): identify Delete Protection service and validation feedback
+- '595388cfee' feat(i18n): localize Media Library and player controls
+- '38256ce659' feat(i18n): localize VPN controls and routing feedback
+- '1eac702f8a' feat(i18n): localize source-owned notification history and previews
+- '241fa432b1' feat(i18n): localize delete protection controls and activity
+- 'c0bbafb731' feat(i18n): localize security settings and controls
+- 'cdd6486e75' feat(i18n): localize app template editing and help
+- '65bbf61b06' feat(i18n): localize SSL certificate management
+- '9201769c3f' feat(i18n): render source email templates for each recipient
+- '6fbd6996ee' feat(i18n): localize users groups and role management
+- '5676a47d76' feat(i18n): localize notification administration and editors
+- '32c84efdc2' feat(i18n): localize streaming control and media pages
+- 'f27a852d5b' feat(i18n): localize email settings and delivery logs
+- '2af2fc29f4' feat(i18n): identify authored email settings feedback
+- '45a2c3d588' feat(i18n): localize API settings and endpoint documentation
+- '89720bb427' feat(i18n): localize Streaming, Updates and Logs
+- 'ca684ddb47' feat(i18n): identify API catalog and settings messages
+- '2b04906c37' feat(i18n): localize general and account settings
+- '61142f3cd4' feat(i18n): identify settings validation and maintenance feedback
+- '9ac9a15fcd' feat(i18n): localize application and public page flows
+- 'af25b6cc0f' feat(i18n): identify news and terminal messages
+- '8ea37db99e' feat(i18n): translate application catalog metadata
+- '7f63529c92' feat(i18n): identify public authentication failures
+- 'd7f8c802fa' feat(i18n): localize system and network controls
+- '538ad09567' feat(i18n): identify application catalog presentation
+- '4023ba9a8c' feat(i18n): add hardware notice presentation metadata
+- '3143b3dd6d' feat(i18n): translate system health and telemetry summaries
+- 'e36470b8b4' feat(i18n): translate profile commands, support and disk controls
+- '49f352a6ca' feat(i18n): localize profile security and notifications
+- '82d2888f98' feat(i18n): translate shared controls and system profile surfaces
+
+### 🐛 Fixes & Improvements (40)
+- '46299e0ca2' fix(i18n): correct machine-draft app category translations
+- '82e91c03d7' fix(i18n): translate app category chips at render
+- 'bbb03367cf' fix(system-dashboard): stabilize live-updated relative time
+- '6c6e91b485' fix(rtorrent): sync app copy across i18n locales
+- '8eaa993734' fix(rtorrent): drop hardcoded version range from app definition copy
+- '041fec4507' fix(monitoring): follow each php app's installed php major for pool health
+- '2db8716837' fix(apps): call hooks unconditionally before early returns
+- '47af7abe38' fix(packages): stop a false qbittorrent update from the libtorrent identity
+- 'cf902d9632' fix(software-updates): order Debian build-revisions in the update comparator
+- '8a2e01b7b0' fix(shell): left-align navigation labels and restore sub-item size and indent
+- '00030b5251' fix(streaming): load flyout panels without calling hooks in lazy factories
+- 'efa2cb8a98' fix(shell): navigation labels wrap instead of clipping when a fit is unproven
+- 'a4f6024083' fix(shell): measure navigation labels against their real slot width
+- 'a18f31adb9' fix(shell): wrap pagination, storage sync and security filter rows on phones
+- 'd9fa71c2be' fix(i18n): skip template presentation for fields that are not strings
+- 'ab6ab3186e' fix(shell): size navigation labels to their space and stop mobile overflow
+- '740881ed52' fix(nav): show Media Requests only with a request app and media server installed
+- '6d12321543' fix(shell): fit long translated page titles on dashboard and streaming headers
+- '0aed6190a5' fix(shell): keep long translated page headings inside the viewport on mobile
+- '58aea48d42' fix(i18n): translate built-in template names and localize notification search
+- '51ad94e390' fix(i18n): restore compact language controls and missing captions
+- '2ac4e54d9c' fix(i18n): bind persisted job feedback to canonical text
+- 'd138fdbe2b' fix(i18n): retain identities across language changes
+- '3784180a7b' fix(i18n): localize system measurement displays
+- '0d990c5fe9' fix(i18n): keep own-property checks compatible with ES2020
+- 'd6b8872669' fix(i18n): localize network display without changing raw output
+- '78b7a51de3' fix(i18n): close remaining captions and feedback family routing
+- '074c0a1633' fix(i18n): preserve source feedback in system status caches
+- '1c8e4c9a59' fix(i18n): translate remaining streaming display captions
+- '90f2d12503' fix(i18n): retain update feedback source identity
+- 'bef7594528' fix(i18n): translate the audit search placeholder
+- 'd5c13076b4' fix(i18n): format network chart numbers for the active locale
+- '3ca54df479' fix(ui): retain current gauge labels after chart initialization
+- 'd93467f0d6' fix(ui): keep disk usage percentages readable across themes
+- '8304a81bf4' fix(ui): preserve support console contrast and crop label spacing
+- '1f7099c431' fix(ui): keep translated profile panels readable on small screens
+- 'c2108945fc' fix(ui): keep notification controls usable on narrow screens
+- 'b49f5ffbe3' fix(i18n): clarify notification update timestamps
+- '48643da02b' fix(profile): wrap session alert controls on narrow screens
+- '13bf71d03e' fix(profile): keep translated account actions clear on mobile
+
+### 🧪 Tests (8)
+- '117e2f42da' test(packages): cover admin-override precedence on shared-binary update gate
+- 'c4ff8d69a4' test(packages): assert compiled-client install args carry -o version
+- '3617de64fb' test(i18n): remove duplicate writeback presentation import
+- 'd65edc4b98' test(i18n): reconcile localized response contracts
+- '29a1ed8e25' test(i18n): use local routing fixtures in language suites
+- 'cfc4cad893' test(i18n): isolate system summary tests from backend compilation
+- 'e20c0de431' test(i18n): target the local routing fixture in shared controls
+- 'a0a65af891' test(i18n): restore dashboard fallback after contract fixtures
+
+### 🔧 Maintenance (1)
+- '44097bf4e3' chore(lint): add react-hooks rules-of-hooks gate to apps/web
+
+### 📝 General Changes (1)
+- 'cea7e63116' chore(deps)(deps): bump the minor-and-patch group with 15 updates
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-09-22
+- **Version**: 4.0.1.3290
+- **Previous Version**: v4.0.1.3160
+- **Release Type**: stable

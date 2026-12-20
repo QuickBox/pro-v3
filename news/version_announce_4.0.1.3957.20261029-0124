@@ -1,0 +1,21 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.3957
+date: 2026-10-29 01:24 UTC
+previous: 4.0.1.3954
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.3957
+
+### 🐛 Fixes & Improvements (1)
+- 'd7d02931ca' fix(news): show a release post's quoted code as inline code
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-10-28
+- **Version**: 4.0.1.3957
+- **Previous Version**: v4.0.1.3954
+- **Release Type**: stable

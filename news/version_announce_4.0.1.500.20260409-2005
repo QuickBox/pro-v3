@@ -1,0 +1,31 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.500
+date: 2026-04-09 20:05 UTC
+previous: 4.0.1.493
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.500
+
+### 🧩 New Features (4)
+- '45ddc49a' feat(apps): wire duplicate reconcile badge into apps panel header
+- 'b0063dcc' feat(apps): add DatabaseReconcileModal system response renderer
+- 'ecf9c068' feat(apps): add database duplicate detection + reconcile hooks
+- 'acabf189' feat(api): add admin database duplicates + reconcile endpoints
+
+### 🐛 Fixes & Improvements (1)
+- 'd5a3931b' fix(apps): resolve hooks-order crash and a11y gaps in reconcile badge
+
+### 🎨 Style Changes (2)
+- '561dc019' style(apps): inline reconcile badge with filter tabs in headerless mode
+- '5c384b8d' style(apps): a11y and token polish on DatabaseReconcileModal
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-04-09
+- **Version**: 4.0.1.500
+- **Previous Version**: v4.0.1.493
+- **Release Type**: stable

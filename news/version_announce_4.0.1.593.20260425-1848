@@ -1,0 +1,81 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.593
+date: 2026-04-25 18:48 UTC
+previous: 4.0.1.536
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.593
+
+### 🧩 New Features (16)
+- '56b46e2d' feat(notifications): rate-limited cooldown — N transitions per window per stateKey
+- 'dac05ce8' feat(notifications): integrate d-bus event feed in app-status-monitor
+- '71cbccdb' feat(prefs): add 'notifications.dbusEventDetection.enabled' flag
+- '96ceeb13' feat(notifications): add d-bus systemd event adapter
+- '79be1036' feat(deps): add '@homebridge/dbus-native' for systemd event detection
+- '2fe1401c' feat(prefs): add 'admin.phpFpm.offline' + 'admin.phpFpm.online' event keys
+- 'dc0df02f' feat(notifications): monitor shared php-fpm pools with admin-scoped notifications
+- '41131b00' feat(apps): add shared php-fpm version discovery helper
+- 'cb58fa8c' feat(notifications): persist app-status states across daemon restarts
+- '40228703' feat(prefs): enable 'app.online' + 'admin.app.online' notifications by default
+- 'b20f258a' feat(apps): add unit-name owner resolver with db fallback
+- '84f5d027' feat(prefs): add 'admin.monitor.alert' admin-scoped event key
+- '75a9ca0d' feat(notifications): gate admin-scoped event toggles to admins
+- '779f931a' feat(notifications): mirror admin-scoped event keys in prefs module
+- '2c49a8ed' feat(prefs): add admin-scoped notification event keys
+- '425d53b6' feat(dashboard): surface per-user dlindex browse links
+
+### 🐛 Fixes & Improvements (15)
+- '4da23035' fix(ci): include expired artifacts in cleanup to free org-wide quota
+- '4205aba4' fix(notifications): unwrap d-bus variant correctly + drop diagnostic noise
+- 'e4f1f719' fix(notifications): pre-fetch mappings before d-bus subscriber connects
+- '2a9ffeb0' fix(notifications): serialize persistState writes to avoid tmp file race
+- '31dff7a5' fix(notifications): set previousStates before dispatch to prevent burst-fire
+- '3e37817c' fix(ci): scope d-bus tier-1 test step to tests/unit/dbus only
+- '15932914' fix(notifications): force letter prefix on tier-2 random bus name
+- 'b283c432' fix(notifications): do not swallow transitions suppressed by flap cooldown
+- 'b0577d0b' fix(notifications): shorten initial delay + flap cooldown for faster detection
+- 'f8dca567' fix(monitor): scope manual-test dispatch to the acting admin only
+- 'ba610841' fix(notifications): hide admin-only event groups from sidebar nav
+- 'f0281af2' fix(notifications): route app update alerts to owning user; remove dead feedStore
+- '6db1303e' fix(vpn): restrict routing health notifications to admin users
+- '90961f91' fix(notifications): scope app offline/online events to owning user
+- '298976aa' fix(ci): run shc natively on self-hosted runner, drop docker step
+
+### 🔧 Code Refactoring (5)
+- '372067f6' refactor(notifications): exclude 'monitorOnly' apps from per-user app-status walk
+- 'aca29ad2' refactor(monitor): use shared unit-name owner resolver
+- 'c8bc1c3a' refactor(monitor): split rule dispatch to owning user + admin companion
+- '88143a69' refactor(monitor): rename rule action 'notify_admin' to 'notify'
+- '7e707fc2' refactor(ui): extract SystemResponseModal primitive + migrate 2 consumers
+
+### 🧪 Tests (5)
+- 'b69a28de' test(notifications): cover rate-limited cooldown across 7 scenarios
+- '0eef146f' test(notifications): unit-test variant unwrap against all known shapes
+- 'c630dd8a' test(notifications): exclude d-bus tier-2 from default vitest run
+- '216627f1' test(notifications): d-bus tier-2 integration via session bus
+- 'ac702b82' test(notifications): d-bus adapter tier-1 coverage
+
+### 🎨 Style Changes (4)
+- 'e02d8c91' style(notifications): tune 'admin.monitor.alert' toggle copy
+- '30913f0b' style(notifications): mark admin-only event group with admin pill
+- '839731ca' style(notifications): align admin-fleet copy with panel tone
+- '583874a3' style(dashboard): tighten dlindex browse affordance a11y
+
+### 🔧 Maintenance (6)
+- '2b6c0a9b' chore(notifications): demote d-bus diagnostic logs back to debug
+- 'd5267b36' chore(notifications): log ActiveState valueWrapper shape (one-time, for parser fix)
+- '1481c735' chore(packaging): deploy d-bus drop-in via qb-service-setup helpers
+- 'bde0842f' chore(ci): wire d-bus tier-2 tests to build pipeline
+- 'cc56135b' chore(packaging): ship dbus policy drop-in for v4-dashboard
+- 'f3f75d57' chore(ci): move build-release to self-hosted runner
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-04-25
+- **Version**: 4.0.1.593
+- **Previous Version**: v4.0.1.536
+- **Release Type**: stable

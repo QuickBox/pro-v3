@@ -1,0 +1,134 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.1801
+date: 2026-06-19 14:07 UTC
+previous: 4.0.1.1522
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.1801
+
+### 🧩 New Features (22)
+- 'ea6fc98bf' feat(amc): count central-store asset views and downloads
+- '39a7ebe81' feat(amc): index 'stored_name' for central-path access telemetry
+- '067bc5b11' feat(amc): per-asset access stats popover on the asset card
+- 'cfe388dbd' feat(amc): per-asset access telemetry recorder and stats endpoint
+- 'b9a4857b4' feat(amc): add per-asset access telemetry schema
+- '3e2a3e53b' feat(backups): offer Nginx backup in the per-app backup menu
+- '7b5e29a15' feat(backups): offer Nginx backup option in the app backup picker
+- '1d5040145' feat(backups): expose per-app nginx availability in installed-apps DTO
+- '1e0e749f4' feat(backups): poll async backup jobs and relabel media-server backups
+- '8af7e0be0' feat(backups): run app backups as background jobs to survive proxy timeouts
+- 'f8c2146ef' feat(fail2ban): config backup/restore into admin backup tree
+- 'd1c51774a' feat(apps): enable rTorrent config backup and restore parity
+- 'f64e2f1b4' feat(apps): admin user picker for per-user rutorrent config editing
+- '72acc2e4d' feat(apps): admin-editable rutorrent global and per-user configs
+- '6ac6d921e' feat(apps): tab multiple editable configs for deluge, jellyfin, sickgear, listenarr
+- 'fd7a9c297' feat(apps): surface Listenarr server API key
+- '3ae0c4da3' feat(apps): surface AudioBookShelf API key in app dashboard
+- 'db35ce74f' feat(backups): on-demand backup create in Application Backups tab
+- 'e7b4e49ed' feat(backups): owner-scoped on-demand app backup create endpoint
+- '27a30b953' feat(amc): add filesystem delete for application backups
+- 'ea83bfc66' feat(amc): configurable per-file upload limit and refined settings flyout
+- '35fecbf74' feat(amc): admin-configurable per-upload size cap, 0 means unlimited
+
+### 🐛 Fixes & Improvements (60)
+- 'e82aed1a1' fix(deps): bump nodemailer past GHSA-p6gq-j5cr-w38f major boundary
+- '7de07ac7e' fix(streaming): require verified resource release before completing a Live TV / transcode stop
+- '0756313f6' fix(streaming): judge stop success by playback state and log real device-kills distinctly
+- '0ba194198' fix(streaming): only disconnect a stream when a stop cannot be signaled
+- '3914bca6b' fix(backups): remove misleading legacy badge from restore modal
+- '92b00688c' fix(config-restore): require path-separator boundary on backup containment check
+- 'c277ba2c9' fix(notifications): retry a failed news alert only to admins who missed it
+- 'e3ee1610d' fix(notifications): tighten news scan cadence and retry failed deliveries
+- '3a176df24' fix(notifications): repopulate cleared panel when a new alert arrives
+- '1717a22f2' fix(share): replace player emoji with consistent inline-SVG icon set
+- 'dd284ceef' fix(share): render scrubber and volume track lines via track pseudo-elements
+- '3de0c9669' fix(share): repair play/pause control and center narrow video in share player
+- '6964c878a' fix(amc): replace native SVG tooltip on stats sparkline with custom Tooltip
+- 'bdf8556c0' fix(amc): uniform square action buttons and full stat-tile labels
+- 'ea55e289b' fix(amc): use the global Tooltip in the asset stats panel
+- '1aad55ce8' fix(amc): opaque stats popover, contained tiles, in-bounds card actions
+- '8eb7dca79' fix(amc): make asset stats popover scroll instead of clipping
+- '6970d1f8d' fix(backups): allow deleting dotfile backups in the privileged helper
+- 'a07dbbccb' fix(backups): list dotfile config backups like .rtorrent.rc in the AMC
+- '76b6f0aa6' fix(backups): create config and nginx backups through the CLI
+- 'f4f559129' fix(backups): list app backups by their real on-disk filename
+- 'a648401c1' fix(backups): list backups by their on-disk filename
+- '4f827097a' fix(backups): keep real on-disk filenames in the listing, only self-name rtorrent
+- '4c4cf9469' fix(ui): type AnchoredPanel panel ref as mutable
+- '4b0d12e13' fix(backups): highlight backup viewer by true source name
+- '13b190a1d' fix(backups): show the real source-file name for app backups
+- 'ec23c53c3' fix(backups): identify config backups by their source file in the AMC listing
+- 'd573e3e9f' fix(backups): label the backup-type toggle group for assistive tech
+- '397c10544' fix(ui): stop custom filter dropdowns being clipped by panel overflow
+- '0dfedc03a' fix(backups): use custom dropdown for the backup app picker
+- 'b80511cfe' fix(backups): clarify long-running create feedback and fix label fit
+- 'fb45067c1' fix(markdown): adapt MarkdownContent to react-markdown v10 API
+- 'e7eeb9a15' fix(config): allow app-declared config paths in backup restore + stable multi-config slugs
+- '906483dab' fix(backups): correct owner visibility rule and capture all config files
+- 'ee715143f' fix(media): restrict backup owner picker so admins cannot see other admins
+- '2a6dd8674' fix(users): treat NULL/empty account status as active in user list
+- '8ccbd9d40' fix(rtorrent): resolve log/session paths from .rtorrent.rc at runtime
+- '98c130782' fix(apps): restore and edit user-owned config dotfiles without permission errors
+- '3b65380dc' fix(backups): keyboard nav in filtered owner picker no longer resets to first option
+- '967767a00' fix(apps): add userLevel to config editor target user literal
+- '28c501625' fix(backups): extend hierarchy guard to download and delete operations
+- '7d58469bc' fix(backups): filter owner picker by viewer privilege level
+- 'c8a1d40c8' fix(apps): remove stale paths.backup from media-server definitions
+- '7caf28ef5' fix(backups): server-side role hierarchy guard on backup owner targeting
+- '23760d37e' fix(apps): correct config paths to match real install locations
+- '098072965' fix(apps): mirror parent backup/nginx operations onto 4K variants
+- '6a1ca45eb' fix(backups): canonicalize app backup/default paths to the .QuickBox software dir
+- '0bad0be5b' fix(backups): align jackett QuickBox backup paths to canonical dir
+- '914c22585' fix(backups): land QuickBox-managed backups in the canonical .QuickBox dir
+- '88aff0ef8' fix(news): stop old announcements re-notifying on feed flicker
+- '953ae124e' fix(amc): render PDFs in Chromium and Brave by dropping the iframe sandbox
+- '491fbcc47' fix(share): render shared PDFs in Chromium-based browsers
+- '49cbee433' fix(backups): elevate app-backup delete through a confined root helper
+- '77f6a43cd' fix(amc): hold back max-upload error until the field is touched
+- '082ce6aa0' fix(media): recover stranded uploads from prior release trees on update
+- '8d1ded0f5' fix(backups): delete the backup file from disk on delete, not just the record
+- '2cf1c87ff' fix(media): make uploaded media-library files survive dashboard updates
+- 'b44b2064e' fix(media): warn at startup when media-library upload dir is not durable
+- 'bb569fc16' fix(amc): apply themed scrollbar to remaining overflow surfaces
+- '99dd50aa4' fix(amc): make video transcode source-miss non-terminal and self-healing
+
+### 🔧 Code Refactoring (1)
+- '08af7056b' refactor(backups): drop unused v3/v4 source flag from backup model
+
+### ⚡ Performance (1)
+- 'b63372795' perf(amc): index 'playback_stored_name' for video-view telemetry
+
+### 📚 Documentation (2)
+- '08be29704' docs(streaming): align stop-verification field comments with playback-state gate
+- '356c151f3' docs(backups): correct appBackup header to reflect CLI delegation
+
+### 🧪 Tests (1)
+- '48478a67a' test(notifications): regression test for news re-send loop
+
+### 🎨 Style Changes (4)
+- 'dbe37e2e0' style(ui): apply themed scrollbar to remaining scroll surfaces
+- '2bdad3e71' style(media): align storage donut with system health gauge
+- '38d315f1c' style(apps): clarify user-scoped config editor copy and path display
+- '732b8f29b' style(backups): a11y polish on on-demand backup create
+
+### 🔧 Maintenance (9)
+- '15f62b08f' chore(deps): bump brace-expansion from 5.0.5 to 5.0.6
+- '9cd975e97' chore(deps): bump ws from 8.19.0 to 8.21.0
+- '0b928592b' chore(deps-dev): bump vite from 6.4.2 to 6.4.3
+- '5d58a88ef' chore(deps-dev): bump shell-quote from 1.8.3 to 1.8.4
+- '2a1920bff' chore(deps-dev): bump vitest from 3.2.4 to 3.2.6
+- '1316491a7' chore(deps): bump undici from 7.24.5 to 7.28.0
+- '9989f0889' chore(deps): bump multipart, react-markdown, react-easy-crop, plugin-react
+- '8c5cf6c17' chore(apps): remove navidrome from the application catalog
+- 'f2e026e92' chore(version): bump build number
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-06-19
+- **Version**: 4.0.1.1801
+- **Previous Version**: v4.0.1.1522
+- **Release Type**: stable

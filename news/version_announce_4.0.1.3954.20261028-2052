@@ -1,0 +1,85 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.3954
+date: 2026-10-28 20:52 UTC
+previous: 4.0.1.3892
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.3954
+
+### 🧩 New Features (6)
+- 'fa9131ce89' feat(update): hand a proxy update over to the updater shipped in the fetched release
+- '7af1e7a3cc' feat(apps): show admins the install requests and install straight from them
+- 'dcf4465923' feat(apps): approve install requests with the install dialog's options
+- 'd7c9e7a0fa' feat(apps): add install request controls and an admin requests table
+- '302b3ddc07' feat(apps): let regular users request a shared torrent client install from an admin
+- 'b991d665a7' feat(apps): install rTorrent and ruTorrent per account like qBittorrent
+
+### 🐛 Fixes & Improvements (42)
+- 'b9ff6e9a59' fix(update): define every function recovery can call before option parsing
+- 'c579c69785' fix(update): define the hand-over helpers before option parsing and clean up after an early failure
+- '93fbcf5589' fix(update): keep a handed-over tree until the update is finished and restart transferd cleanly
+- '728c2680ff' fix(update): restart the transfer daemon onto the restored release after a rollback
+- '94f80ae6e8' fix(update): move the Node.js runtime together with the release and restore it on rollback
+- 'b226bafc19' fix(streaming): stop the transcode purge adding the dashboard user to folder groups
+- 'ddda024aaf' fix(perms): stop joining the dashboard user to per-account groups for media servers
+- '6072d3c956' fix(apps): wrap catalog row actions under the app info on narrow screens
+- 'ce7b1e5115' fix(apps): keep the catalog description readable beside a pending request on narrow screens
+- '91293e2755' fix(apps): keep install request headings, buttons and toasts readable
+- '11ec75205b' fix(apps): polish the install requests table from its visual review
+- '5478759dbb' fix(apps): show the real refusal when a group allows ruTorrent but not rTorrent
+- '2d6941d9ce' fix(apps): keep the install request badge current
+- '0ea16dd645' fix(apps): keep install request approvals right with a catalog filter and during first installs
+- 'c33a8500ec' fix(apps): approve install requests on the server's version and show Install once it is there
+- 'da15d662aa' fix(apps): read the shared client version like the CLI and guard request approvals
+- 'd09b3d2f48' fix(apps): let the last ruTorrent account reinstall its own rTorrent
+- '3ae4bb79ce' fix(apps): keep a non-admin rTorrent remove from purging ruTorrent for everyone
+- '9be1b7c223' fix(rutorrent): warm the theme's latest version in the background check
+- '03f31b287a' fix(rutorrent): refresh the theme's latest version every 10 minutes
+- '7025615014' fix(deps): raise 'undici', 'fast-uri' and 'nodemailer' past today's advisories
+- 'f8e125cdc6' fix(users): accept dotted account names in every per-account check
+- '0d6d37dd80' fix(deps): move 'zod' to 4.6.7 and import its bundled v3 API
+- 'f520da34cf' fix(i18n): translate the system-account username refusal messages
+- 'bb5a198287' fix(users): refuse system account names and drop rows left with no account
+- '9fb468e58d' fix(i18n): translate the upload-dir env backfill messages
+- '807d4aad6a' fix(i18n): restore accents in the de, dk, es, fr and pt shell lang files
+- 'e04fe1eda1' fix(packages): expire package job files at startup
+- 'a64dd80fbc' fix(updates): hand the Central key over in the environment only to a release that reads it
+- '8143e4d0ac' fix(updates): restore the helpers, sudoers and D-Bus policy when an update rolls back
+- 'ff38328ddb' fix(lang): restore accents in the API key refusal messages
+- 'b27a3cb026' fix(updates): give each update run its own Central key hand-over file
+- '97a69f3927' fix(updates): remove the Central key hand-over file on every exit path
+- 'db71ff8fbf' fix(packages): scrub secret values and loose modes from existing job files at startup
+- '32b1c3aa97' fix(apps): send the Plex claim token to the installer through the environment
+- '8464182043' fix(updates): refuse a Central API key containing CR or LF in the update helpers
+- '380569560a' fix(apps): send the FileBot license key to the installer through the environment
+- '7768bb09af' fix(packages): keep secret install values out of the package job file
+- '0be5bfbe2e' fix(updates): pass the Central API key through the environment, not argv
+- '677f989415' fix(redis): pass the requirepass value to the provision helper through the environment
+- '6ba9c79019' fix(apps): pass install secrets to 'qb' through the environment, not argv
+- 'b7a4945972' fix(updates): describe 'qb fix version' as a release re-download and update re-run
+
+### 📚 Documentation (2)
+- 'dca3671b5c' docs(api): list the approve route's 'configValues' field in the API catalog
+- '91dcce28b1' docs(users): correct why account deletion removes tokens and pending passwords
+
+### 🧪 Tests (3)
+- 'e411167ebb' test(apps): prove the ruTorrent and rTorrent gates read only the caller's own rows
+- '25822a66a6' test(apps): cover per-account rTorrent and ruTorrent package rules
+- '29dbbf217c' test(transfer): run the asset-store helper tests with the caller's own 'SUDO_UID'
+
+### 🔧 Maintenance (1)
+- '015a1e7e05' chore(runtime): move the bundled Node.js to 22.23.4 with one pin shipped in the release
+
+### 📝 General Changes (1)
+- '6162cb3bfd' chore(deps)(deps): bump the minor-and-patch group with 15 updates
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-10-28
+- **Version**: 4.0.1.3954
+- **Previous Version**: v4.0.1.3892
+- **Release Type**: stable
