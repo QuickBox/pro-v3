@@ -1,64 +1,71 @@
 #!/bin/bash
 declare -g title text
 title="An update is available!"
-text="## QuickBox Pro v3.2.2.13749
+text="## QuickBox Pro v3.2.2.13945
 
-### 🧩 New Features (10)
-- '2ad150bb0' feat(prowlarr): install the stable 'master' branch by default, add '--nightly'
-- '2c9746010' feat(software): show nginx's own reason when it rejects an app site file
-- '4886d6a9e' feat(help): add a 'qb help prowlarr' screen with the '--nightly' option
-- 'a3c67c1fc' feat(qbittorrent): add an opt-in hard-disk build chosen with --hdd and --standard
-- 'a62ac5903' feat(apps): restore one saved settings file for every app
-- 'a9adf9c01' feat(qbittorrent): add the messages and help for the hard-disk build options
-- 'b5fa1e9fa' feat(qbittorrent): offer the hard-disk and standard builds in the menu
-- 'b9a4d3df4' feat(menu): offer Prowlarr '--nightly' in the app menu and tab completion
-- 'dd33fab75' feat(qbittorrent): keep a hard-disk server on its build in the update check
-- 'f3e8bde96' feat(qbittorrent): restore one chosen settings file and undo a failed update
+### 🧩 New Features (14)
+- '693b49136' feat(release): the candidate run stores the dashboard build beside the core build
+- 'db8a95ed0' feat(release): promote is one button and publishes the dashboard after the core
+- 'cb5653e7e' feat(release): the stable release is a manual promote of a tested candidate
+- 'ec86922d9' feat(release): a production build can stop at a candidate branch
+- 'a3da5a656' feat(lang): pull failure lines name the log, the command to run and the free space
+- '4c1902ffe' feat(lang): add the lines a pull prints when it does not finish
+- '6e3c4746d' feat(update): add a note for plugin vault entries that recovery could not carry over
+- '1ab29292b' feat(update): a failed update restores the previous install, and the last good tree is kept
+- '9ea3a6699' feat(update): add messages for update recovery and the pull database step
+- 'f66d83d46' feat(logs): rotate the QuickBox activity log weekly or at 10M on every install and update
+- '87f350372' feat(update): copy the database before an update changes it and restore it when a step fails
+- 'f7ebfa289' feat(update): add messages for the update check, database copy and dashboard fallback
+- '1104329b1' feat(audiobookshelf): install and update the 3.x release line
+- '3d01691fa' feat(news): label releases Core or Dashboard, list every commit in release notes
 
-### 🐛 Bug Fixes (20)
-- '09359995d' fix(qbittorrent): repair routed accounts and keep export folders on 5.2
-- '11dc2c8f0' fix(rtorrent): update ruTorrent first before moving rTorrent to 0.16.21 or newer
-- '1f81fae97' fix(rutorrent): use ruTorrent's lowercase login for per-user folders
-- '3831d7aaf' fix(qbittorrent): an install lifts a mask left by an earlier account
-- '3b8096662' fix(qbittorrent): read and write the WebUI settings in the 5.3 layout
-- '4ba40f698' fix(rutorrent): refuse a new account whose ruTorrent login is already used
-- '4d3e6b609' fix(software): the Prowlarr update check reads the newest build from the branch's own feed
-- '4eefe99f8' fix(apps): catch an app that ends right after a settings restore
-- '5fc991219' fix(qbittorrent): refuse a switch for torrents the hard-disk build cannot load
-- '6fdd0b916' fix(rtorrent): regenerate docs and version bumps for the ruTorrent floor
-- '7923ab32c' fix(prowlarr): compare and store the build from the branch's own update feed
-- '7e2f1b1b1' fix(rutorrent): keep folders another account shares when deleting an account
-- '8087d0b77' fix(apps): settings restore keeps an unfit app stopped and handles databases
-- '8e90f8a47' fix(rutorrent): restore a per-user config backup into the account's login folder
-- '9dfda9da1' fix(apps): strip every colour code from the rTorrent notes of a settings restore
-- '9ee1acdd7' fix(deluge): keep 'web.conf' readable for the dashboard after an install
-- 'a22468089' fix(qbittorrent): one settings restore at a time, after the stop has finished
-- 'a806dcf99' fix(qbittorrent): stop an update that cannot place its packages
-- 'abf49caa9' fix(software): do not name nginx twice in the rejected-file reason line
-- 'ae7d96da8' fix(software): keep the run lock when the run's process group is signalled
+### 🐛 Bug Fixes (38)
+- 'ee900e5fc' fix(release): the draft lookup reads every page and two stop messages name the next step
+- 'a74232e78' fix(release): promote reads the dashboard build before its drafts
+- 'e82a9f2e1' fix(release): a core-only candidate run can end green; promote refuses to leave a dashboard behind
+- '8758e182f' fix(release): a candidate run ends on the dashboard candidate's result
+- 'c80286ff2' fix(release): promote shows which bench cases its record rests on
+- '43eb4a5b9' fix(release): a start call the dashboard repo cannot accept says so
+- '2f072d252' fix(release): promote finishes a release left part way before a newer candidate
+- '0d2965d12' fix(release): old workflow copies cannot sign a stable build; promote can be finished
+- 'bb19b1247' fix(update): an update that is rolled back keeps the manual page source
+- 'dc3cec955' fix(audiobookshelf): clone the source from the project's current repo
+- 'd625d8465' fix(update): the dev pull writes its access refusal to the update log
+- 'eb431aa06' fix(update): a pull checks the free space first and every early exit ends the same way
+- '09c6629b8' fix(update): a pull that does not finish says so, keeps the stored version and exits 1
+- '391f2e264' fix(update): the log report is replaced whole or not at all
+- '07d044240' fix(update): recovery skips a plugin vault entry it cannot merge and still restores the install
+- 'aec6b1b6a' fix(security): the log report is built in a private file and reads web-owned logs as the web user
+- '1649a0038' fix(security): the update writes the ruTorrent diskspace plugin file as the web user
+- '9924959a2' fix(update): the update lock is held by the update itself, and recovery merges the plugin store
+- 'a4eb15762' fix(logs): the log job never writes through a link in the report folder
+- '58d8088c0' fix(update): the plugin fill-in after a pull never writes through a linked folder
+- '7aee71408' fix(update): reword the older dashboard build message so it fits every update run
+- 'cf02dda9a' fix(update): update recovery finishes on servers coming from an older release
+- '46f2589e3' fix(update): a pull keeps the last good tree when its own copy fails
+- '4633fedf3' fix(logs): the log job no longer replaces the live activity log every 15 minutes
+- '8cbb0b96b' fix(update): an update run never installs an older dashboard, even when the version check fails
+- 'b5206254e' fix(update): an update check clears staging folders that a stopped check left behind
+- '75d34c8f1' fix(update): the app catalog import uses the same MariaDB client lookup as the database copy
+- '5a9489c23' fix(db): edit the dashboard settings file in place without replacing a linked file
+- '21b59bfda' fix(update): a pull clears leftover update recovery state; build counter keeps the README base
+- '989d120c8' fix(update): devpull and betapull use the shared dashboard version check and keep the log folder
+- 'd39ab5a1a' fix(update): keep the stored version and changelogs when an update check cannot fetch them
+- '19f63da58' fix(update): compare dashboard versions by order so a current dashboard is not reinstalled
+- 'c206dc4f3' fix(audiobookshelf): read the 3.x database with the app's own SQLite for password sync
+- 'ab57b3bda' fix(audiobookshelf): load the shared library plainly in lecert and test the line once
+- '1695b9d29' fix(audiobookshelf): keep a rolled-back 2.x tree 2.x and wait after a base change
+- '3ea3eb917' fix(audiobookshelf): keep the 3.x client runtime writable by its account
+- 'bc768659d' fix(news): label dev and beta releases and find the newest per product in one pass
+- 'de4246d79' fix(unmanic): honour the dashboard's DNS-01 choice on a custom domain
 
-### 🔧 Code Refactoring (2)
-- '68353078b' refactor(qbittorrent): read the build marker in one shared helper
-- '5c1ea2708' refactor(deluge): one package step, and a failed update keeps Deluge running
-
-### 📚 Documentation (2)
-- '8e31260d9' docs(qbittorrent): list the two new restore exit codes in the man page
-- 'da58087af' docs(help): 'qb help prowlarr' names the stable branch as the default
-
-### 🔧 Maintenance (1)
-- 'ca623ca6f' chore(rutorrent): drop the shared-login deny map
-
-### 🧪 Tests (1)
-- '4f20d07b1' test(qbittorrent): follow the version decision into its new functions
-
-### 📝 General Changes (2)
-- 'ee7a19d47' skip ci[meta] version 3.2.2.13505
-- '139ed8dcd' skip ci[meta] version 3.2.2.13505 released upstream - eta ~10 minutes
+### 📝 General Changes (1)
+- '1887acf45' skip ci[meta] version 3.2.2.13749 released upstream - eta ~10 minutes
 
 ---
 
 **Release Information**:
-- **📅 Release Date**: 2026-12-17
-- **🏷️ Version**: 3.2.2.13749
-- **📋 Previous Version**: 3.2.2.13505
+- **📅 Release Date**: 2026-12-25
+- **🏷️ Version**: 3.2.2.13945
+- **📋 Previous Version**: 3.2.2.13749
 - **🔄 Release Type**: production"

@@ -1,0 +1,76 @@
+---
+type: version
+version: 3.2.2.13945
+date: 2026-12-26 01:38 UTC
+previous: 3.2.2.13749
+channel: production
+---
+
+## QuickBox Pro v3.2.2.13945
+
+### 🧩 New Features (14)
+- '693b49136' feat(release): the candidate run stores the dashboard build beside the core build
+- 'db8a95ed0' feat(release): promote is one button and publishes the dashboard after the core
+- 'cb5653e7e' feat(release): the stable release is a manual promote of a tested candidate
+- 'ec86922d9' feat(release): a production build can stop at a candidate branch
+- 'a3da5a656' feat(lang): pull failure lines name the log, the command to run and the free space
+- '4c1902ffe' feat(lang): add the lines a pull prints when it does not finish
+- '6e3c4746d' feat(update): add a note for plugin vault entries that recovery could not carry over
+- '1ab29292b' feat(update): a failed update restores the previous install, and the last good tree is kept
+- '9ea3a6699' feat(update): add messages for update recovery and the pull database step
+- 'f66d83d46' feat(logs): rotate the QuickBox activity log weekly or at 10M on every install and update
+- '87f350372' feat(update): copy the database before an update changes it and restore it when a step fails
+- 'f7ebfa289' feat(update): add messages for the update check, database copy and dashboard fallback
+- '1104329b1' feat(audiobookshelf): install and update the 3.x release line
+- '3d01691fa' feat(news): label releases Core or Dashboard, list every commit in release notes
+
+### 🐛 Bug Fixes (38)
+- 'ee900e5fc' fix(release): the draft lookup reads every page and two stop messages name the next step
+- 'a74232e78' fix(release): promote reads the dashboard build before its drafts
+- 'e82a9f2e1' fix(release): a core-only candidate run can end green; promote refuses to leave a dashboard behind
+- '8758e182f' fix(release): a candidate run ends on the dashboard candidate's result
+- 'c80286ff2' fix(release): promote shows which bench cases its record rests on
+- '43eb4a5b9' fix(release): a start call the dashboard repo cannot accept says so
+- '2f072d252' fix(release): promote finishes a release left part way before a newer candidate
+- '0d2965d12' fix(release): old workflow copies cannot sign a stable build; promote can be finished
+- 'bb19b1247' fix(update): an update that is rolled back keeps the manual page source
+- 'dc3cec955' fix(audiobookshelf): clone the source from the project's current repo
+- 'd625d8465' fix(update): the dev pull writes its access refusal to the update log
+- 'eb431aa06' fix(update): a pull checks the free space first and every early exit ends the same way
+- '09c6629b8' fix(update): a pull that does not finish says so, keeps the stored version and exits 1
+- '391f2e264' fix(update): the log report is replaced whole or not at all
+- '07d044240' fix(update): recovery skips a plugin vault entry it cannot merge and still restores the install
+- 'aec6b1b6a' fix(security): the log report is built in a private file and reads web-owned logs as the web user
+- '1649a0038' fix(security): the update writes the ruTorrent diskspace plugin file as the web user
+- '9924959a2' fix(update): the update lock is held by the update itself, and recovery merges the plugin store
+- 'a4eb15762' fix(logs): the log job never writes through a link in the report folder
+- '58d8088c0' fix(update): the plugin fill-in after a pull never writes through a linked folder
+- '7aee71408' fix(update): reword the older dashboard build message so it fits every update run
+- 'cf02dda9a' fix(update): update recovery finishes on servers coming from an older release
+- '46f2589e3' fix(update): a pull keeps the last good tree when its own copy fails
+- '4633fedf3' fix(logs): the log job no longer replaces the live activity log every 15 minutes
+- '8cbb0b96b' fix(update): an update run never installs an older dashboard, even when the version check fails
+- 'b5206254e' fix(update): an update check clears staging folders that a stopped check left behind
+- '75d34c8f1' fix(update): the app catalog import uses the same MariaDB client lookup as the database copy
+- '5a9489c23' fix(db): edit the dashboard settings file in place without replacing a linked file
+- '21b59bfda' fix(update): a pull clears leftover update recovery state; build counter keeps the README base
+- '989d120c8' fix(update): devpull and betapull use the shared dashboard version check and keep the log folder
+- 'd39ab5a1a' fix(update): keep the stored version and changelogs when an update check cannot fetch them
+- '19f63da58' fix(update): compare dashboard versions by order so a current dashboard is not reinstalled
+- 'c206dc4f3' fix(audiobookshelf): read the 3.x database with the app's own SQLite for password sync
+- 'ab57b3bda' fix(audiobookshelf): load the shared library plainly in lecert and test the line once
+- '1695b9d29' fix(audiobookshelf): keep a rolled-back 2.x tree 2.x and wait after a base change
+- '3ea3eb917' fix(audiobookshelf): keep the 3.x client runtime writable by its account
+- 'bc768659d' fix(news): label dev and beta releases and find the newest per product in one pass
+- 'de4246d79' fix(unmanic): honour the dashboard's DNS-01 choice on a custom domain
+
+### 📝 General Changes (1)
+- '1887acf45' skip ci[meta] version 3.2.2.13749 released upstream - eta ~10 minutes
+
+---
+
+**Release Information**:
+- **📅 Release Date**: 2026-12-25
+- **🏷️ Version**: 3.2.2.13945
+- **📋 Previous Version**: 3.2.2.13749
+- **🔄 Release Type**: production
