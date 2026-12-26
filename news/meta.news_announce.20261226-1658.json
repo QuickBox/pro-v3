@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "category": "release",
+  "level": "notice",
+  "slug": "safer-updates-audiobookshelf-3-and-sabnzbd-access",
+  "description": "New QuickBox Pro stable release: updates that put your server back when they fail, Audiobookshelf 3, a fix for SABnzbd refusing visitors, and a dashboard that fits your phone."
+}

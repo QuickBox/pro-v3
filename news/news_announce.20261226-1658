@@ -1,0 +1,33 @@
+# Safer Updates, Audiobookshelf 3, and a SABnzbd Access Fix
+
+**Updates that can undo themselves, Audiobookshelf 3, and SABnzbd opens again**
+
+QuickBox 3.2.2.13952 and dashboard 4.0.1.4527 are out. Go to **System > Changelog** and click **Update QuickBox**, or run:
+```bash
+qb update quickbox
+```
+
+**Safer updates.** QuickBox now saves a checked copy of its database before an update changes it. If the update stops on an error after that, your previous version and database go back. A dashboard update that fails puts its settings file and services back too. And when an update you started from the dashboard fails, the window now says so.
+
+**SABnzbd opens again.** SABnzbd could refuse visitors from the internet, so its page would not load. This update repairs the setting for every account that has a login in front of SABnzbd.
+
+One thing to check: if your SABnzbd has no password of its own and its web login is off, it now stays closed to the internet. Set a password in SABnzbd or turn its web login on, then update again.
+
+**Audiobookshelf 3 is ready.** Update it from its row. Your library, users and progress stay as they are. If the new version does not start, QuickBox puts the old one back with its database.
+
+**A dashboard that fits your phone.** Tables, security cards, VPN profiles and health cards are easier to read on a small screen. OpenVPN configs open in their own window, and you pick your language from a simple list on your profile.
+
+**More fixes.**
+- **News:** each release is labeled Core or Dashboard, and the list stays put when a refresh times out.
+- **App links:** a link you change in an app's template now shows on the app's row.
+- **Local API keys:** a key you change or clear in the dashboard now reaches the server's settings file too.
+- **Unmanic:** a custom domain now uses the DNS provider you picked for its certificate.
+
+Plus security hardening in the log report and the update itself, and dependency updates.
+
+Thank you to everyone who sent a log or a screenshot. It helps!
+
+Docs:
+- Updates: https://quickbox.io/docs/dashboard/system-admin/updates
+- Audiobookshelf: https://quickbox.io/docs/applications/media-servers/audiobookshelf
+- SABnzbd: https://quickbox.io/docs/applications/download-clients/sabnzbd
