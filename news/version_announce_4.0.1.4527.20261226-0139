@@ -1,0 +1,89 @@
+---
+type: version
+component: dashboard
+version: 4.0.1.4527
+date: 2026-12-26 01:39 UTC
+previous: 4.0.1.4459
+channel: production
+---
+
+## QuickBox Pro Dashboard v4.0.1.4527
+
+### 🧩 New Features (4)
+- '1f9885f4af8' feat(release): the candidate build decides by itself whether a dashboard candidate is needed
+- '4ae8ca59652' feat(release): a stable build is a draft until a publish run
+- '9265152814f' feat(news): label each release Core or Dashboard on the News page
+- '3159823ae22' feat(release): post each stable dashboard release to the public news feed
+
+### 🐛 Fixes & Improvements (48)
+- '5e374233912' fix(release): a leftover draft stops a core-only candidate run
+- '271bb720848' fix(release): a candidate build never deletes a draft while a publish run is active
+- '69ae33023b0' fix(release): the draft build is called a candidate build on the form
+- '55ea8bc1ab7' fix(release): publish checks hold for a short core version and a lost reply
+- 'd4c057dd05a' fix(release): a stable build refuses a version that is not the committed one
+- '0157ae0d4ab' fix(apps): old copies of shipped links no longer override the current ones
+- '1ec9667937e' fix(apps): a link saved in the app template reaches the app row and package details
+- '9d30b37c3a0' fix(apps): the Audiobookshelf GitHub link points at the project's current repo
+- '432ada6034e' fix(api): a quoted key in the env file is matched without its quotes
+- '049cd9865b4' fix(update): an update with no journal record takes its result from its own log
+- '4d071daa5fe' fix(api): a cleared local API key stays refused after the start-up repair
+- '7fc76d91667' fix(update): a failed update started from the dashboard shows as failed
+- '5144463b8a6' fix(api): a changed or cleared local API key reaches the server's env file
+- '53bd0bc5182' fix(update): the relay finds a running update and its log wherever they are written
+- '37439a3667b' fix(update): recovery survives a failed log write, and the env copy survives a failed restore
+- 'f614e3cc279' fix(update): layout move keeps the Node runtime on a failed copy; env keys write through a link
+- 'bc03bca839a' fix(update): a failed dashboard update restores the env file, the units and the previous release
+- '42a0cccfd56' fix(update): one version normaliser, and same-name changelogs no longer hide each other
+- '805ed2bc88d' fix(deps): move 'axios' past a denial of service advisory
+- '7503a0575f0' fix(deps): move 'mysql2' past a SQL injection advisory
+- '1329f5b9aa8' fix(security): give the Geo-Lock description the full width on phones
+- '3d9dd27e0f7' fix(system): give the health cards room when the sidebar is pinned
+- 'd43675a40fd' fix(ui): keep header switches on one row and show the full news title
+- 'b5ddad1c1d7' fix(news): keep loaded titles and details when part of a refresh fails
+- '271e6024afa' fix(news): keep the last news list when a refresh times out
+- '633aee88f96' fix(ui): keep tab names, banned IPs and VPN app names whole on narrow screens
+- '0fa995d9e74' fix(ui): stack inline 'DataTable' toolbars below 'sm', let user badges wrap
+- '472669dcb37' fix(streaming): keep the Server Users toolbar and store cards readable on phones
+- '5a3bd26157e' fix(system): keep long values and the page title whole on narrow screens
+- '5f1e969f1a7' fix(system): keep the Updates actions together and show full values on narrow screens
+- '44c7defce8a' fix(system): make the health card a real button and test the Language choice mapping
+- 'b53a1f08553' fix(users): show the whole handle beside a name and give Fail2Ban Remove a phone tap target
+- 'f9f9c7c60ea' fix(ui): close slide on the Updates card, one-line apt button, whole user handle
+- 'bc6816dbe9b' fix(tables): show the table header divider and keep pager buttons on one row
+- '8268eb00f21' fix(security): give security cards full width text on phones
+- '88910896d8c' fix(ui): fit OpenVPN profile rows on phones and restore the table header divider
+- '944769c2531' fix(release): announce a stable release after the version bump, never blocking it
+- 'fbcfc1f9c8b' fix(security): keep fail2ban IPs, jail names and labels readable at 375
+- '314689eb9dd' fix(system): open health details under their card on narrow screens
+- '555f9e7ef48' fix(ui): show table header actions on phones and wrap VPN text by word
+- '1a07f712d21' fix(vpn): open the OpenVPN config viewer as a dialog
+- '35c4a58041a' fix(vpn): fit the OpenVPN client cards on narrow screens
+- 'f26221e0554' fix(system): space the updated time from its label on dashboard widgets
+- '15a9052e77f' fix(system): keep the widget toggle beside its title on narrow screens
+- 'c9bde3b4441' fix(system): show the updates summary while the widget is collapsed
+- '2668d266bc6' fix(ui): leave no gap under closed slide panels and name the widget toggles
+- '7271c1e6aa2' fix(ui): collapse closed slide panels fully and keep their controls out of Tab
+- '3925b05f6fc' fix(profile): choose the language from a select and label the mount chip
+
+### 🔧 Code Refactoring (2)
+- 'c7ab0c4b468' refactor(streaming): remove the unused Control Center 'DomainSection' component
+- '3655e85a99a' refactor(ui): drop the unused open state and change callback from 'SlidePanel'
+
+### 📚 Documentation (3)
+- 'f3c652a92e3' docs(apps): the template editor's save comment says what an emptied link does
+- 'a9758f2b673' docs(update): describe the one version normaliser in the integration notes
+- 'aafb5e69218' docs(licenses): refresh the third-party notices
+
+### 🧪 Tests (1)
+- '01302760819' test(audit): list the local API key audit actions built from the key kind
+
+### 📝 General Changes (1)
+- 'f01e0644833' chore(deps)(deps): bump the minor-and-patch group with 15 updates
+
+---
+
+**Release Information**:
+- **Release Date**: 2026-12-25
+- **Version**: 4.0.1.4527
+- **Previous Version**: v4.0.1.4459
+- **Release Type**: stable
