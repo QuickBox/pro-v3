@@ -1,0 +1,26 @@
+---
+type: version
+version: 3.2.2.13952
+date: 2026-12-26 16:56 UTC
+previous: 3.2.2.13945
+channel: production
+---
+
+## QuickBox Pro v3.2.2.13952
+
+### 🐛 Bug Fixes (4)
+- '219cd7874' fix(sabnzbd): record a failed web access repair in the update log
+- 'c780e6bfb' fix(sabnzbd): treat a missing 'verify_xff_header' as on, SABnzbd's default
+- '909672b4c' fix(notifiarr): read values from config files with CRLF line endings
+- 'de1190995' fix(sabnzbd): keep the web interface reachable through the reverse proxy
+
+### 📝 General Changes (1)
+- 'db83fce20' skip ci[meta] version 3.2.2.13945 released upstream - eta ~10 minutes
+
+---
+
+**Release Information**:
+- **📅 Release Date**: 2026-12-25
+- **🏷️ Version**: 3.2.2.13952
+- **📋 Previous Version**: 3.2.2.13945
+- **🔄 Release Type**: production
